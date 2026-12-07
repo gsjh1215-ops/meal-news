@@ -8,12 +8,18 @@
      "n": 97
     },
     "2026-11": {
-     "n": 133,
+     "n": 134,
      "articles": [
       {
        "title": "삼성웰스토리, 스타트업 4곳과 식품·헬스케어 기술검증",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVlcxUnZYcUMxNUMydmNaRDRrU015TS02YkdVRGFJVUU2M1BHeFhVdFM3ZjN1NUI4RzROOVB5ZDlqaXkxTU1GNUN5ZUZNM2xLXzFGV0pFc2RBMWQ4cWZab0lpaGlCREpYMmhGVDN0TjA?oc=5",
        "source": "신아일보",
+       "date": "2026-11-30T11:10:00+09:00"
+      },
+      {
+       "title": "삼성웰스토리, 스타트업 4곳과 식품·헬스케어 기술검증 : 네이버 블로그",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJjQ3Y3ME5ZWGdodVF3R1J2RkJvQzVjRUx5WWIyWVhmRHdwLWNfS0dNcW4wdm90c08wRG55Y04zUnBOb0MtQzc4MnFaZk5CN3dHZVZSOHR3bTVZRUdfd1JIOW41S2cyejR5dXBLdS0wc2tNbDZVblEwMGFsa28wSEIxa0dlS0ZlNWl3VDhR?oc=5",
+       "source": "Naver Blog",
        "date": "2026-11-30T11:10:00+09:00"
       },
       {
@@ -3121,8 +3127,38 @@
      ]
     },
     "2026-12": {
-     "n": 49,
+     "n": 54,
      "articles": [
+      {
+       "title": "아워홈, '벤슨' 키우기 속도…내년 100호점 낸다",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IZkliVEI0LW9wOEU5ZkthX1NRNExORmZhamRlXzlHdGJBd0lYWWlfTHJaMkE4Q2JhdENmSzhra1RqaFBob3Y4TUFFLU5FWXBfYzVyN2VzQWkxeHNfNGJjcHRPTURkeVN5SDU2N0U1ZUs?oc=5",
+       "source": "신아일보",
+       "date": "2026-12-07T10:45:25+09:00"
+      },
+      {
+       "title": "아워홈 ‘벤슨’ 30호점 연다…내년 100개 매장 목표",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4N21scm9KMndTQU9oZ1dLVTYweU9lZWRyLVJiU0RvT0FMOFdQMlR0Y3JxRVBUNlZSUHhIQVRGODhhdDdmZXRnZG1SSVIzSm5zR2RjbTFn?oc=5",
+       "source": "지디넷코리아",
+       "date": "2026-12-07T09:34:55+09:00"
+      },
+      {
+       "title": "아워홈 아이스크림 브랜드 '벤슨', 서울 시청역 인근에 30호점 열어",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YMGVwM0xyVG8yRFlEVnU1RDA2NlVaTlNTRzFYWnFlZGdJSjhBQkZ5R1ktM0h2M2c2dDFkWjRZYVV2a3dKS3dTUExqR0FMVnBEc1E1c3B6QVNHSUoxN0FZLUVGS29DOEx3OE1hYUItMGN6dHc?oc=5",
+       "source": "비즈니스포스트",
+       "date": "2026-12-07T09:10:02+09:00"
+      },
+      {
+       "title": "아워홈 '벤슨', 30호점 출점…내년 가맹사업 본격화",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KYjgzNGJZMm5DVnBwa2NKSGo5cXJqTFpfYzEtZ3FScG5faEFQa0E5WW00OEtNanctTE1vOVZvbGR5SGNacmw2T0NudXMtM1ZJanBmR1FSRmpWUDdTZC05UkUzd1M?oc=5",
+       "source": "매일일보",
+       "date": "2026-12-07T08:48:13+09:00"
+      },
+      {
+       "title": "아워홈 '벤슨', 30호점 오픈으로 연내 목표 달성…\"내년 100호점\"",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZRGE5aWVxMnZqTU1wRThyVU5hTzVCQ3RYM2g3WTZPMWk3UE13TDVuQnlzLWFKcnJ4UU95bk10ZE1NRzVNT3c1aUM2S0tlLTRqckdmM0JaOHFjRU9s?oc=5",
+       "source": "뉴스핌",
+       "date": "2026-12-07T08:07:00+09:00"
+      },
       {
        "title": "[기획] 아워홈도 뛰어든 뷔페 시장…제2 전성기 속 경쟁 치열",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNcERWZE4yY01zY0s1LUhlZWlvMU1PNHpWc1Vod1pqNFZNVGRYNEEwUjBVbmtvRXF0b0F4TGVJbmVJRExFNkJwaURzdVlmWXd0OGMwS0V2M3RWcmYtVF81SEVZX1c?oc=5",
@@ -5797,7 +5833,7 @@
      ]
     },
     "2026-12": {
-     "n": 93,
+     "n": 94,
      "articles": [
       {
        "title": "바운스·씨제이프레시웨이, 식음료 메뉴·어린이 요리 체험 공동 개발",
@@ -5935,6 +5971,12 @@
        "title": "CJ프레시웨이, CJ제일제당과 연말 특식 행사 '제일미식회' 진행",
        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YMkdjQXhHdHNyX0NvUVZWcHJqVWxOMHlfYTc5Qk9STGJmUVU3MUZOOFRtaFR5MXhDNG5RdllXdU5GcVNEN2dmUmRTNm5jVW41cUFaRFVXMW81dVVtT1ppX9IBYEFVX3lxTE9YMkdjQXhHdHNyX0NvUVZWcHJqVWxOMHlfYTc5Qk9STGJmUVU3MUZOOFRtaFR5MXhDNG5RdllXdU5GcVNEN2dmUmRTNm5jVW41cUFaRFVXMW81dVVtT1ppXw?oc=5",
        "source": "연합뉴스",
+       "date": "2026-12-03T09:26:29+09:00"
+      },
+      {
+       "title": "CJ프레시웨이, CJ제일제당과 연말 특식 12종 출시",
+       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkVja05NMFlzZWVHb296R0NpdjduX1B3VUZXLUpBZDUwalllU2EwM1hUZkR1VWNCUm9XLVZpZWVETGJpdXZFbkZER29mV3AxbGswX2FBSVM3ZnMxQkdPWEZuZ3RQaWE1QVhDQkdsY2ktZXVTWXdpZkF6QUpCRldQbnc0VDBGZw?oc=5",
+       "source": "데일리바이트(DAILY BYTE)",
        "date": "2026-12-03T09:26:29+09:00"
       },
       {
@@ -6823,8 +6865,20 @@
      ]
     },
     "2026-12": {
-     "n": 59,
+     "n": 61,
      "articles": [
+      {
+       "title": "[단독] 동원홈푸드, 240억 급식 입찰 1위... 매출 3조 시대 성큼",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Y1o3ZHM4RnJPNWM5ZEZldUNDOWxNRjktZ3VLd0dEQmx3bE5TeVAyeXZrT1RKN1hkNzVSamY0NjlKR2xNZG9FM3YyNTVOelRRRk1vTzRkUmdpSkZtZWRlZW9ZWUVJUTQ1SXp3SkgwNEY?oc=5",
+       "source": "시장경제신문",
+       "date": "2026-12-07T09:37:48+09:00"
+      },
+      {
+       "title": "[제주] 동원홈푸드와 맞손…연 1천 톤 제주 농산물 전국 급식·외식 판로 넓힌다",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Tm54VFZDTGljcGh0WkJjU0dhbmRZbXVSZ2ZKOERIMWk5ZTlBU252SmEwdTNoRXVTaVlDcmE4NWduSTZ4aFNzYlRENEcwd2p4aWczRVloWW44d1dhOFpfa3hOUnpVakJlQ1FIOHVCcm9aQQ?oc=5",
+       "source": "월간친환경",
+       "date": "2026-12-07T08:56:40+09:00"
+      },
       {
        "title": "동원홈푸드, 제주산 농산물 연 1000t 구매…지역 농가 판로 넓힌다",
        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xTE95akY1UUVKdnZ5ai1tUUVpMnZ6U2ItaFYwNnNqNmw0Q19rbEVldEZqQkxHbW01VVlUQ21mOFF1WjlnQzZBWFZmNG5BZTN2d29aenlTQlg?oc=5",
@@ -10263,8 +10317,32 @@
      ]
     },
     "2026-12": {
-     "n": 54,
+     "n": 58,
      "articles": [
+      {
+       "title": "신세계푸드·현대그린푸드·11번가, “크리스마스 케이크 준비하세요”",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBicGk0bzhEZUM2NW9KcWI3X1hpVlBjZ1BMZ2FOdTIzc21pQVFrV2N1S0Q1T1RDQ0E5ZkRyaTU3Vm51bTRVZVRFclZ1RHZUMmc0U0NQT2JvYzVpVGZoMmc?oc=5",
+       "source": "뉴스투데이",
+       "date": "2026-12-07T11:45:00+09:00"
+      },
+      {
+       "title": "현대그린푸드, 그리팅몰서 ‘국내외 미식여행’ 간편식 기획전 진행",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0Q1X1g5cjhpdUVkNnNfRzBWUm1neGdIdVRjc1RRZzJqRUFQU1VOUzljX1pqM1Y5YVQwNmpDczMxMHpvMVVhdkx5YTdVNEgxT1lXdWgzc3dEc2tIX3pBTy1zOXZqSmtqcXNsNENPQnRqZ9IBckFVX3lxTFA1X0Q1X1g5cjhpdUVkNnNfRzBWUm1neGdIdVRjc1RRZzJqRUFQU1VOUzljX1pqM1Y5YVQwNmpDczMxMHpvMVVhdkx5YTdVNEgxT1lXdWgzc3dEc2tIX3pBTy1zOXZqSmtqcXNsNENPQnRqZw?oc=5",
+       "source": "잡포스트",
+       "date": "2026-12-07T10:00:51+09:00"
+      },
+      {
+       "title": "현대그린푸드, 국내외 여행지 대표 메뉴 간편식 43종 할인",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByVE5YNUZFZ1FyY29hekdyV0d0QWpodWpxOUtFMW43U2wyZUs0eUU1UzBXYmtUMWVNZWpBX1dSMWRfd19XTjFHWnFJVnFqT3VYdHFnaXpEMFVYNXR5NXNxS3RDdmt2SnhUa0E?oc=5",
+       "source": "천지일보",
+       "date": "2026-12-07T09:12:13+09:00"
+      },
+      {
+       "title": "“남은 연차로 미식 여행 떠나요”…현대그린푸드, 세계 각국 간편식 할인",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNQ0hjSTljVlA2TzNiMTNxZzBsTzl2eTJrV2sydWFqY2YxSjVUX1hOVlJfbGNLRHhYYVdMb0lvcXlJVy1ud2RXdGh3ZGZ0a3RYSlHSAVNBVV95cUxOcG1SOG1yNTRlcDFCSlVnS2RUd05vbjZkMTNiZXV0dV9hdXJmUlJDbXFVcXJQdFB4NklqTENPQ1QtZmw2c2MyLXozbl82ODE5d3A3QQ?oc=5",
+       "source": "서울경제",
+       "date": "2026-12-07T05:20:00+09:00"
+      },
       {
        "title": "여권 없이 즐기는 세계의 맛…현대그린푸드, 간편식 43종 할인전",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1Z09xNFhMOHNiQ2xLenRYMVBRclIzS1dMUTlWRTNlYkFrV1BCekhDUDRfSm8xRFQzYnVpcm03S0xVT1BxVWJtRUFQNG1Ub1g3X3BFM3FjZTg2NjJxT3Rtc2tSOFk?oc=5",
@@ -14055,8 +14133,14 @@
      ]
     },
     "2026-12": {
-     "n": 47,
+     "n": 48,
      "articles": [
+      {
+       "title": "[장중수급포착] 롯데웰푸드, 외국인 6일 연속 순매수행진... 주가 +2.10%",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXM1NFbi03R2swY3l5bFNGQVl5ZGxNVzAyM0U2MWtlcjZQN0xLM19XbTF5eGRMZkR5ZmI2QTFxY3pvbE5Fc2FsUFpGTzA0MlFRUXZSOXJWVEJmREht?oc=5",
+       "source": "뉴스핌",
+       "date": "2026-12-07T10:16:00+09:00"
+      },
       {
        "title": "[ESG경영 사례분석] 롯데웰푸드 서정호의 ‘ESG 실행력’…폐식용유 자원화·지배구조 A 회복",
        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNmVXNS11Vnd6cF92REJHWng5a3BwQ1ljYXR1RElFZzJqT2xhRmVncEVwM3lRX0RNUW1vUGYwNjU4c3Rib2lVNXJ6ZkZPWXRVdnUxOGI5QnFIRnNYcUE?oc=5",
@@ -14635,8 +14719,26 @@
      ]
     },
     "2026-12": {
-     "n": 1,
+     "n": 4,
      "articles": [
+      {
+       "title": "본우리집밥, 중앙해장·중앙감속기 협업 특식 선봬",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uaHdJNm5Ja2d0cTQ4TTJEYTd0V0NvY0VONmQ1azdoeUUzTFZxakhnR211VUtrMGVpYWpkOUFXUm9zbVlkNC1ucEg2Qzhkb3FKN2QzOUI5aEZoMnRpSnJCVnZFWVZtY0U?oc=5",
+       "source": "바끄로뉴스",
+       "date": "2026-12-07T11:17:43+09:00"
+      },
+      {
+       "title": "본우리집밥, 강남 구내식당서 중앙해장·중앙감속기 협업 특식",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1USTlQbHA2Rm5EUkFyX3piVHlIdmd5blgyem9UWWM1a2dWVlJ5SG5iLVNVNm1va3JIV25BRWhNTV9OUmZjUjV5TkNtYWpHU3JTNGNSMzE2U3drb1hoWWpjczBfZGtOaWFvV2o5OQ?oc=5",
+       "source": "뉴스탭",
+       "date": "2026-12-07T08:31:55+09:00"
+      },
+      {
+       "title": "본우리집밥, 중앙해장·중앙감속기 협업 메뉴 구내식당에 도입",
+       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hQWgzcmdsWVE4b3hGT3B4dUlPcVZDaFd6YVZSRnV5Mmw5MkNmLWZxa1p5cVl2MW5oc3hGWmVHMUNRTk9Xam9xbnZZWmd3bkJsZkpydVpBb01BbjBrNXVpbHVPelNEbXZjVjdndUlTdUlQWWtPY3ROWTd3?oc=5",
+       "source": "로이슈",
+       "date": "2026-12-07T08:22:22+09:00"
+      },
       {
        "title": "베네치아의 겨울을 식탁 위에… 본푸드서비스, 호텔 뷔페 5곳서 시즌 메뉴 선봬",
        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdzFUOTQ1bWliVjQwcEFkT1VQdWU3MFYza3dGbkplMW4wTVk1NTd6UVJGQW1YZjlnYktzNnpJUjBqVTZsZ0ZDQ3dnLW1TRmxWN3NDT1dnUUNYWjRrUkVlS09leFJ5bmtuWThnOQ?oc=5",
@@ -14844,5 +14946,5 @@
    "months": {}
   }
  },
- "updated": "2026-12-06T23:17:25.982096+09:00"
+ "updated": "2026-12-07T12:01:31.472011+09:00"
 }
