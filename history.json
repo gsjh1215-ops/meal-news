@@ -823,8 +823,20 @@
      ]
     },
     "2026-12": {
-     "n": 18,
+     "n": 20,
      "articles": [
+      {
+       "title": "인력난·원가 부담 커진 급식업계…삼성웰스토리, 운영 해법 제시",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhbkpWU2hmdmRkN29pU2JjQUxEU0szMnJ4TlhlQzI0Q19tWXNaNmdmdW01VHJUdF9rQnFaRExQdzdaR2s2Y2NZN3htdEhUS2xkcGVlVkVOa19uUFNvcVU2QU9rbXpwTzlmWlJYb0tKMHI?oc=5",
+       "source": "신아일보",
+       "date": "2026-12-09T13:10:00+09:00"
+      },
+      {
+       "title": "삼성웰스토리, 급식 운영 노하우의 활용 가치 높인다…신규 솔루션 2종으로 식자재 유통 경쟁력 강화",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwLTZsa2hPNDdUX0NYajVEYmYwMkhWTGxuR1BHOF9wNmxadGpzOTdqbUVOQUJHbjZSQ0VsSURKal9FYWVLdlBOUHA0ZjdjRXI3VnBMaVczWlpORVJfaHZGMkRfSmRCTU56blk2ellR?oc=5",
+       "source": "업코리아",
+       "date": "2026-12-08T13:47:36+09:00"
+      },
       {
        "title": "삼성웰스토리, 스타트업 4곳과 식품·헬스케어 기술검증",
        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXJjQ3Y3ME5ZWGdodVF3R1J2RkJvQzVjRUx5WWIyWVhmRHdwLWNfS0dNcW4wdm90c08wRG55Y04zUnBOb0MtQzc4MnFaZk5CN3dHZVZSOHR3bTVZRUdfd1JIOW41S2cyejR5dXBLdS0wc2tNbDZVblEwMGFsa28wSEIxa0dlS0ZlNWl3VDhR?oc=5",
@@ -3151,13 +3163,19 @@
      ]
     },
     "2026-12": {
-     "n": 59,
+     "n": 62,
      "articles": [
       {
        "title": "아워홈 ‘벤슨’, 시청역 30호점 오픈… 2027년 100호점 가맹 승부수",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RaGNxRlpGRzJBc3ctT2cyWWR3TzNNQzJkeHNkU0lRcGRWVVVINl9vMGNvZFZYXzNPbGV4LTNBdHIwTElCMnB1RjFSNUxPUXhHcEstNWlMYklUUnVqUkFCTThLME5KRi0yZ1JhY3lR?oc=5",
        "source": "이코노미톡뉴스",
        "date": "2026-12-08T06:20:00+09:00"
+      },
+      {
+       "title": "김동선, 아워홈 인프라로 식음료 사업 확장",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNEtMTzhJX1NVekVIZ2thcU03TmQyOG1DRl9uRFl0YTdyYWpNcEpCeXJMLVBIYzZzOHpJSnVCYXRLMHNTbHkyUnI0RmtXMU5HdGFnRlc4cTBMV25SREhOeXhJSXE?oc=5",
+       "source": "포쓰저널",
+       "date": "2026-12-07T14:01:52+09:00"
       },
       {
        "title": "아워홈 품에 안긴 '벤슨', 30호점 출점…내년 가맹사업 본격화",
@@ -3202,6 +3220,12 @@
        "date": "2026-12-07T08:48:13+09:00"
       },
       {
+       "title": "[돋보기] 아이스크림 '벤슨' 품은 아워홈, 전국구 브랜드로 키운다",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WSXBOSG10cjlxNXpzc1JCaTVyUDA4TGNhYTM5LXJXS1Z0RjhqWTl4M2ZRN0dSVFJUVEpCMndETDBfQlZkc0JkZkhMTmNySlNQQVVqN2ktQzB2MWludDF4cTZJWDktWGdqdHo2Zw?oc=5",
+       "source": "ER 이코노믹리뷰",
+       "date": "2026-12-07T08:37:27+09:00"
+      },
+      {
        "title": "아워홈 '벤슨', 30호점 오픈으로 연내 목표 달성…\"내년 100호점\"",
        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZRGE5aWVxMnZqTU1wRThyVU5hTzVCQ3RYM2g3WTZPMWk3UE13TDVuQnlzLWFKcnJ4UU95bk10ZE1NRzVNT3c1aUM2S0tlLTRqckdmM0JaOHFjRU9s?oc=5",
        "source": "뉴스핌",
@@ -3218,6 +3242,12 @@
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNcERWZE4yY01zY0s1LUhlZWlvMU1PNHpWc1Vod1pqNFZNVGRYNEEwUjBVbmtvRXF0b0F4TGVJbmVJRExFNkJwaURzdVlmWXd0OGMwS0V2M3RWcmYtVF81SEVZX1c?oc=5",
        "source": "서울경제TV",
        "date": "2026-12-05T07:00:04+09:00"
+      },
+      {
+       "title": "아워홈 온더고 BEST 12종, 290g, 12팩, 1개",
+       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5rZEY2QXdHNGZoSUc0cUpTc0RRSDB6eXkwVWhmMjRkYlhYWnpTSW1iaFJva2lWTWFWcnRoNVpzMzQ?oc=5",
+       "source": "toss.im",
+       "date": "2026-12-04T13:27:22+09:00"
       },
       {
        "title": "아워홈 손태진의 크런치 한입치킨, 450g, 8팩",
@@ -3518,7 +3548,7 @@
      "n": 260
     },
     "2026-11": {
-     "n": 395,
+     "n": 396,
      "articles": [
       {
        "title": "43조 식자재 시장, 동네 식당을 잡아라…CJ프레시웨이 ‘식봄’으로 승부수",
@@ -3764,6 +3794,12 @@
        "title": "복지시설 납품하려 임직원에 상품권 살포... CJ프레시웨이 심의 개시",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81dWJWYml4QVVUalpfaHN1RnRnZVRCWUZNb0t5a2I2bC1mUlBSWFQtazJYMmRvS2VRVV9Id211dkx6dnVSOFRiVHdObHcxdklTakI2cHFYeHV3bE1uWDA0dzc2czRpUHdSTlVoV0Rn0gFzQVVfeXFMUERiVXl2RHhab3ZLd3NZNTB4LVNONmExMlZTN1NFZlB5YjFkRkFtSVdjZ1dQVXI5M25pa0piNTRJVmdLX3JNZ2lhcE9Pd1pnNVZNZDZjSkpuZG03UHhsM2dRUHBnclU4S1ExRTY0bWJKVGJoWQ?oc=5",
        "source": "한국일보",
+       "date": "2026-11-25T17:00:00+09:00"
+      },
+      {
+       "title": "\"식자재 납품하려 복지시설에 기부\"…공정위, CJ프레시웨이 심의 착수",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16S3JRUWd1Wlg1clNGTjhYelhpeFZ6MHJEQ2diYzFERkpWQVc5U3lFV01QVWtSVWxRa1JDX0xHTFZGLWRybVZTZTRsYVRrdFUwc3NscXpHTTZXcENKLWVnWk1HSVNoVFVuVlhNUjlsSdIBc0FVX3lxTFAyUUlVVUE0bkR3eVJSYlBHSHNFOXFMUnN6dVZ0X3RubndhY3RWN1ZYWTJOVWxWeVd2c3RLTFkyUzhTMTJiWjdqX2g1c0Z6VUZGZUYtTzdBUmVHeTltZS0zRkh4YWI2TVUwSTVHM3liN245bVk?oc=5",
+       "source": "뉴스웍스",
        "date": "2026-11-25T17:00:00+09:00"
       },
       {
@@ -5893,8 +5929,14 @@
      ]
     },
     "2026-12": {
-     "n": 99,
+     "n": 100,
      "articles": [
+      {
+       "title": "[식품업계 11월 동향] CJ프레시웨이, 외식사업자 메뉴 경쟁력 강화 현장 밀착형 솔루션 확대",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45elY1cmVMTnhkOU4xRGx0Z05rbTNRNXUwazNkRXVzZ0RYbDFfR1dXQU9hT0RwLVREWl9SQTZIVGtWOHp2LW42MkVSZlJxMnhaT3JBck5zaFk5eEVZWEtxdGg0QTJqRU0?oc=5",
+       "source": "여성소비자신문",
+       "date": "2026-12-09T15:11:32+09:00"
+      },
       {
        "title": "[기업지평] 식자재 납품 넘어 외식업 경쟁력 키운다…CJ프레시웨이의 변신",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42THIwTFZlZVRaaGd1Q1NqMmtNTG5GcW9Xblh5UnExTkR0VnJVbWNLTnl6SDRkN3d4V0NfQ1hPdU5MMkZ1aTFaV0xrb0o5U2NLNmc4dFU3VmJBUnVnTEZpQUtFaG1xQzVQdzFXYURn?oc=5",
@@ -6955,7 +6997,7 @@
      ]
     },
     "2026-12": {
-     "n": 65,
+     "n": 66,
      "articles": [
       {
        "title": "농산물 구매·가공·판매 협력…제주도, 동원홈푸드와 농식품시장 확대 약속",
@@ -6968,6 +7010,12 @@
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ULV80a2VqWGdHenpOSm9jaFZKWG5VZElGWUh3NUNTZ2JjS05tZ1gyald2M3U4STF4LUNFMEZXRTF5ZkpsZjF5U1p1Vkh1WEFRWC1NTTNXOXN2MlNRVTlBRFN6OWs4eTBvclRiOXA0bw?oc=5",
        "source": "우먼스토리뉴스",
        "date": "2026-12-08T04:03:17+09:00"
+      },
+      {
+       "title": "제주도·동원홈푸드 MOU 체결…“제주 농식품 시장 확대”",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dUhoUlpsOFBtNVd3b2RjdGlUbWNBU2taSlM2cy1HLTZOY0xIMnFvZUJkeFhfWE0zdDhlMmZKbmZBLTUtc09hVGozbTJBUTJ5aVNNWkYwd3hYLWZDMGZGSmpPVkowSkxMMUd5Qw?oc=5",
+       "source": "한국농어민신문",
+       "date": "2026-12-07T17:50:06+09:00"
       },
       {
        "title": "동원홈푸드·제주도, 제주산 농산물 구매 확대 협약…연간 1천 톤 구매",
@@ -8083,13 +8131,25 @@
      ]
     },
     "2026-12": {
-     "n": 50,
+     "n": 52,
      "articles": [
+      {
+       "title": "'신사업 잇단 철수' 신세계푸드, 간편식서 성장 돌파구 찾을까",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0ZlJ1dGN2TnRaaUJGM2R6VWR4cW1qWkhodUZ5YlBySThKZ0tvU2U1VXBGeDIzTjFnZldDMlVSNGJMNlViUVNFUTNkMmR4RWN5a0N3N3BXbGpHbkNEU2xPVWVVYy0?oc=5",
+       "source": "매일일보",
+       "date": "2026-12-09T15:04:14+09:00"
+      },
       {
        "title": "신세계푸드 노브랜드 버거, ‘트리플 맥앤치즈’ 2종 출시",
        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iV1prMWY2cUNxVzNtSExkYWI2RjdnUi1DWHp1NE44a0NFd2tyemV0VkFYUVlKNmNUN0RtMGR6UGIwc0N3dzVYOWI4UGZHLXp4U0ZVSkE0X2NlaGJ2aDBGMjVYcUNpRmdKb3lYOXpETk11ZXZi?oc=5",
        "source": "글로벌뉴스통신GNA",
        "date": "2026-12-08T18:28:51+09:00"
+      },
+      {
+       "title": "신세계푸드, 외부 사업자 손잡고 HMR 판로 다각화… '이츠굿마켓' 시장성 검증",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU2pTOHJPSXpKZEw5TU1HeElENm9vaTB3VDZuM1puZXFIcG5BTFZMZFhJRGEweHBobW1NSVZDY2FyeVZOMjM3Xzg3QlBkQjQ4ZTdwU095Ty16Qml6aFRQOTQySnNveE5CMTV4UTh3VXpLbjlsQ1UwbDdpSmhnV2p4TtIBgAFBVV95cUxPU2pTOHJPSXpKZEw5TU1HeElENm9vaTB3VDZuM1puZXFIcG5BTFZMZFhJRGEweHBobW1NSVZDY2FyeVZOMjM3Xzg3QlBkQjQ4ZTdwU095Ty16Qml6aFRQOTQySnNveE5CMTV4UTh3VXpLbjlsQ1UwbDdpSmhnV2p4Tg?oc=5",
+       "source": "뉴데일리 경제",
+       "date": "2026-12-08T15:45:56+09:00"
       },
       {
        "title": "신세계푸드, 성수동서 새 실험…'이츠굿마켓' 연 이유는",
@@ -10550,8 +10610,20 @@
      ]
     },
     "2026-12": {
-     "n": 69,
+     "n": 71,
      "articles": [
+      {
+       "title": "[리포트 브리핑]현대그린푸드, '메디컬로 외형 확장, 주주환원 여력도 충분' 목표가 25,000원 - 유화증권",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96ejFSWWs3Z0xieFpzdzVDc3BjaGE5RFNxZGhaZGdELWExLTFzcmFZdlNqNXgxXy1QRUtxWmFpekJZdmZXQ3NVWjJCbnk5ckEzbmNnVm5ldC0yczdS?oc=5",
+       "source": "뉴스핌",
+       "date": "2026-12-09T14:30:00+09:00"
+      },
+      {
+       "title": "현대그린푸드 멕시코사업 '경고등'…매출 회복에도 적자 전환 |",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9za0hJRF9rUERSQkI3bk52RnVUUlBhRElRUUNYWVNrQVNGWlFFdFhnSDIyek4zVEtBX0l3TUVOWjdVWTAyLWV4d0VLSF9ZVVNadmpET2JaWVlMR3BRVUFLUzlUdmhVUW4tLURHZ2pUYjh5TEtL?oc=5",
+       "source": "연합인포맥스",
+       "date": "2026-12-09T07:43:03+09:00"
+      },
       {
        "title": "현대그린푸드 10일 변경상장…보통주 3172만5213주로 조정",
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90eVpmZU9PanRKU09nT2xtVVc3WkNXaS1DSkRsYVVhMjMzZTBfVDNmcjFNZGRJdjQ0eXkwck94MFZ1M0dHYkZfcjE0enBjUzBMdHdJZ3BhZm84V0g2eTJxTlh5VWR6Zw?oc=5",
@@ -10977,7 +11049,7 @@
      "n": 447
     },
     "2026-11": {
-     "n": 577,
+     "n": 578,
      "articles": [
       {
        "title": "롯데웰푸드, 아이스크림 4종에 크리스마스 한정 디자인 적용",
@@ -11529,6 +11601,12 @@
        "title": "롯데웰푸드 '닥터자일리톨버스', 수해 입은 거제 어린이집 무료 치과 진료",
        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzRmc3OFVzX2FuWW5vcFZBM2JlUmpqWmNHa1RJSldwX2NTWE93TUFobmdydUNGZWo1ak9TeldWclBIMnlRaS1lZGtpNHN1dXdwc0plbVZWRUVOZnA1eEx4RnFDLS1PY2pOak5maXgxTFlwaTTSAXdBVV95cUxOWnRqRkcwQ3R4enpDYlkwWkhRS2FwaEcyMlM5NUxZNlBTS1YwTHlIdkJPSEtLaUQtMktQa1FZZ1h4VmtDRFZCREVnV1MwUkRWd3l1WDBOUEFqVXU2c1ZQaS1sR3kxdTc5d1lzVmpVZEJOaTVDd283NA?oc=5",
        "source": "스트레이트뉴스",
+       "date": "2026-11-25T17:00:00+09:00"
+      },
+      {
+       "title": "롯데웰푸드, '칸쵸 호빵' 2탄 선보여…'내 이름을 찾아라' 이벤트 진행",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sd1huWk5OQkU1Nk1VS1FpSnI1T1hXZElldUN1QjVVOTE3ZklRQVkxMWMtbDZ3SXdnazh5c2N3Z0x0T0JxOWNIZ1hYZTlERnlLNGNVUDk4Rm5xRjY0RUk2LVd1MEwzRklqVVE?oc=5",
+       "source": "뉴스포스트",
        "date": "2026-11-25T17:00:00+09:00"
       },
       {
@@ -14444,8 +14522,122 @@
      ]
     },
     "2026-12": {
-     "n": 50,
+     "n": 69,
      "articles": [
+      {
+       "title": "롯데웰푸드, '칸쵸 초코호빵' 수요 급증... 추가 생산 검토",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zTkhxOFVJd0JHU3NWcm1ubGVGeHdUZ05mTUJnREozVUlQb1drQXBMVnU1ZFRoaTA2NHNJZUVJSndORjZJX05kY3kxeURQVEpFQmJTX2xmb3VRY0dyOFVhbnNzYVV2VndWU0dFWkgwNnE?oc=5",
+       "source": "시장경제신문",
+       "date": "2026-12-09T15:12:51+09:00"
+      },
+      {
+       "title": "롯데웰푸드, '칸쵸 초코호빵' 주문 10배 몰렸다…운영 이름도 500개로 늘린다",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jbm13Q0hqTWdUOV8wYTVoNWFyTXVfWWpTMnBNTndHZ3hnS2p3WWhRZndJa1ZDaVMtOFN5WG5jcy1yMDBHMTNjMml6NE5lZG9zSkVlNnJnMEtRWjNiWkNqS2Fsd3ZjYkEzelppQm9mYjc3eEHSAXdBVV95cUxPQkJDV3BZTTlZczVTVXFrOHBtUFdLMjJaLVYzWXc2ZkNnWFFYV1hENHdlZjBaR1BCWHI5bFJKRFowWFBJUmszMzhIUlhVZ3lEZUc4OTIxelh2Qmh1TlVDU3ZPaFN0ekw3Sjl1aDdjVHhPd0lKYkhTWQ?oc=5",
+       "source": "핀포인트뉴스",
+       "date": "2026-12-09T15:00:40+09:00"
+      },
+      {
+       "title": "없어서 못판다는 이 과자.. 롯데웰푸드, 칸쵸 초코호빵 '품절 대란'",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQjVZa3JLOEJ4TlFTOGgxZ2JvMGtXODFyYUxfYjk0YU9xNU5GbURSSGpIWFpPeG1QRjdJalFHNnBYbWdibTJLQjRCa05rWUZ1cWpBYTdaLWxfZw?oc=5",
+       "source": "파이낸셜뉴스",
+       "date": "2026-12-09T13:49:46+09:00"
+      },
+      {
+       "title": "칸쵸가 호빵으로 변신하자 주문 열배... 롯데웰푸드, 생산 확대 나서",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uTHdUTEFEcVRCZk5fcVBOUTB2clZMLTJyYklrT09VZ2Njb0ZqS2pBUXBZb1drVU9aazZuM214Y21tQW5Ua0xwcGNUZHdnVDhlaXBES0wxWGFqaUFNeEExMGhzb0VtaGVy?oc=5",
+       "source": "녹색경제신문",
+       "date": "2026-12-09T12:28:18+09:00"
+      },
+      {
+       "title": "롯데웰푸드, 인도서 생산·판매망 넓힌다···제과·빙과 현지화 승부",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ekgtYllHWVRHdERvd3BpUndFbjY2ZHlXWmM1ZFNpcnlQc2JpSDh3S01jOHIweW85T09nN3lhbmpaSGhNTVVuZk95TG9zckVhVmZxTENNLUFRbGlST0gweWRFMEdjRVg1Qy1LdU5R?oc=5",
+       "source": "폴리뉴스 Polinews",
+       "date": "2026-12-09T11:53:41+09:00"
+      },
+      {
+       "title": "롯데웰푸드 ‘칸쵸 초코호빵’ 흥행…주문량 10배에 생산 확대",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jWmlHUXRBdzIzX0ZZMmJsLXVMZi13ay1QRVA4cmZIWGRvWEplOXJrOVhuRUVvOC01X1hUQk4yckVXZjNqVElHRWVsSEF0Tl90bzA2YnpwN2VlN0hMdHNZTEF0Rl9UcEk?oc=5",
+       "source": "한국식품의약신문",
+       "date": "2026-12-09T11:36:17+09:00"
+      },
+      {
+       "title": "롯데웰푸드, ‘칸쵸 초코호빵’ 주문량 예상치 10배…생산 확대 추진",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53X0xqOHB5LXBwRlAxVzJqLVJNR3k4bnh4U0l2a3hvQXNuUTBISk4wSFRZczlqNndvZzdYT1dIWmw2ZmpHUUwtelZTclQ0dWwtMWZVQVhuVnU3OHBuUUh5OHFBbmE?oc=5",
+       "source": "매일일보",
+       "date": "2026-12-09T11:33:56+09:00"
+      },
+      {
+       "title": "롯데웰푸드 '칸쵸 초코호빵', 생산량 늘린다…\"주말 생산 물량 확대 총력\"",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OYXViSm5hWmNUc1RmQkpkTTlLTzVDODFueU42QVZtb2w3TlVrZGtRWE1iMFZNVTdfUGhpMDU0YVJjamFUQjl1eml2bXVmUzlFU292MVU3cDhCS1pHdU9IWjNpQU9YVEJG?oc=5",
+       "source": "뉴스포스트",
+       "date": "2026-12-09T11:29:01+09:00"
+      },
+      {
+       "title": "이마트, 트레이더스 의정부점 오픈…롯데웰푸드, ‘칸쵸 초코호빵’ 생산량 확대 [유통오늘]",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tR2hmRVc1QVk0QllzLWhaa3ViUUJXNWFHdkRLQUVpQmNvRk1sQzZPUF91cTI5WDBsTTVOdTFlWWhFQmREMTA4NzZ3aEJENmRuV1hJV2Rmb2FhZzVfOGxVamc0aUNMT1pqZGVZ?oc=5",
+       "source": "시사오늘",
+       "date": "2026-12-09T11:21:54+09:00"
+      },
+      {
+       "title": "‘칸쵸 초코호빵’ 주문 10배 폭주⋯롯데웰푸드 “생산 긴급 확대”",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UeEI5ZmlvX2R2ZGNDbDZDVFA0Tm9IZWFNZ1p0SGZlWHpMRnIzVTNOem9wUWtBbzdBS282THZmUU8xc2VEZ2pCNlBSMU1mSlhhbGstdA?oc=5",
+       "source": "이투데이",
+       "date": "2026-12-09T10:51:00+09:00"
+      },
+      {
+       "title": "롯데웰푸드 ‘칸쵸 초코호빵’ 생산량 늘린다",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JSlRRejMyVkIwdHVuTTVDVHg4Um9wTlVSUWZOMzlKUGpUT3k0d2tySm1PdXhRaTl5cDMxbldiQXRYejIzb3JCTDlmZTlqR0Z0cExLUjZ6VV9hZXVYWDlQUDRrZEdWQ2N3SkJNdXVzSXlZOEMwMGp2aGx3REQ?oc=5",
+       "source": "비욘드포스트",
+       "date": "2026-12-09T10:32:54+09:00"
+      },
+      {
+       "title": "‘대왕 칸쵸’ 호빵에 주문량 10배 몰렸다…롯데웰푸드, 주말 추가 생산 검토",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3ZVFtUC1oTDNONDlJN3A5OEc3dm1pNW1BSWNzYnpsSTc3bXBFRkM4WnE4ZlB1ZEtMUVU4NHZxai1XZHVKZ181YnZNdjNFRUpBZW1fQVoydjYzNng1TGc?oc=5",
+       "source": "뉴스투데이",
+       "date": "2026-12-09T10:24:00+09:00"
+      },
+      {
+       "title": "롯데웰푸드, '대왕 칸쵸' 호빵도 터졌다…주문량 10배에 생산 확대",
+       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Qc3puR2tRQzFFY0ZjdkhQRDIyLVZGYnRYNEdSaFNKejd4YTBEU1BTd250MjZURk5NQVhVOFk2WEpoUDIxakhNWkkzbC1MQQ?oc=5",
+       "source": "전자신문",
+       "date": "2026-12-09T10:19:04+09:00"
+      },
+      {
+       "title": "롯데웰푸드 '칸쵸 초코호빵', 생산 대비 10배 주문에 공급 늘린다",
+       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZUwwZ2xDand5MXFLZ2ZhVFVibklZNnIwRXR3c2tJTVV3RTlxRzFCYVYwZkZUQ1N6Z25lSWFpNWNzRDVvWnVHem9iVlZIWktLclpwQ0pRZldYMTFkOFF4aNIBeEFVX3lxTE5xRUc1NG5xZjJaY2ozc2tNQnptb2NFRlhtQmU3YUVDOGw4UUhrT0JNM2RrMm53R1BheVRUWnA2cUZOVUlWcUc0MEQ0WG92M2NFMjBmMklVRU85TzhIUzNkT0t3T1BfaW5ic0ZhVjlid0xzb2xMQ3pXYQ?oc=5",
+       "source": "뉴시스",
+       "date": "2026-12-09T10:10:02+09:00"
+      },
+      {
+       "title": "'칸쵸 초코호빵' 품절 대란에…롯데웰푸드, 생산 긴급 확대",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40d0I2bVA2Y3FpTFpKbjJ6YV8wcFJadzA0b2FzYTFTOFo5ZGl3YXczamhVZFZkdW1iNlZncXgxVFg3WmpFZ01uUGltNTE5VzB6NXhVQmV1UTFXdUnSAWBBVV95cUxNS0Q1STVTUE5MbE1pTEhTM2g4OEoyZWM4dWNoUm9rMzFLcmZqNDlVd0pGcmw5dTFrWHVCTHpjMUplTzFXRkJsTHpWZmVoSkJZN2JRX0JLYmtnUGE4RU1ZdGY?oc=5",
+       "source": "연합뉴스",
+       "date": "2026-12-09T10:00:06+09:00"
+      },
+      {
+       "title": "'칸쵸 초코호빵' 주문 10배 몰렸다…롯데웰푸드, 생산 확대",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUY2tZb3BSUU1QS01GQU5pRnJzT0w3cEdVckN6LWZkVGlueEhuVUx1dERYRjNlcGVkYVdSeFhLQUp2R0J1VW10MldGVXloRnJnbDgwQkFSVThJUdIBVEFVX3lxTE5xTWlJamZMX093dExqTjczYnN6R0MyeGJlNU1SUjJGb2M0OFRoN0hQSUFUXzRzUlkzcy1DYVZFRjNrbnpvSnNCTEt6U2tMWXpSNWZxYg?oc=5",
+       "source": "더팩트",
+       "date": "2026-12-09T09:36:15+09:00"
+      },
+      {
+       "title": "300박스 준비했는데 3,000박스 주문… 롯데웰푸드 '칸쵸 초코호빵' 긴급 증산 돌입",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMHVYeHk5UEJ5VC1JbzhsZE56dTIyYkcwelh0WEdsNVRxY2UxV1h5VGk5djNzTWZTU2N0LU83Q2lMbXZteHdfUHFScWpFcGRFNWhDRmFUVHAtQk5VdEdaRTlhaHh2YW81WVYw?oc=5",
+       "source": "맥스무비",
+       "date": "2026-12-09T09:11:23+09:00"
+      },
+      {
+       "title": "롯데웰푸드 '칸쵸 초코호빵' 주문 10배 몰려…생산량 긴급 확대",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kYV8wOUJtQ2tyTFlTVWNRZDNXLUh0WEo1empmcm1yMTBSNUxIMEQyOEh4N2dkd1JOZnVXWWtySjdvVEg2WXFGanVlc2Y5SUJyY0ZvMFg1bTNlMHRuV2s0?oc=5",
+       "source": "뉴스1",
+       "date": "2026-12-09T08:49:25+09:00"
+      },
+      {
+       "title": "오리온 '안정' …롯데웰푸드 '체질개선' 방점",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RaXA4MXJ3VmhCNTUxX1Fqck13TnQ3SjlpNUwzc3V3WjhBMU1TMEFSQUd3ejY0WURTbF92NllBbTlWNFBDWm1UYWstMHl5N2NNTUcyMFpqX3FYRFoxUmcxdExsc2dyQ3MxQ3dOeFRyTkpVTTA?oc=5",
+       "source": "대한경제",
+       "date": "2026-12-09T05:00:16+09:00"
+      },
       {
        "title": "롯데웰푸드, '해피홈' 빼빼로 수익 나눔으로 14년 연속 특별상…상생 가치 인정",
        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZkp1TEt6ZGFEZ0l2Q1dwY3NpcnFqMnk3azZ6elRHOHlDd3NNSDc5ZzAzT1RhWDE1VHZmenlyeU5Vd1ExNno3ejRhWHJ4MTdfU1R2VUxDMWVSSUltYzRwU0FTRUlDaHZfZDk0?oc=5",
@@ -15299,5 +15491,5 @@
    "months": {}
   }
  },
- "updated": "2026-12-09T01:29:20.388251+09:00"
+ "updated": "2026-12-09T15:28:49.652458+09:00"
 }
