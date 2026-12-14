@@ -1064,7 +1064,7 @@
      "n": 223
     },
     "2026-11": {
-     "n": 369,
+     "n": 370,
      "articles": [
       {
        "title": "아워홈, '2026 KIMA 한국산업주요기업평가' 푸드서비스 기업 인정",
@@ -1545,6 +1545,12 @@
        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2QmpUNmo2enVESmlLd0FUazNSdnpfSC02RjIwUGFNTVYwVGdELXVMdGxWX21ySE9DcnI0LVlmRDg5OW5IN0ltNTJXcmhmSTc3LWRtZE9KcXd4ZWZLZjhSRXJBeEd2TGvSAWtBVV95cUxOR1E3MzJFalp0T29CN19mRHl3WWJ2cmtZZnZYNDhRWnM3UWlHeFFRdFYyc0YtdmFuVU5ybnNVSjUtUXN2QXRFYV90c2RHV25UbWxOUldhWnVibXl2ZGFDbEdXWjZheV85VFhMbw?oc=5",
        "source": "핸드메이커",
        "date": "2026-11-26T08:55:56+09:00"
+      },
+      {
+       "title": "김승연 한화 회장, 아워홈 첫 현장 방문…글로벌 종합식품기업 도약 주문",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Dd0tlZFZMMHc5N1luQ1dLdEFiRXNwODlrZ0lMV0pWMkNZc2JPS1lTOXgwM2doTnd0VGdVWGtPU0VWT1dueTV0SXI0dVFBSWFKclRQWUFiYlBxMFphMnJ1bDB5eFI3Zzd5eFo5MGJR?oc=5",
+       "source": "코리아포스트 한글판",
+       "date": "2026-11-26T08:45:00+09:00"
       },
       {
        "title": "김승연 회장, 아워홈 사업장 첫 방문… 식품 연구개발 현장 집중 점검",
@@ -6145,13 +6151,31 @@
      ]
     },
     "2026-12": {
-     "n": 118,
+     "n": 124,
      "articles": [
+      {
+       "title": "[유통 브리프] 롯데웰푸드, 이마트24, CJ프레시웨이, 신성통상",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISE85VVNramc1Rko4bWtLMlg1aFZXanZRQ2N0RkVUS0lsaGFyU0FSdUhfWm5tN1kyejNsWEo0OGJwcGJPUG9LeWpueWZubW84UWFNZ3lRT0FKOFFyWmJ5dUprNTBXUWJQT0l0WQ?oc=5",
+       "source": "ER 이코노믹리뷰",
+       "date": "2026-12-14T14:54:15+09:00"
+      },
       {
        "title": "CJ프레시웨이 식봄, 연말 고객 감사 이벤트…최대 100만원 포인트 환급",
        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oTHdvUFplbE5NYjl0QmRCRGNLSUxTelJNYXNLa2g1MnlRRWhpWEUyOER1a1g3dUIxUklMTmhPeDBJdHFfZjRTLXNad0FMZjUzLWR4NHc2MFFnSlZYSDlYZVRDTnVDYVB6Q0EwZVVWVTNsaDhYZlN1Q1E3ODI?oc=5",
        "source": "한국금융신문",
        "date": "2026-12-14T13:37:10+09:00"
+      },
+      {
+       "title": "CJ프레시웨이 식봄, 연말 맞이 고객 감사 프로모션 진행",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85LWt0S19HUWVpQW0yU2k1NUg0UjlwRHVmUF9XQW9uSS1DTUhsSjlBa3NmNUc2RXQ1cUJzbmYwVjJNOU9EdnUyWllCRm82S1NkR0ZSQmV1V2pHQzlHVFdtVkc2dXdlMWtYNmFucQ?oc=5",
+       "source": "뉴스락",
+       "date": "2026-12-14T11:41:11+09:00"
+      },
+      {
+       "title": "외식사업자 잡는 CJ프레시웨이 마켓보로 ‘식봄’, 연말 고객 감사 프로모션 진행",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kS1pOY2NCaFByMUJHWnExMnZuRC1kQUlEOWkyNzUyV0dSYzZIb0x4OUlhVllmN2J2eHBNTUsxVGVHVmtRMS1NSkpPeWFiWFdBV0RDUlZzM1JmXzBIdzBNMDZlaXVmNnhwdkE?oc=5",
+       "source": "포인트경제",
+       "date": "2026-12-14T10:09:50+09:00"
       },
       {
        "title": "CJ프레시웨이 식봄, 연말 프로모션…최대 100만원 상당 포인트 환급",
@@ -6160,10 +6184,22 @@
        "date": "2026-12-14T10:07:46+09:00"
       },
       {
+       "title": "CJ프레시웨이 마켓보로 식봄, 연말 고객 프로모션…신규 고객 확보·재구매 유도",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqLVAwQmJUVG5URUJiQXItTDVWZTRrenZrelRZUWxyNE0ydFA3cXVLZlplTUtGazB2NmZrTWtfMXZIcTVNVXliQjZVazduenV0Z0l2TlctbV9PNUcyMkJraFpOYXA4YTNxYVQ4eHZ0MNIBb0FVX3lxTFBqLVAwQmJUVG5URUJiQXItTDVWZTRrenZrelRZUWxyNE0ydFA3cXVLZlplTUtGazB2NmZrTWtfMXZIcTVNVXliQjZVazduenV0Z0l2TlctbV9PNUcyMkJraFpOYXA4YTNxYVQ4eHZ0MA?oc=5",
+       "source": "더퍼블릭",
+       "date": "2026-12-14T09:50:03+09:00"
+      },
+      {
        "title": "CJ프레시웨이 식봄, 고객 감사 프로모션…최대 100만원 상당 혜택",
        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90dS15aWRmZFZZVWpJaldFdHB2VWtnME54MC1FVFNZcWJENURDblVyNC1PUjFLUDkycUU4YUhqOFR2ZW91aDNSNGxkSzBtejJKcEVwYW1qV0MwY0ZuaFlB?oc=5",
        "source": "뉴스1",
        "date": "2026-12-14T08:55:43+09:00"
+      },
+      {
+       "title": "CJ프레시웨이, 디저트용 과일 매출 증가… 해태제과·삼립·오뚜기 디저트 신제품 출시",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJUU1EZC0yOGxmQy1NOEJtcS1oZlJWRTh5aEVPX21oY3hRa1FmWk01OGVqTWZIUVFndWdENjhxbkM1RFBob2E0T3gyeGFMUjJ3Q3BwcjFVZ3BCSUF1OGZadVNEaThuQ08yeS1jWmtOcnI?oc=5",
+       "source": "비즈트리뷴",
+       "date": "2026-12-11T16:17:33+09:00"
       },
       {
        "title": "CJ프레시웨이, 디저트용 과일 매출 37%↑…망고 64% 성장",
@@ -6248,6 +6284,12 @@
        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jVDNvTERnZEpvT0NHdVowQ1ZvRm5XWS0weTJGVXJiUHp1aTM0WmVfaER4aHB2UUI5M0pJbkYyWmxnTFgwaWJSVm55OGFUWjhSSDNZMXdmZGJoZmFE?oc=5",
        "source": "뉴스1",
        "date": "2026-12-10T08:37:47+09:00"
+      },
+      {
+       "title": "CJ프레시웨이, 디저트용 과일 매출 37% 늘었다…망고 매출 성장률 64%",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ubWtrOERSZmF1MS1abWNJVkVHSmdvNjdYTzEzdmpyM3FBWGhvZ09jQzJSOXNETDB4TzVrbU1SSFJ5VFBGUXJJX1ZFUm9EYWZTMklnaGl1TktOa00ydnBCTEwwRUN6bjRjcUw3dC14TllaQUXSAXdBVV95cUxNc1JUblhkaElxcExWbE90Y0t4bGFRRUZ2eVd3eHk0VHBUbC1TQV9WQlREc2ZEaExnUlBiY3dqejBGOHlnbVdaU0F3V0tmaVhUSERDRUd3LU5lRXZ2cktqdzdGNUVxbktJaG1Gbk1BRDhXeTNVeHhJNA?oc=5",
+       "source": "핀포인트뉴스",
+       "date": "2026-12-10T08:10:09+09:00"
       },
       {
        "title": "\"주방 없이도 구내식당 운영\" CJ프레시웨이, 급식시장 경계 허문다",
@@ -11198,8 +11240,20 @@
      ]
     },
     "2026-12": {
-     "n": 107,
+     "n": 111,
      "articles": [
+      {
+       "title": "현대그린푸드, 고령친화우수식품 31종으로 확대…케어푸드 경쟁력 강화",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JWXRyNEFFaldMajRlQTcyVjBKWV8teVhyQS1raTRJeENJVGlWbkdaYkxhaGxMUkw0VmFCb1NKSjlnQmpVdWVsaUotOTBWdU1rRlk5TzJCYnRoQWxyUFZhdkl6LVFiOHlFb2FB0gFvQVVfeXFMUDFZaE45d3lobUxVSVE0aHlqd0l6ZnlHM3JUd3NlbHh0X19BTFRuaTBoUEVLTDF5aE1IdEd2S3hweVhIamU2dzZ5cmtyNTBFXzUxb1BtMkRjMXhQSW9oMkhDNE9hWnlnQnctOVVfSjhN?oc=5",
+       "source": "더퍼블릭",
+       "date": "2026-12-14T21:37:41+09:00"
+      },
+      {
+       "title": "현대그린푸드, 고령친화우수식품 31종으로 확대···케어푸드 시장 공략",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80dVhsTjZOQWJaWHc5c1RlR3ZfOXVUZjBLWDMxNWxjSlB0NUNDZlpOazRRX2t1TllWQ290azR1WVJyaHRHVDJ0OFg5Um9YNUlCRWRpOFRIekhYUTdkTzNnWUkxZVdBMktmenZfZA?oc=5",
+       "source": "스마트비즈",
+       "date": "2026-12-14T17:39:15+09:00"
+      },
       {
        "title": "현대그린푸드, 향후 3년 내 '고령친화우수식품 45종' 확대",
        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUDF1dlVxQldOS3Q2QUtMWEtFaUJYeEo3bHJuSnZhR01uWWMxbUIxWVpFaFRXdnlDSzhuTURSMnctdF9DNDhIQTlKd2FUNGZQRmZtNXlsRlZiX0dsa3pUd1ZMTGtfc1J3NXJJ?oc=5",
@@ -11231,6 +11285,12 @@
        "date": "2026-12-14T13:52:01+09:00"
       },
       {
+       "title": "현대그린푸드, 고령친화우수식품 15종 추가 지정…케어푸드 사업 강화",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81TkdqQUVsVW9leUtZajFUSzl5R29mbG9QdXZpWGR4eVd3dmRURHRxV2JLQ2ZpUDRfWmlSTnYyRGNUUFJtYU1yU0taNmNlZERlT2lTU1MtQ2dKeXJJYzAwcWhocmxoME1hazNHM09EMnE?oc=5",
+       "source": "스마트경제",
+       "date": "2026-12-14T13:00:26+09:00"
+      },
+      {
        "title": "현대그린푸드, 고령친화우수식품 31종 확보…업계 최다",
        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ISlBweGVrUGk0RWp2Qlc5aFhwTUJQNWxZUElKWklnX0k2WmlrdVh1TjRKV0x1Q284ZEMzQ3N1TW02aVJLa3JQNHZhbjhZalBCM3ZDZA?oc=5",
        "source": "데일리안",
@@ -11247,6 +11307,12 @@
        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaUTVNa1VQSmU0bm1FQ1pLeEFJbURTUm8ySTRrVmlEWlhFbFJPUG00S3E4bGxwdUVFcnVfSER5SmxKQjVFbXMzZTVLX0VrMmlld1FZV1dCbEREaEVsNDRIUjdCTjlQV01rNjdZaQ?oc=5",
        "source": "뉴스락",
        "date": "2026-12-14T11:28:06+09:00"
+      },
+      {
+       "title": "현대그린푸드, '고령친화우수식품' 31종으로…3년 내 45종까지 확대",
+       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80NWxaTDNIcnlBNmQ4dDdJeDBFWkVfclRRWHlrR2FTdnY4U1VPVmFVeFdialliRUVneUlacTJqRERLejZRVFVqdmR0REdIU0lISnRZ0gFYQVVfeXFMTXNNM0haTFcwMWZ1S3NWaDN0azBudTZqYnVEbllER2xYSEY5YW9VUkRDMVFLWVY2a3ZuU0FPbUdSNWNnNEQ4dkluQ0dnR1duQXUtRkZINnROWQ?oc=5",
+       "source": "SBS Biz",
+       "date": "2026-12-14T10:57:00+09:00"
       },
       {
        "title": "현대그린푸드, 고령친화우수식품 31종 확보…업계 최다 인증",
@@ -11853,7 +11919,7 @@
      "n": 447
     },
     "2026-11": {
-     "n": 580,
+     "n": 581,
      "articles": [
       {
        "title": "롯데웰푸드, 아이스크림 4종에 크리스마스 한정 디자인 적용",
@@ -12268,6 +12334,12 @@
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDeWlwakp0Um9YbTAxd1FFUXJtY1VraURjcVZXcG5OODJsaWZXMlVwVUVxcjZVdVNTOUF2V3R2RVJRdGpHZW9YT1dvdGpBVXFyTUw5SENELUltSGk2NFd6WE03NF84ckJwLTJPcGRNM1k?oc=5",
        "source": "Investing.com 한국어",
        "date": "2026-11-26T15:08:00+09:00"
+      },
+      {
+       "title": "롯데웰푸드 ‘쉐푸드 치즈통돈까스’ 출시…압도적 치즈 경험",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fb0pRNTNhcml6eExiQ0pkaW5KbmlNcldJR3lUaF8xcUhod3N4cDFPeXBrZXF5ZWlvVTF2ZmJ3cEFrbmYzNVZLcGJpbEluT0FVc0Zxa0g1RDJUNTZvdkxWTnFZcUpnT1E2S0thSw?oc=5",
+       "source": "베이비타임즈",
+       "date": "2026-11-26T15:02:58+09:00"
       },
       {
        "title": "‘통모짜렐라 47%’ 롯데웰푸드 쉐푸드 치즈통돈까스 인기",
@@ -15338,13 +15410,43 @@
      ]
     },
     "2026-12": {
-     "n": 122,
+     "n": 131,
      "articles": [
+      {
+       "title": "[나눔트렌드] 롯데웰푸드, 소아암 환아 위한 ‘사랑나눔 끝전기부’ 10년째 이어가… 2천만 원 기부 外",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0YVZORXVndzFqc2FGaFVtcnNHMUthSFkza3dqemlaMm5LU2I4SXhQc203WVM0eDhlVGZYc1M1Y2lDREFnSVpEaWZjUExCMHl5Znp3V1JTT0JjRU5qaW5YNjgwcGEyUlBBLXBhaw?oc=5",
+       "source": "베이비뉴스",
+       "date": "2026-12-15T01:58:13+09:00"
+      },
+      {
+       "title": "롯데웰푸드, 소아암 환아 위한 ‘사랑나눔 끝전기부’ 10년 연속 이어가",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fc1N2MkRsRGtQVWNpWGJTd3RRYm9wUV9sSkw1Ulc3QnZtSzlKVEhkWmVvajdhOVg0SHRHU2d0SDREOS15ajM0TTFJdUduNFNwNHJSemJBLURhVjVyYklUME4xVU9UNzVPSlJuVw?oc=5",
+       "source": "식품외식경제",
+       "date": "2026-12-14T17:47:41+09:00"
+      },
+      {
+       "title": "롯데웰푸드, 임직원 끝전기부 10년…소아암 환아에 2026만원 전달",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14Y3FqeXpoVEVRMnFibnJXOS11YmVkUnlIQTZ3UXZzbnZ3aG1GbGhJUVZkbS1uaHQtN2FIcEhzam0tejEtZ1BETzBhekVPaldNVHJLdHYwR1lrb01Nb0VWYXdneTN0VnY2WjlLYlAtc9IBb0FVX3lxTE14Y3FqeXpoVEVRMnFibnJXOS11YmVkUnlIQTZ3UXZzbnZ3aG1GbGhJUVZkbS1uaHQtN2FIcEhzam0tejEtZ1BETzBhekVPaldNVHJLdHYwR1lrb01Nb0VWYXdneTN0VnY2WjlLYlAtcw?oc=5",
+       "source": "더퍼블릭",
+       "date": "2026-12-14T17:16:03+09:00"
+      },
+      {
+       "title": "[오늘의식탁]대상ㆍ동원F&Bㆍ롯데웰푸드ㆍ오뚜기ㆍCJ프레시웨이ㆍ스타벅스ㆍ현대그린푸드ㆍ동서식품ㆍ매일유업ㆍ샘표",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Y3FJc1REelZBN3E3eUlpZ2twc3A2b2dnUDRVcGJ6Zi1zY1NXSzZfa0lBWU16YUZEZVlJSGpPRlQ4R2N1TVVrb3VCVEJ6cW5KXzV6ZzBqc3RhT2VQNDh5cnlEaE54eFdHTm5BTldKcFctalE?oc=5",
+       "source": "대한경제",
+       "date": "2026-12-14T17:13:01+09:00"
+      },
       {
        "title": "롯데웰푸드, 소아암 환아 위한 10년의 동행 [뉴스큐]",
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRTV6N0dkdmt2VW9VUlp3UlhSaGVKNUVRSmNDcG5PREI4LTd2N2VlaEtzZGNJblFkVUlDcUw0WV9vRm5VeThCdVo2S1ZQMWRKWnBhXzZRRklOc3FqUmt0cjBlOG9EMVczTHc?oc=5",
        "source": "www.newsq.co.kr",
        "date": "2026-12-14T16:55:33+09:00"
+      },
+      {
+       "title": "[위클리오늘] 대상웰라이프, 롯데웰푸드(12.14)",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WeE5hWFZpejl5X21icjRYcDhaWDE2UHJqYXRnUnZKQldMUUkxRWhFYXRYZTNaT0lXWkt6NlZ2VnJNNEtCQXlNMm9lc3hVeWZEeUxsTmN0clRsZy0xRFNMc0dUSEh0Q3AzeVRLWmlRZw?oc=5",
+       "source": "위클리오늘",
+       "date": "2026-12-14T16:49:48+09:00"
       },
       {
        "title": "[오늘의 ESG] 매일유업·롯데웰푸드·배스킨라빈스·효성",
@@ -15365,6 +15467,12 @@
        "date": "2026-12-14T15:33:46+09:00"
       },
       {
+       "title": "롯데웰푸드, 10년간 끝전 모아 소아암 환아 지원",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zeEw3NlRLVzZ5MGNfdDNiUDRfbHhRbEw4YTFWaWR2NjhuX1RHYzBaNXItcU9IUDlYMU5WWWlFeFpKbFc1SV8tUEhBNU5nU1VKbU94ZkdTY2JoTV9aaktaQ0gxOHlsQWvSAWtBVV95cUxOY2JiajFwVG5KYWNmSFBqbExQZFhBZi1uNElIV2Q1SjRkMlJKTkNUeTgxU3d3MFAyMzk3bExMWjUwTXRfN3poNnJyUjRsazFuampMRmhJSHdfWUFKWFJVcXkxUkVhUG55enVsWQ?oc=5",
+       "source": "현대경제신문",
+       "date": "2026-12-14T15:05:34+09:00"
+      },
+      {
        "title": "[유통 브리프] 롯데웰푸드, 이마트24, CJ프레시웨이, 신성통상",
        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISE85VVNramc1Rko4bWtLMlg1aFZXanZRQ2N0RkVUS0lsaGFyU0FSdUhfWm5tN1kyejNsWEo0OGJwcGJPUG9LeWpueWZubW84UWFNZ3lRT0FKOFFyWmJ5dUprNTBXUWJQT0l0WQ?oc=5",
        "source": "ER 이코노믹리뷰",
@@ -15375,6 +15483,12 @@
        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JQXo1cVYyV3NEaTdqTkw3Y1FxaHNoMU9UeEVXQ0VkTjlPV3IxU1duRkpVT2JfRDBiWVd4SDN0S0NHY0c2b3VldUVlemtFNW9NUEhWcw?oc=5",
        "source": "이투데이",
        "date": "2026-12-14T13:07:00+09:00"
+      },
+      {
+       "title": "월급 끝전 모아 소아암 환아 지원…롯데웰푸드, 10년간 1억8000만원 기부",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10VXd4OWlrU25uUFc2ZDR5VkYyS3ZsVFZGT1V3NVIzM2F3dkJpZDkyRWh6cEU0UVo4S0dpNDl1ZFhCUjhidC1ObTJSRHNvSl9IRW54cE5hdURiY1BYQW9YeHdlNlc0ZVZkTnRB0gFUQVVfeXFMTUc1SGVTM0FiRnJEcExXS3lTSFJ5Y0UySmt2WG03bVFTdnZUa2Rob0xaVGdfMnoxdnVVd0JvRWYwWDZOUnVVU0Y2a3dfUzZoM1NpSXot?oc=5",
+       "source": "세계일보",
+       "date": "2026-12-14T11:46:50+09:00"
       },
       {
        "title": "롯데웰푸드, 소아암 환아에 ‘사랑나눔 끝전기부’ 2026만원 후원",
@@ -15417,6 +15531,12 @@
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTG9PLUhmSmoyYXVFeTZNYVVtZVRqSW9vYVFwb0o5bnFaVlF5R1ZnM3Q2SjZxby01c2tRWHo2R0pzZjBscldpUDlFU19uYmk1SWdjMjR0cmZiUDFYODEwTnVnWDNfdw?oc=5",
        "source": "싱글리스트",
        "date": "2026-12-14T10:23:34+09:00"
+      },
+      {
+       "title": "롯데웰푸드, 임직원 급여 끝전기부 10년…소아암 환아 19명 지원",
+       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WlFMM1pOZjVZVlNCU3pTdW5qMFpGYWw0ZUtnR05xUm9Fd09HOW5vamNkaUdsVWNMcEsyWE41Qi15dlFtVG5STk8xSFVoMXBxWTZuQzh3NkhUUdIBWEFVX3lxTE9Ia1VUMnJPTzd1X21EMmlGUGc0R0k5c3VNUEc1RlQtYnlyU3BELUplRnhidnZQd2hYbUJrRkF0U3pwbXFWUk1SMkN2MnNabkliM3NGbjJ0R0M?oc=5",
+       "source": "아주경제",
+       "date": "2026-12-14T10:13:40+09:00"
       },
       {
        "title": "롯데웰푸드, 소아암 환아 위한 '사랑나눔 끝전기부' 2000만원 전달",
@@ -15759,6 +15879,12 @@
        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kYV8wOUJtQ2tyTFlTVWNRZDNXLUh0WEo1empmcm1yMTBSNUxIMEQyOEh4N2dkd1JOZnVXWWtySjdvVEg2WXFGanVlc2Y5SUJyY0ZvMFg1bTNlMHRuV2s0?oc=5",
        "source": "뉴스1",
        "date": "2026-12-09T08:49:25+09:00"
+      },
+      {
+       "title": "롯데웰푸드 ‘칸쵸 초코호빵’, 품절 대란에 생산량 긴급 확대",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ta2xVeEswVkJzbTB3eXdhN2JQWkp1Zy1GMldTLXcwWDlWWUFfS3JVQk9NRHlfaXFhMGdlbHVLdVJLWFRQTFAzM1YxU2tiQk1hcTAzT0tKUHJsTk9GVm9PVnFzNHNZeTYwd3FmbA?oc=5",
+       "source": "푸드아이콘",
+       "date": "2026-12-09T08:49:23+09:00"
       },
       {
        "title": "오리온 '안정' …롯데웰푸드 '체질개선' 방점",
@@ -16653,5 +16779,5 @@
    "months": {}
   }
  },
- "updated": "2026-12-14T18:51:35.365884+09:00"
+ "updated": "2026-12-15T07:14:06.448917+09:00"
 }
