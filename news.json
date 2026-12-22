@@ -1,7 +1,60 @@
 {
- "updated": "2026-12-22T12:02:59.662743+09:00",
+ "updated": "2026-12-22T21:31:22.033667+09:00",
  "topics": {
   "업계 동향": [
+   {
+    "title": "옐로펀트로봇, 휴게소 63곳 넘어 급식시장 겨냥",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SYlY3aTJWc3VaS0cyWThNc0ZHYXBPWnY1QldHbGh4cG9GbFAwV2oxNmxBQTBWaW5HQlUtT0RjYUFPUTNHNjJPcDlzTnY1VG9HYWc4YnZicWFSWnJ2eUpiWXlHclRrUUM1?oc=5",
+    "source": "https://www.newsphere.kr/",
+    "date": "2026-12-22T19:29:47+09:00",
+    "query": "단체급식"
+   },
+   {
+    "title": "상주 샤인머스캣, 단체급식 메뉴로 내수 판로 넓힌다",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBaVdhZ0lvUWxyWVQ5UC1mMTByNTQzMnhvUy1LTFlCZmJMdHhrNmNKTW5Yb0xuZ2lnVk1EWHhVQUJ3Qksyay1kbjJRUUZha1hWME44NTIyVi1oUUNFN2JZM3R5VWRFdUlOYV9sWg?oc=5",
+    "source": "한국농어민신문",
+    "date": "2026-12-22T16:39:29+09:00",
+    "query": "단체급식"
+   },
+   {
+    "title": "상주시·CJ프레시웨이, 샤인머스캣 소비 촉진 나서",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiSVB1bWMyaGxUbkUxZVZhbnVnTGNsYVpaSm41bFgwODVvVVhIenJsVEhpTFJSRUZ1R05jNWNHQWc0MFNzRGt6cmpHUlFfUzE5MmFpektTU2YyZWl6VDBhWGw1SW9DZ09RSkk4LXNYR3E?oc=5",
+    "source": "신아일보",
+    "date": "2026-12-22T15:07:01+09:00",
+    "query": "단체급식",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, 블루리본 프로젝트·온더고 리브랜딩으로 브랜드 어워드 3관왕",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UYnhxV05GZE96LVVXOFlmUmpnT2JNM280bEpUMWdVVm5HNFFUQzFLazUxX2R5N2NZTjhkVTVJSkhOb0NDeDNGUklJNWFGakVtY1ZxaEVna0J5SGtGLURKNjhnY01nUzFHSGJMWUFfcEk?oc=5",
+    "source": "비즈트리뷴",
+    "date": "2026-12-22T14:06:54+09:00",
+    "query": "단체급식",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "상주시, CJ프레시웨이와 손잡고 상주 샤인머스캣 알린다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaXpVVVp0WGo5SHllWFFSSjZOTEtxYXlRU0Z2a3h1TkJXMmJ4LVUtMTlmOWViWVRNMUJfeGE1SktRcmVGNnJXY1ZSR1YtUVRlRFpjQVV5NGctc0Y5VnZTSFZzNmRWbEVqaXc?oc=5",
+    "source": "대한투데이",
+    "date": "2026-12-22T13:33:27+09:00",
+    "query": "단체급식",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
    {
     "title": "한화리조트, 거제 벨버디어에 아워홈 뷔페 '다이브' 개점",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KVVFxQl91SU9JMFFyLVFtTHNlWUFrQzhkS2JBTl9mSUdjWDl6aVpXbm9XSDIzMFRrVms3MlZpakxLZzZWWWpqdzZ2dDVNQ1BxaTdQY1JueGRrZDTSAWBBVV95cUxPYzVLaVo4OEpSWXFmWUV4N0JTTmZTejVmSUlTZDdMb0RzajVNdDJaOUxhWUNRNW12eG9qc3JNQnFSNVlIZEt1dnZjM2tTN3hqcTVVUWZnYXhMYWN4RE1xVzM?oc=5",
@@ -40,6 +93,13 @@
     "groups": [
      "Big9"
     ]
+   },
+   {
+    "title": "업무상횡령 고소, 위탁업체 직원 식자재 반출 검찰 송치",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BT3I0WXJfUTU0cy1UWW9FaDlYS1U3YWhhekxMMzVQcVU3aDhjSDBqUTU5VUUzOEhieE92aUctM0JxQjVKS0E1TERwUjZiRDg?oc=5",
+    "source": "로톡",
+    "date": "2026-12-22T08:22:24+09:00",
+    "query": "구내식당 위탁운영"
    },
    {
     "title": "나주시 어린이·사회복지급식관리지원센터, ‘조리실 위생·안전 특화 프로그램’ 마무리",
@@ -102,6 +162,26 @@
     "query": "단체급식"
    },
    {
+    "title": "아워홈, 글로벌 3관왕… ‘블루리본 프로젝트’ 계속된다",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eVgxc1Q5MldTWU8zM1pPYi12M2FSTWl2ZWlrUDhxS29RdFBLMzJ3ckFEbnFTV1RuYU12SlY5c25OSVpNUzdPX0hKRkRDLVFTdDJ4V3VkVElMcXRCRUpIalFoR05PeXFJOHQyT2N3?oc=5",
+    "source": "이코노미톡뉴스",
+    "date": "2026-12-21T14:43:23+09:00",
+    "query": "단체급식",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[단독]'회생신청' 대동, 구내식당도 중단…임직원 오전 단축근무",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZQzByZENELUlpejRZTEdnY0NWbVRqdTR1Zmp2SENkd2pnTFltUDV2TTZEYlJsc3NHYjRfZ0dDeUhycDg0ZVEzNzBmcWhXelRBZGo4Q0JhN3J5b3lnNnJ0TTgxZFVPZTFfV3fSAW9BVV95cUxNeDRhWEREOGtoVENzSXBmM2R3SS10bHFuR3ZtSFRaRWxhZVpwaElESnRqN25GRVU2SDN6bWFaanpxcVoxVUhTbmdTbTFrdndEWUU0a0Zkc003OEIyZnNCN3hSd0FTUW1xaUhDbGxzQTQ?oc=5",
+    "source": "머니투데이",
+    "date": "2026-12-21T14:38:46+09:00",
+    "query": "구내식당 위탁운영"
+   },
+   {
     "title": "대만 먹거리교육협회, 수원시 '학교급식 잔식 기부사업' 벤치마킹",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OX0FiV0hPcF9DdFRxY3FNSERpX3lrcGRvVlhVc2NUVEE0UHNZSmxzWWtpMDBTS1VSLW1QS1NYODVfV3RESks4MDBrbmQ4LWV5MkNMQTFyNXhjNTN0ZkZzS1lTRVVhQS1L?oc=5",
     "source": "수도권지역뉴스",
@@ -116,13 +196,13 @@
     "query": "단체급식"
    },
    {
-    "title": "[카드] 아워홈, 급식·간편식으로 국제 브랜드 어워드 3관왕",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rN1RmNzN4emNfOGZVLXZNa2ZsdlZpMU1qMG9vMzE1TkdFT2I5ZWFzS2dmZ1hQQjJnVzhhdnZtT28xQi1DTnJIVmJvclRTQUpWaEhRcFcycWNMMDFpTkVVZA?oc=5",
-    "source": "프라임경제",
-    "date": "2026-12-21T14:02:40+09:00",
+    "title": "CJ프레시웨이와 손잡고 상주 샤인머스캣 우수성 홍보",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5weWtueE9UTEZNcUhJQkJfNkFXeTdtbE9CbFZHU0t6YzM5LS0yeHJiVmxDb0lWYktuS0s5NFppV2g0MlhqU21YVWt2d29QWWU0NC15ZkxSRm5DZ9IBWEFVX3lxTFBvbENDT09uVjAyVjdwZ3dXTjhDNUstTUMwQmpYaHFXUENma0dVU1lVNmktejBNNWQtRFVHZS1teWVmb296QmNUSDNhakU2MUJ2dXVjQzZ1RTk?oc=5",
+    "source": "아주경제",
+    "date": "2026-12-21T11:04:21+09:00",
     "query": "단체급식",
     "companies": [
-     "아워홈"
+     "CJ프레시웨이"
     ],
     "groups": [
      "Big9"
@@ -182,19 +262,6 @@
     "query": "위탁급식"
    },
    {
-    "title": "상주시, CJ프레시웨이와 손잡고 상주 샤인머스캣 알린다",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52T3NHUm9kczI5VEtKOGVTbTZYN3ZvMnZ1WTQ0MGlkZV9aODN5MmROYUp3QzdrZkxxZlBrekJBRm5ObHhPZlVOUHBTNjVVdEg0dV9jZU9lcXk0YXlUR1Q2WEtmZ1VHUUhOekZiR0R3MA?oc=5",
-    "source": "내외일보",
-    "date": "2026-12-21T07:53:15+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "상주시-CJ프레시웨이, ‘맛남상생’ 캠페인으로 농산물 판로 확대",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBucXVadTNaLURwMlh2X05pa1VhUTNicnZuTHl3S2pxYzdndVRkQ1Q0dDRReWtzbGJ4a08yczlCc0hGNEVkRmpnM0h0Z3MwNko0Q2FGSk5DMHAyLURVbXNlVXJacmw3VFUteWhhbjkzY1JvNU3SAXdBVV95cUxPMWx0YXQ5aUFMQ0VIODF6V1NMUVlLZUJyRllINEJvaXNkWjllVTNMTW02ZGdYOF9JVUJPN3hzZmZIWDlwNFQ4cGpZUGtUM0xON3RrbHU2YU42eGpNa0dCbmJRLUV1dzlGV2J4ME1pM0VWbEl2cXpZUQ?oc=5",
     "source": "스트레이트뉴스",
@@ -240,82 +307,22 @@
     "source": "신경북뉴스",
     "date": "2026-12-20T14:30:09+09:00",
     "query": "위탁급식"
-   },
-   {
-    "title": "업무상횡령 고소, 위탁업체 직원 식자재 반출 검찰 송치",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BT3I0WXJfUTU0cy1UWW9FaDlYS1U3YWhhekxMMzVQcVU3aDhjSDBqUTU5VUUzOEhieE92aUctM0JxQjVKS0E1TERwUjZiRDg?oc=5",
-    "source": "로톡",
-    "date": "2026-12-20T10:06:58+09:00",
-    "query": "구내식당 위탁운영"
-   },
-   {
-    "title": "KGM, 연 250억 급식시장…평택과 맺은 7년 전 상생협약은 어디로 갔나",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kV0tRa2JzNmlSd0hFek9fckVRZXFEWXN1dVFGOTRQd3dHY2F3MTRpOG9DQ3FmUzNlMnR2SFY2eDZ6aWlZc2tiZy03VGtaRWY1Zk9ZREFhNEcwUWVkT292OWEtVWhKcmxXdFE?oc=5",
-    "source": "OBC 뉴스",
-    "date": "2026-12-19T23:38:35+09:00",
-    "query": "위탁급식 시장"
-   },
-   {
-    "title": "B2B 육가공·세절육 공백 뚫는 '신우미트앤푸드', 프랜차이즈·급식·식자재 유통 '다품종 맞춤형 OEM' 확대",
-    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5aZy1maE92bGozazExVGMyNkRJSHMzNy1mcVVxWFZGSjVxcG9hQjhMZVZhejhtaGZabkhDVjl0OXAxSWs?oc=5",
-    "source": "한국공공정책신문",
-    "date": "2026-12-19T13:38:00+09:00",
-    "query": "위탁급식"
-   },
-   {
-    "title": "CJ프레시웨이, 지역 농산물 판로 확대…상주 샤인머스캣으로 상생 전략 강화",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56aWtacFJZOUhXb01JajNYaS1WM0JPVzhILXRMZC1vRlJiWl9JeHVrTlBNbUVyYzY0Nk5mZWdoaUlkcmlRZTBtNFdYMzVRTEpMZEFkMkhmQVdNQTVuUzlNV0YwY3ZkYVZBem85b0lhZ1hYQdIBckFVX3lxTE56aWtacFJZOUhXb01JajNYaS1WM0JPVzhILXRMZC1vRlJiWl9JeHVrTlBNbUVyYzY0Nk5mZWdoaUlkcmlRZTBtNFdYMzVRTEpMZEFkMkhmQVdNQTVuUzlNV0YwY3ZkYVZBem85b0lhZ1hYQQ?oc=5",
-    "source": "메가경제",
-    "date": "2026-12-19T02:38:09+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "CJ프레시웨이, 지역 농가 매출 증대 지원",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmRTk3eTBfTVQ1TGJFTmNubUtMZkVyY2N3SG5FWV9OUzBSVWg2YzNhZzFiLVRpZDhRWnE1aVRqSE1vWGUwelZYNEdZVkhuMXFZb0VNUGhCT3U4VHljeVdLY0VhWF9oRUl1LXBXMw?oc=5",
-    "source": "ER 이코노믹리뷰",
-    "date": "2026-12-18T18:38:37+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "CJ프레시웨이, 상주 샤인머스캣 농가 판로 확대 지원…‘맛남상생’ 캠페인 전개",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUGhIYWdDczlMeFpSN0V1ZWJVQ2ZWR1B5NXdnMEdOc0Vra0VyYjN3WjQ0T1lEVUNwQVRQdHdoWFB4bi1jSWtuN1p4cDVIMUlXLUVxb1EtOUlGdkEyVnZYQUFLZHVWQzNRSHU0?oc=5",
-    "source": "백세시대",
-    "date": "2026-12-18T17:48:40+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "CJ프레시웨이, 상주 샤인머스캣 활용 메뉴 3종 선보여",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zNFlzZDNId3JTVFFnbkF6X29rWkhJNk03bXo5LVhlVXktTG5oM3FPTk9uRmk5dVBhSjVuVXpWNU5OdmxCRjd5VkFVS21BWmNfUXEteTFTZFRfakd1V3dreGlFRGZIbWZ3TUsxT3hnTmdha09fVXNEdFZn?oc=5",
-    "source": "로이슈",
-    "date": "2026-12-18T17:31:40+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
    }
   ],
   "트렌드·급식문화": [
+   {
+    "title": "아워홈, 블루리본 프로젝트·온더고 리브랜딩으로 브랜드 어워드 3관왕",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UYnhxV05GZE96LVVXOFlmUmpnT2JNM280bEpUMWdVVm5HNFFUQzFLazUxX2R5N2NZTjhkVTVJSkhOb0NDeDNGUklJNWFGakVtY1ZxaEVna0J5SGtGLURKNjhnY01nUzFHSGJMWUFfcEk?oc=5",
+    "source": "비즈트리뷴",
+    "date": "2026-12-22T14:06:54+09:00",
+    "query": "구내식당 메뉴",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
    {
     "title": "[미래 직업 칼럼] 식단스토리텔러",
     "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBfdUhnYnBTekVDR0w0TVA0WExDbkhhZW5MUjU0WWRJV0RhN0xBTlRZb19XS0h5bHEwSU0waFd3?oc=5",
@@ -378,11 +385,11 @@
     "query": "구내식당 메뉴"
    },
    {
-    "title": "대전시교육청, 2027학년도 대전 학생 밥상이 달라진다! 무상급식 단가 인상에 고3 석식까지",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3ZpYmZfYUpTOUxOQmZENjAtY25yTENKTWo5cWRybVpUbVpHMzVvN3ZoVUp6VUUyS2stOWRZTUVDR0ROQzE0X2UxSG01VkZ6N004VWIyMWZrYlFmUnpWVUdrb3NLYnhxRnRjamM0V1lNWURqcHVaTjF5YXg3TUxSYTRLRDlpZWpKSU1HVzRZV2J4cHRQb2VmbVEyWHNFdk5GSnA3SEp2a3M4YVVKdnZTSEI0aktQUjNhaU8xWUdiR1F5TWdLQlQ3bVk2TExnUWFPQl83RUhNQjY1VUZmMEE?oc=5",
-    "source": "SNS 타임즈",
-    "date": "2026-12-15T16:36:24+09:00",
-    "query": "급식 트렌드"
+    "title": "이탈리아 이스프라 EU 구내식당, 식물성 메뉴 절반…남은 음식은 기부",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVUJjT01kUEpVS1kwY3VtZlFnQjQ2dFUwOFFFeFA1RWhKYzI2bERNT0NfWEl1MGxlNURnaWFjVzFrWXpTcGhxVGNsNGlSMDZtYkN3ZWlIVmtFaTdDRV9XXy1VNjQzdw?oc=5",
+    "source": "비건뉴스",
+    "date": "2026-12-13T11:03:32+09:00",
+    "query": "구내식당 메뉴"
    },
    {
     "title": "구내식당엔 서산 양파, 컵밥엔 인제 양배추…온기 가득한 '상생의 맛'",
@@ -399,37 +406,11 @@
     "query": "구내식당 메뉴"
    },
    {
-    "title": "삼성웰스토리가 주목하는 ‘2027년 F&B 키워드’",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tdTJVOHB4UlA0SHBXaWtVcjE2Zkp3bHVKYlY2ZGFOR0RRRWRmdXRlMEJDeDAyTWNrSDNCS18yMVlmRnlkTURkUzBsejhmZUJwY0RjXzRVdHJybHBqNXNMQ2ZoaVZCTVhscWpNNQ?oc=5",
-    "source": "ER 이코노믹리뷰",
-    "date": "2026-12-11T08:51:00+09:00",
-    "query": "단체급식 트렌드",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "\"새벽 6시, 에너지연의 하루를 시작하죠\"'연구자 밥심' 책임지는 구내식당 '원팀'",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bak9NcTIwcFEyRFNaeTduUW1OSzlrQWdrRDBmLVo1TFhleHBHcWp4THFVeUExaExmRmVMTFpmWER6V0otUGtQUGM2cjZMZ1FXUDFVSjZhZ1JGUF9URDVBcW9sY0c5Sy1ubHc?oc=5",
     "source": "헬로디디",
-    "date": "2026-12-10T17:00:00+09:00",
+    "date": "2026-12-09T17:00:00+09:00",
     "query": "구내식당 메뉴"
-   },
-   {
-    "title": "삼성웰스토리, 2027년 F&B 트렌드 키워드 제시",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BTkJHcjU4V0JEcWFIejlCWWowMXNWeTZHcWgyVlNtRkprVEI5R2IxUVh2azM4QndQb0dQMTcxREtvNERYTFVnbVRVWEVxeWlkVmtpUW0wbFBUd1VWUU9qSzFLclh0STZ2Q2ktZFpuYWtWRGM?oc=5",
-    "source": "오늘경제",
-    "date": "2026-12-10T14:11:02+09:00",
-    "query": "구내식당 트렌드",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
    },
    {
     "title": "아워홈, 89개 급식 사업장 식수 11.4% 증가…기존 운영 인프라 활용 가치 높인다",
@@ -443,22 +424,16 @@
     "groups": [
      "Big9"
     ]
-   },
-   {
-    "title": "CJ프레시웨이, K-급식의 남다른 스케일 | 요즘 그거 어때? – 비디오 아카이브",
-    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNdHNXSy1mNU9rZk5WaWoyWWRsTnp5Q1Q4Y1QyQWtDLWFKNkNFRjQ5Z2ZIUENIRHJxa3AzbWRxb2E1U2xWQjVhNm5hOTlHd1ZFSEdPQ29ucjlTWWVVZ1ZCUF85VDhMRl9IU1FDUUt5RTBCYkg3aFc2d3B5WVRMYVRSSmE1Zm5EM2M0ZUNBYVMyNXpOZE14d0pZcE1ycU5XbTgtdUlRRlpxa1dKRFJsWHdqNjJONm5EUlVDd2RJNERycHlvVldoaFA5RldLVVJNSnoweHFWcTduTkxQclhkTnNzd2Rwdy1fcUlQSXlOMW9sUlVqS0NfeWRXVVJpN3BTZWRjUzBJd2xIMDR2MEN1eU9aSDFpTWFDNEN0S25NelVRLTVMS3M3OFktRnNRdmpzUC1jY1gxcnFjcThNV0g1WFpYSzFLQWNBbkNQS0EzTVduNnprU0U?oc=5",
-    "source": "CJ 뉴스룸",
-    "date": "2026-12-08T17:00:00+09:00",
-    "query": "구내식당 메뉴",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
    }
   ],
   "식자재·원가": [
+   {
+    "title": "서산시, ‘아동급식카드’ 가맹점 75% 확대…내년부터 지원단가 1만 300원으로 인상",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DbTFUbm9raHBUVjc4RUNUSExERGQ4TjMyVmMwZXl3T2hmemU5QmtkR1lXNkJaSEpxVUlGVE1URWxTb3IzX0Eyb2VEQU9pQUpTaWIwNlp2YzJ5dG9nV3BwV2RQd2J2X0JiUlhBRVN2NNIBc0FVX3lxTFBZVEJ5V3VhaUtUOWo2N0FoUjVrY2Z3b2Q5a3dTcDRIOTdINW9lVjhucjlfU05fd0stTzIzLWFha2UyM3ZHc3NLSWV5XzhpR1Q4elgxTkYzU2JfaFZoeDdQWG5ySjRwRzZvRDNaSVdONHZRLU0?oc=5",
+    "source": "대전투데이",
+    "date": "2026-12-22T14:26:37+09:00",
+    "query": "급식 단가"
+   },
    {
     "title": "'슈퍼 엘니뇨'에 들썩이는 채솟값…아워홈, 스마트팜으로 공급망 안정화",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UanFIcUNwUUlTYV9keHhDazc2aFpXRzZzZUgwYmpGcHZZajNsZnBRajZhOXFlWkRDRVVVZUdRNG52QnFTMTRFa2xKMFVhQzRXcGZMT3ZxSmRadjNDWlpqQm1kZnFmQ1psSmJHXzEzaFE?oc=5",
@@ -474,7 +449,7 @@
    },
    {
     "title": "서산시, 아동급식카드 가맹점 613곳으로 확대…내년 단가 1만 300원",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JRE1lSDdfYzdMVTlPSXozMVpWaGlFSjFLVjF4QWNMdmRwck1fN1ZIOHdjZWhNNGVKb2NncVEtQ3ZjVGlSSG12ODg2UktDelQ5OUFBR0o0NWxKeEFV?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIQnZrMjJWRHdiRWZ0S2k0MlN2WVI1Z3RQUE01eGtlVUdjci1vSW9CZ3ZPUERaQUNscWd4Z0plLWlpWWpxWk5vcjRud2FnX1ZwSnJhWHQ2T3JzN0tKRVRGMXBrVklVM3E5THpTeWFUQWRKOU9k?oc=5",
     "source": "아시아뉴스통신",
     "date": "2026-12-22T10:15:19+09:00",
     "query": "급식 단가"
@@ -492,6 +467,13 @@
     "source": "한라일보",
     "date": "2026-12-22T03:00:00+09:00",
     "query": "급식 식재료 물가"
+   },
+   {
+    "title": "래식, 대전산 친환경농산물 공공급식 판로 모색",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tdTd3VFFvejJjTVU1SFl1Z1FlM1B3NFVLams1dWFQbkNDZ2dHVGxCX2xsdk9Jay1vS2h1bkxFemI3S3RsbFp1RzZ4SndmUVN3NGJBZF9LVktLTm8tdkhQMFp6aW5FdzI2RHY0cQ?oc=5",
+    "source": "프라임경제",
+    "date": "2026-12-21T17:50:32+09:00",
+    "query": "급식 단가"
    },
    {
     "title": "“식자재 가격 믿고 살 수 있게” 디어니언, AI로 산지·식당 다시 잇는다",
@@ -543,32 +525,11 @@
     "query": "급식 단가"
    },
    {
-    "title": "인천시교육청, 2027년 무상급식 단가 3% 인상…총 2906억 원 투입",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44djhTQThQdWFVMlNDMGc4Tzc3RUJXTHRDS3A2dnZVeHlvTU5OTmNIU2JrT2pLWVR5VDZTUHJCOEdTUzFaOG1QNGgxX2JFQV96RUZ5WW5tM0xVazZYZDRucGdDZUtTNnJUQVE?oc=5",
-    "source": "컨슈머타임스",
-    "date": "2026-12-19T19:28:36+09:00",
-    "query": "급식 단가"
-   },
-   {
-    "title": "인천광역시교육청, 2027년 무상급식 평균 단가 3% 인상…총 2,906억 원 학생 33만 명 지원",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Lb09ETEhEbFZmZmdaVlVUNi1LVkItdm9TclFWWjFlOERBVXBsZFZ4Z2JhTnpRVXo2NzJJcm9lNnZlM09rcFVJd285NmliTlE3MVB1UjJ1cm1RcjRUQlVJQjdzNVR1dllWM1RB?oc=5",
-    "source": "일간투데이",
-    "date": "2026-12-19T18:52:38+09:00",
-    "query": "급식 단가"
-   },
-   {
     "title": "국밥창업 '국밥실록', 식자재·물류비 폭등 시대…국밥·전골·냉면 '한 거래처 원스톱' 주목",
     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIc0E4OUI0VjVCM1RBdGlFMDhTUWRnbk8zVDVaM1FGUi1tU2ZrNXlQcGdONXdRcmZrX290SlhiY1FCLW8?oc=5",
     "source": "한국공공정책신문",
     "date": "2026-12-19T11:24:32+09:00",
     "query": "식자재 가격"
-   },
-   {
-    "title": "인천교육청, 무상급식 평균 지원 단가 내년 3% 인상…2천906억 투입",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90NUc3YnRmejNBOUtWcUFMalJSak4wa2M4NjVra0ZvbXRJYUJjYUZKYXY4U051YkMtVzNRUmYtQWUteWtRMGFMR1dYcGFxZWlWQ0pzU3lpNkxEV1g2LWxwMkFCRlhBeTBmU1VodFVRVlRrZEk?oc=5",
-    "source": "동방일보",
-    "date": "2026-12-19T10:25:08+09:00",
-    "query": "급식 단가"
    },
    {
     "title": "고환율에 식자재값 압박…밥값은 왜 뒤늦게 오르나",
@@ -613,6 +574,13 @@
     "query": "급식 식재료 물가"
    },
    {
+    "title": "“대전 무상급식 확 바뀐다”... 급식 단가 인상에 고3 석식까지",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9md3Y0SmxKSXVuR3RZeDc1UC1KTzVBcFRHNzdmZi0teWRuXzhwUVgxNmRnc2JEM2hYUzdFcmxnd3haa1dMSHl4dk1XMXJRZ3BISWluMGpndUhOeEVxOE9OcmFoTWZVQnBSOUE?oc=5",
+    "source": "비알뉴스",
+    "date": "2026-12-18T17:00:00+09:00",
+    "query": "급식 식재료 물가"
+   },
+   {
     "title": "진주시, ‘아동급식위원회 위원 심의회’ 개최",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdF84QWJTaGpYcXlfVmNLQTBOWkkzMm8tRVlNalVBdnJLMUJPc0g5Z1djczd3eERpdExnVDVYVDN3WF9DamVNN2lPRFFXcTNnOVRTcXlwZFd2ekJpUWFkMzY5ZnpDZWFHb0NhUTlPRVA?oc=5",
     "source": "포인트경남",
@@ -620,24 +588,10 @@
     "query": "급식 단가"
    },
    {
-    "title": "인천시교육청, 학생 33만명 무상급식 지원 확대… 2027년 평균 단가 3% 인상",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZNUNJamFYSFF2THlvQ0NwUXloUmh2VnhvWnlLZ0FOTnV1YnU4NF81U2p1RFVZYlI3cXhuOVhYcldtT3AyYWhFbHNfTU5lU1g0OFoycnN5NERncTBXRjMzaTREMGpFa05FUWtSem1pUUVXUmstWUlRUHdR?oc=5",
-    "source": "로이슈",
-    "date": "2026-12-18T16:10:33+09:00",
-    "query": "급식 식재료 물가"
-   },
-   {
     "title": "인천교육, 내년 무상급식 지원 단가 3%↑2906억 투입",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UblRaZFlmQjZOV0FYbnRSSGttMWtrc2FidXlKSzNucDhoay1MdDVsaEVWbGlzcGVtdHNkUjlSN2FiZ3FWWWFjdnZRWEg0Y01qTmxaYVhLdGZJOTQzWW8yUmdPWk_SAWhBVV95cUxQRDJpSFkwMkkyLVRnYVBWM1IxY2pzOWJnVnNwMlZFc3NqdG1wVGpxUW5zeGZhMHQtQThORXN0RzJ3NE9hWHdRNlhGLVVFYU5GZXAwaEZPTXZHYnN6ZXJtUF9yVUQ5OV9EWQ?oc=5",
     "source": "경인방송 뉴스",
     "date": "2026-12-18T15:06:07+09:00",
-    "query": "급식 단가"
-   },
-   {
-    "title": "인천광역시교육청, 2027년 무상급식 단가 3% 인상…학생 33만 명 지원",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51bnhnXy11ay15N19xSUkxblBNNUxPaFpUT3Fpb1JPWl9LREo3RUQzajNrQjNJYzBvY1RSNWtGUTJTbTgxQjgwQUFmbzFNeHZXeGsycnl1NjBEa1V5UGR5S2hDTGhfWU9fNzlLSjdoZld6UQ?oc=5",
-    "source": "웹이코노미",
-    "date": "2026-12-18T13:15:59+09:00",
     "query": "급식 단가"
    },
    {
@@ -648,22 +602,15 @@
     "query": "급식 단가"
    },
    {
-    "title": "인천시교육청, 2027년 무상급식 2,906억 원 투입…학생 33만 명 지원 단가 3% 인상",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DWlV4Ym5fcFk4dldxSG9tV2dWUmR2T2VKQkR6emdhUU04ZTFNckVxN3R2RnBCX1JIVnVGck1SUl9rMGNqaUhKVDlLVUJ2ZDZWUW9PY3V5a0lrYWpVSms4?oc=5",
-    "source": "자치의정브리핑",
-    "date": "2026-12-18T12:49:44+09:00",
+    "title": "인천교육청, 2027년 무상급식 평균 단가 3% 인상",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5JZWx6cE16VTdNbE16N3k3RTQ2cllScFcyeERDcW9lMTlBTWZHbTZTM2tYRFQ0YVU1Sk9zYkFn?oc=5",
+    "source": "사건의내막",
+    "date": "2026-12-18T12:43:00+09:00",
     "query": "급식 단가"
    },
    {
-    "title": "인천시교육청, 내년 무상급식 단가 3% ↑…2906억 투입",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03TjdpS3QybzN3SGo5VVBQOFJGYXhkcHBHOGpqajVVSVJ1blF6ZVZlc0ZFRGtsZmxmRzIzRGFZYnlIWk9WUFA5Y0loQlFEdmlFWjZacG9IUHc5dWcwXzdEcElMRWgxdHZCQVZnNXN4TjNZQk93WVZwNm5vUDA?oc=5",
-    "source": "비욘드포스트",
-    "date": "2026-12-18T12:42:10+09:00",
-    "query": "급식 식재료 물가"
-   },
-   {
     "title": "인천교육청, 무상급식 평균 지원 단가 내년 3% 인상",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QbXlLaWFUdFZPeVhfMmZJTmpLY25hcWp0SVBNZ1ZSalczTlNKbWhSWlJpbmEyTUdaV0ZKNXg1YUFlRmJCcWF6UTV0TTd5NFRZYXF6anBueDMwVUxLZE94R0xSMnhYVXM4b0JERUhITFBKSnRTRThfX9IBeEFVX3lxTE9QbXlLaWFUdFZPeVhfMmZJTmpLY25hcWp0SVBNZ1ZSalczTlNKbWhSWlJpbmEyTUdaV0ZKNXg1YUFlRmJCcWF6UTV0TTd5NFRZYXF6anBueDMwVUxLZE94R0xSMnhYVXM4b0JERUhITFBKSnRTRThfXw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16NGhrY1BOcXJRVXdGQ0diZnRXVlpNeXlqTUFSNTgzVlUxSTE5dDhTdWh1dFFBRllPT3J5QUw3clh5eGQ2OUZ6RTdrdTdqaG0xcldhZXFsUnUyTlkydU5ULdIBeEFVX3lxTE9QbXlLaWFUdFZPeVhfMmZJTmpLY25hcWp0SVBNZ1ZSalczTlNKbWhSWlJpbmEyTUdaV0ZKNXg1YUFlRmJCcWF6UTV0TTd5NFRZYXF6anBueDMwVUxLZE94R0xSMnhYVXM4b0JERUhITFBKSnRTRThfXw?oc=5",
     "source": "뉴시스",
     "date": "2026-12-18T11:50:54+09:00",
     "query": "급식 단가"
@@ -674,28 +621,42 @@
     "source": "미디어생활",
     "date": "2026-12-18T11:36:03+09:00",
     "query": "급식 단가"
+   },
+   {
+    "title": "인천시교육청, 무상급식 지원 단가 3%↑…품질 향상 추진",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wQlJhWWhlVGFKdUtQRGlfZE55MHlrWHdtUlpkZktUb1ZtSndoXzh2THJvZ05lN2lCaHlGWGlCbURxUFJLZV9FeW9RMmV1LVROWkR4UG1Eb3MwSkRQQWozbUF6bkRZRzlyV0NDSmpB?oc=5",
+    "source": "OBS경인TV",
+    "date": "2026-12-18T11:19:42+09:00",
+    "query": "급식 단가"
+   },
+   {
+    "title": "인천 내년도 무상급식 단가 3% 인상…학생 33만 명에 2,906억 원 투입",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdDk4UGtBMWtuU1RtYmx1UmU0c3RxWFhxYXVJVGQzaUpXVTRFOUk5N2FZUElxcmU0eTJhNlFEUEUyZmFEM08tcHlaUVpueUotNWxYZGw5M1BGeFNaM0NEQTk5anpPZjZrMVYzUA?oc=5",
+    "source": "복지투데이",
+    "date": "2026-12-18T11:13:40+09:00",
+    "query": "급식 식재료 물가"
+   },
+   {
+    "title": "인천시교육청, 2027년 무상급식 평균 단가 3% 인상",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96YzVzWmxIYzdJemU0bFVXN0ZfcXRjSDRlUDF2cUY1akhiaVc5dERfbUZWbVRoVTlrUEQ3X3hOODBDcEZuNTJ1bzlhVHhPYi1ETkR4M0pXSU54X2cxb2xVMFNHWXdjQXdfUWpvcnRYLVpKUdIBdkFVX3lxTE5ydlJOeXpSLUhkc0w1TmRuM3B3N2p4bHdSY0w2cUk2UmNJNkgxUDh6WVQ5TlFuNmc4WF9aaThuUEk4WHZNZEpwTmhRMGxoNkJaTGZQLThmOE9EekJBOFJCbW5kTFBwYV9HVzFjU1NTSFlwU0UzNHc?oc=5",
+    "source": "LG헬로비전",
+    "date": "2026-12-18T11:02:50+09:00",
+    "query": "급식 단가"
    }
   ],
   "입찰·제도": [
    {
-    "title": "강원, 공동급식센터 도입 시동",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xRlFCU1pMZjNEb2VnVHdJQkVnVllpZ2NJbHhjTnFLVzlySlp5aTd1Q1laQmp5cFdVcmtvWklySHZNMVNuSDQ1WlQ3X1dVQmw3bnZ2eUlTUThZYks0LVlDTDlwc2tMN0NGdkE?oc=5",
-    "source": "대한급식신문",
-    "date": "2026-12-21T23:14:31+09:00",
-    "query": "집단급식소 식품위생법"
+    "title": "업무상횡령 고소, 위탁업체 직원 식자재 반출 검찰 송치",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BT3I0WXJfUTU0cy1UWW9FaDlYS1U3YWhhekxMMzVQcVU3aDhjSDBqUTU5VUUzOEhieE92aUctM0JxQjVKS0E1TERwUjZiRDg?oc=5",
+    "source": "로톡",
+    "date": "2026-12-22T08:22:24+09:00",
+    "query": "급식 위탁 계약"
    },
    {
     "title": "[N2기획ㅣ전주시 재정 검증 ④] 조지훈 전주시장, 학교급식 16억 수의계약 검증 미흡 인정…출연기관 감독 책임은",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibWl2LVVXQm1wTXR5dFVocFJTazdBYkw0QUdVYXpFeWJZTGd6S0Rnb0JrZkE1Um0xa0tBcUJsNFBSZVRuSTdTc3F4OFdYeTI5anM1cFlOSFB5RjlaUWc?oc=5",
     "source": "뉴스투데이",
     "date": "2026-12-21T08:08:00+09:00",
-    "query": "급식 위탁 계약"
-   },
-   {
-    "title": "업무상횡령 고소, 위탁업체 직원 식자재 반출 검찰 송치",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BT3I0WXJfUTU0cy1UWW9FaDlYS1U3YWhhekxMMzVQcVU3aDhjSDBqUTU5VUUzOEhieE92aUctM0JxQjVKS0E1TERwUjZiRDg?oc=5",
-    "source": "로톡",
-    "date": "2026-12-20T10:06:58+09:00",
     "query": "급식 위탁 계약"
    },
    {
@@ -728,12 +689,156 @@
   ],
   "기업별 뉴스": [
    {
-    "title": "한화리조트, 거제 벨버디어에 아워홈 뷔페 '다이브' 개점",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jSmxaakQ3UUNMTnJMV1o4WjVSSGc0RVM1NmRqWUsxOXlDQVVRTmg5eU56aGZMSDZwR1pIMldwRnlIRURNUnZVVGhwT1A4YVhPR1E?oc=5",
-    "source": "매일경제 마켓",
-    "date": "2026-12-22T11:33:53+09:00",
+    "title": "공주시, 풀무원푸드앤컬처와 지역 농특산물 판로 확대 협약",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HMkNHVGpQOHB0anB4dGxoX1VFYUxqVnVIc3NvUEduUkw4V0p1SHptZElEUmQ1S0hneks4VXNSV0laYWw2R1BWNzBfaWFUelB2UzRZQy1aWmE5dFY2ZTVnZk1fcTBvNEpCTGVYWmtkczNBdw?oc=5",
+    "source": "웹이코노미",
+    "date": "2026-12-22T19:09:21+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 공항 ‘스카이허브라운지’ 7곳에 스페인 와인 4종 선봬",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiOHg2V0xLU3o4dDI3aXJuR3BSbmZ0TG9BOG1XTkNxYk8zeVZjVUJFMGdDWThXWldQNnk2dmhRRVp6Tk4wY1Q0ZGZDMGs0THRvbzRadTFra1pwbXNJRjNhODV5T0dKbi0tYVVF?oc=5",
+    "source": "내외경제TV",
+    "date": "2026-12-22T17:44:55+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 공항 라운지에 스페인 와인 4종 도입",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPbmd1dUszWVhyMVFoSElKc1AxQ2FJYnhyMjdJWGpQa2pNYWV5cjd6elg3RzhkaElYNEtjOUxWblZJT3BadEswR1lnSnNkY1R0NEtXWkhlQUMwdWNuN1ZUWDdMNTU5bkRKRnlZbmd6Q0tLVTjSAXdBVV95cUxQZTByVVZIWjJvMmZScDdCVkF6SU1RUWo5NkVLdnd5ZWxDMDlGVmxYZGpRZU1oU21ueEN5cjlFM3lTMGE4NHNxZDJ2TEpIQl9vY1FuckR5aENFNWRRVm5xZThfYVJKVlNrUGNueFFXTDRxaV9FVVNpTQ?oc=5",
+    "source": "인사이트코리아",
+    "date": "2026-12-22T17:23:32+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "한화리조트에 아워홈 뷔페 들어섰다…거제서 첫선 보인 `다이브`",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SDRYRW5ZLTVXZVVmTTR6bXo0SjI1MzgtZDVFNk11eU13WVd6R2U5OXhRblllQmxzdjVOVno0NGpnWko4YjNlcHFJeVkybjdjZWlTTDd4bXVZWkNIWWY1OGxRMHA?oc=5",
+    "source": "디지털데일리",
+    "date": "2026-12-22T16:40:09+09:00",
     "companies": [
      "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[유통家 단신] 풀무원푸드앤컬처·G마켓·동원F&B·대상그룹 등",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZl9WTlZEanFfSEtOX0h3eXVUR05SQnJORmJNV0Y5QzFGRjdOYURiX0E0emE3Uk1BM1p3ZUNRUlN6MFFlSnp0MEN5d0lSV2p2NFptRHBmTW5sblFVc3hnbFk5S3FCVklIeWZyVkl3?oc=5",
+    "source": "이지경제",
+    "date": "2026-12-22T15:59:07+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 공항 라운지 와인 선택지 넓힌다",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VU2R0RzkwWnlaZXpCay1za21QMlpkQlJvZDBlWlhfbDdsRkJzd0VYUUtaWEVQaUtQOU5qLVBZaDhJSmNRNmJrUkptYnRmMUxpTWpCMmpqcW1hWFdIM2VXUzcwNWt5OEpISVFsbXBaOGzSAXRBVV95cUxNVUpTWkhqVEIyV3FOcHl2dk1qUGZJYnhKWVJRd3FUZlJwVThNaU0wT28tVDJSNHpPbmROdlQ3cEtrQ1hxY3NTMXFSRHpLOUtPTjlQWUk1Sk1lckt1YWZlZlMyUGhyRmFMTWoyM0dZbDN3c05NRg?oc=5",
+    "source": "우먼타임스",
+    "date": "2026-12-22T15:56:52+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 김포·인천공항 라운지에 스페인 와인 4종 도입…출국 전 미식 경험 강화",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wU19tamtMdk8wbmFHNnlFM3JqUHphb3RoNmdHODd6RXQwRzZVaDU0ck5LWXRWYUh0NU4tMTFQRHdac0dURnYtdFJ4dmRNR2tzZWl6b1RMWC16U3RLcVV5R3JuazNKbEsxUUJmMQ?oc=5",
+    "source": "나눔경제뉴스",
+    "date": "2026-12-22T15:34:17+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "한화리조트, 거제 벨버디어에 아워홈 뷔페 '다이브' 개점",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12bFFMSUNreWpvTURzOTBYT3NkT3VrUndGZ1JmM0kxcDZuQ0pncVRyRE5LTktuR1hrcUFZWF9Vbk1XbjlFOXQ3V3NIaw?oc=5",
+    "source": "아이뉴스24",
+    "date": "2026-12-22T15:24:35+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[유통 레이더] 풀무원푸드앤컬처·BGF리테일·GS샵, 고객 접점 확대… 와인·편의점 키워드·AR 방송",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YQXdrZ1pPTHJTSmVhWXhWQ1FoV0R5czlqMERYSWd5TW9SanUwQnk2VUZ4OFFKTHZNZW1JTkdBcWp4YmsxRlFtVjJHbHI0QUtIcDFCeQ?oc=5",
+    "source": "더밸류뉴스",
+    "date": "2026-12-22T15:23:25+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "공주시·풀무원푸드앤컬처, 지역 농특산물 판로 확대 협약 체결",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LelQxeDVYR1NHejhTOUdHcHd5akVWVWVNakZFMk1hQmdadlBFQ09ad0RBTGFCVTlsOVk1Z2FFMVhPaThUWUcxQnZzaEJHRXotUHlDaFZZbTFfNFo0S0ZQeFRldkFGN1hPZXJLY2J0OA?oc=5",
+    "source": "안동데일리",
+    "date": "2026-12-22T15:18:58+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "상주시·CJ프레시웨이, 샤인머스캣 소비 촉진 나서",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiSVB1bWMyaGxUbkUxZVZhbnVnTGNsYVpaSm41bFgwODVvVVhIenJsVEhpTFJSRUZ1R05jNWNHQWc0MFNzRGt6cmpHUlFfUzE5MmFpektTU2YyZWl6VDBhWGw1SW9DZ09RSkk4LXNYR3E?oc=5",
+    "source": "신아일보",
+    "date": "2026-12-22T15:07:01+09:00",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[신상브리핑] CJ온스타일, 세븐일레븐, 시몬스, 신일전자, 한샘, 풀무원푸드앤컬처, 빽다방 外",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsdVNPazQ3bVVucXJZMllOa0RYRVNCc3JfNXJQYnhaNWNmTDJGRTFmSEt0dFpDOFp0TTRBUVp5N09RazAxZzlaQU91dko4dWlqdGVMa0JEcFdlb3h2dVlnWE9ZbXYtaE8yQXVLYVBrQQ?oc=5",
+    "source": "데일리한국",
+    "date": "2026-12-22T15:00:00+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 스카이허브라운지서 스페인 와인 4종 선보여",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00VjZmUHpMLVdXY3NuOVoxNE1TRHdiZkZMRE8tYzRHdTlqaGgteGpBSUlJandGWjBReV9hSDd3YW5JeFY4eDJIa3ZvamJVOGUzMHZHbDNueTh3UHFFc1ZnLXR1ckp3RjZ6QWEyNnppRQ?oc=5",
+    "source": "Korea IT Times",
+    "date": "2026-12-22T13:19:27+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
     ],
     "groups": [
      "Big9"
@@ -749,30 +854,6 @@
     ],
     "groups": [
      "Big9"
-    ]
-   },
-   {
-    "title": "롯데웰푸드 빼빼로 등 K-스낵, 美 아마존 베스트셀러 올라",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Wbkx0Qnk3aVIxUkhvOVdCRVZfSi1QYWxZZDFWZHBPc0t6ZXRIdUNqTzY0cThXNEJkNlgxNDl6NUVNdG1DeFlkdndrRHQ3Rm13UFdWSnFsbG5lazVQZUZ0eURLekxaUmc?oc=5",
-    "source": "한국식품의약신문",
-    "date": "2026-12-22T11:21:35+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "빼빼로·빈츠 美서 통했다…롯데웰푸드, 아마존 입점 7주 만에 베스트셀러",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBydXFKSjVLd2t6R0d2N1F2Q3RBSEpLZl9CY0pEUmdUcktHaFI5dUNqZWZjbGM4WXhBYzdEcFVzUUlYa2tWQlc3dDYzYw?oc=5",
-    "source": "아이뉴스24",
-    "date": "2026-12-22T11:06:28+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
     ]
    },
    {
@@ -800,90 +881,6 @@
     ]
    },
    {
-    "title": "롯데웰푸드 ‘빼빼로’ 등 4종, 美 아마존 베스트셀러 올라",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMEhMRHFlVnZ6MURhN1ZnYkZXOVhLQ25XZVhJajFndHRSeDUyck9rekN3azJxNktyU3Z4U1lTdzRHdVFxMkVWU1ZlTDlvaXlpUU9XaHZoWnozYy1Rb1JoakhvWnNlU0dTMDNJSQ?oc=5",
-    "source": "식품저널 foodnews",
-    "date": "2026-12-22T10:52:59+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "롯데웰푸드 과자 브랜드 4개 미국 아마존 베스트셀러에 올라, 빼빼로 초콜릿 쿠키 부문 3위",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zTVJpVFRjZVBYdlhkX0FzanpEQ2kyckdPU3d4a0xJaDNyMWtoUEdlbVlJTHdOaVVRVFU4UksyZGo4SlBxSnU3MFVMU1J5UmtKSGtmeGc5emw5MzhLRnBoeG5fY2YyelJSVU96YV9XYUthaUk?oc=5",
-    "source": "비즈니스포스트",
-    "date": "2026-12-22T10:40:19+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "롯데웰푸드, ‘자일리톨’ 모델에 김소현·손준호 부부 발탁",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ub0hkbVpzN25FSGpOT3daRnlMY3pGeC1zSmIxQXNUVlNVN2lsTWVxZ0w0UVQyOGVmbDh3eDFNcTNtbUpmVGxhR0RQaTZ6ZTRPamM3aHNCd3JSOHN1UGRvbkdOcGw4MkhOdlY0?oc=5",
-    "source": "시사오늘",
-    "date": "2026-12-22T10:37:56+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "롯데웰푸드, 美 소비자 공략 성과…아마존 베스트셀러 등극",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxVmNyWGdHUnJ4REIybnVhdGtWOTdlWHhHbjJaMFFJb3QxaWtjVURHeDlVVmVDaExDZEVka2hSeFIyYnJqSU11emhGZFZmZHcwcjM5SEtPRUZxelZIM3VHVUJRRXdDZ1BsbVQxT3ROQnQ?oc=5",
-    "source": "1코노미뉴스",
-    "date": "2026-12-22T10:37:48+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "롯데웰푸드, ‘자일리톨’ 광고 모델에 김소현·손준호 부부",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFl2bDhtR0tRTGFqSkJxZ0hyWmExdmI4V01teVc0dFktS0JUd2tGZE9QZmpkV21rejFUalZzSFdHYU11NDBRQjdKazlQc2k0aTdNTVo1U3lBV0pUOHZHTUR4R1JaYnlTd2xhcW9UdHFOVlZ0Y1g4RGpFQ1RDZllOSVpDQXJ0Z9IBmgFBVV95cUxNdVBLUlU4U0dtRk96YXZRTUZPNHE1UGNrMGppQnp4bGVaaWVNZzRKTFpXZEdLdlF6VU11ZjJjMFl6SHdVQlphVG1fQ0dKSkJsUTV4RVFHMGVRSzlNVThySEQyRWJMNl95OHdQaHpVcURpc3k5dTBtZU5RY3BpcS1UOWJ6cE5pLTdkS29qa3FOMUpZY3NNSzlKblJR?oc=5",
-    "source": "Chosunbiz",
-    "date": "2026-12-22T10:35:00+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "롯데웰푸드 \"빼빼로 등 과자 4종 미국 아마존 베스트셀러 진입\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92S05DS1lKd19pemFsZjhPZjVkVFNBaU4xU3BmZXU0c2xFclJoMjY1dnUtczJyX3lzdHJrTTFYWm5URGJwWHYyR1FEaEtrMGxBTU1LUFdjbXczMEnSAWBBVV95cUxNN2tFajZXZWEtQXdqd1VUcF90REZVWlBwaTZQQ0QwbVVuY0FUTXN3NU9EcFVTV3JFZ0hoZ1djOER1QzlVTlV5Mkx1T0hCaEt0aDNldGJfQ1lrNFhKcWJsRWo?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-22T10:16:57+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "\"와인·메뉴 궁합으로 공항라운지 이용객 잡는다\" 풀무원푸드앤컬처, 스페인산 4종출시",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaUm9neUtYSFdlZjlaNmVZeE5Cb1g3bmo1TFUzQ19mSWFaNlZEb3BwN0NHaWlmazl1LWtSLWpkMWFKOHYzRk9nZkhoRmltdER5UDBZWGtpMXhxNlk1MF9iVjdvYWtlVmpkUWZz?oc=5",
-    "source": "https://www.catchnews.kr/",
-    "date": "2026-12-22T10:16:19+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "[장중수급포착] 현대그린푸드, 외국인 5일 연속 순매수행진... 주가 +1.13%",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZ1dyeTNIWEN0QUVkcWo2SEtzcUhOMjNhSV9XOUd5U1YxMnJGN1NVYXN3VktFU2RxUHE0amFRei00cDU0b3dLV21vUmUyWDFwenpZQ1NyLU13MG5m?oc=5",
     "source": "뉴스핌",
@@ -896,132 +893,12 @@
     ]
    },
    {
-    "title": "[유통갤러리] 풀무원푸드앤컬처, 공항 라운지 ‘스카이허브라운지’에 스페인 와인 4종 선봬 外",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QZmVfcFlJcWw5OURaczVCS3pOME9KeElEbzBoRXFZT05wdkxUZHVDUVFIc2U2aElCSFU2NFY5TUs2bUN4VkNUOHBDemtIanFyTFg5X1Rvb3Q?oc=5",
-    "source": "뷰어스",
-    "date": "2026-12-22T10:05:22+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "롯데웰푸드, 빼빼로 등 美 아마존 베스트셀러 등극…북미 시장 공략",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJdDdOazZIdnZzR01iSWI3M000WUFOVDJHbTZNXzBicVN5dzRaQ1F1QktIMzFrVUNBdHNFWVIycWh4OWxyTWVUVmdadmg5VHNlazFIZlg3RzJZSEdvUlIxRWw3RXBrZFpNbU50WGhERDE?oc=5",
-    "source": "스마트경제",
-    "date": "2026-12-22T10:01:13+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처, 자사 운영 공항 라운지서 스페인 와인 4종 선봬",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxUEUzOVJhRGxvczhaNTFlaVl4RWMtSGtEOThqS1JBZ1hGNVhVaHQ1TllLWFBudE9Sc0JfeWVTWnFzMVRVMnZHYnVoOWJYMVN5RmtHdE5zdTFaZlJnLUYzSl9XNnFQdw?oc=5",
-    "source": "푸드투데이",
-    "date": "2026-12-22T09:55:57+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ckpjN1BsdW1ENXRjSjhSeWtGelVtcXBYMVN6NXd0TUd0X1BpWVh6WGxQR044NDc0cFYtS3NfcEJNYnRWMXIwZ2pRdWl6eEx1UTFuNTlkYmI4ZXk0TGdVRdIBeEFVX3lxTE9ManA5SXoyQklhRnJaMzZUWWhheGJwR3djclp1WG1TZGtySTJIMkFvTVlHZGNfU0hFaTdjejVnRWY2YVlOLTVxbUJ5N2F3V25IRTFHTW9ibUx0anduMjBDbzBZRU5rdDljQzhhNWlRSEVCVlNEOUFkdA?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-22T09:50:32+09:00",
-    "companies": [
-     "롯데웰푸드"
-    ],
-    "groups": [
-     "FD Big3"
-    ]
-   },
-   {
-    "title": "이동훈의 풀무원푸드앤컬처, 공항 라운지에 스페인 와인 4종 도입",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CMm1LeS1jZ3phaElvbjFCZ0hMWWVRbWhfNDF4SDc5N0p5eWM4eGk4TlBxQnZGTk1ka3dwQlRxQ3phZkwtOHUyVUYzWnVEcFVYdjJuTU5wMXRQQzBuSlFkQ29DZy1vVHFi?oc=5",
-    "source": "팍스경제TV",
-    "date": "2026-12-22T09:12:08+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처, 공항 라운지 ‘스카이허브라운지’에 스페인 와인 4종 선봬",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRVhMT2lSN19Ja3hDankwaFJjb01HemtSbklKMG8wS053X0JhdkhqcElLSWFFWExVVmRDS0Vnb0xOejhham5taE91YWJnM2xtMDlNakl2VUxZTDVHenh5Sk9KZ3lodW1iem5XdHVuTGJCbWpOd0Y5Rw?oc=5",
-    "source": "풀무원 뉴스룸",
-    "date": "2026-12-22T09:07:44+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처, 공항 라운지서 스페인 와인 4종 선봬",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc2FQeE14cy1GQm5GVzNCVVo5b2lIZzFVZEZMLXdiZG1vREUyOS1QLVJHb2ZmU0tXcGNxYWJEaVVkUVJNZ3ZMM2FJNGxIdVJncHpWeDVYRF91TXNJZWZJ?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-22T09:05:50+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처 “출국 전 즐기는 와인 한 잔”",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GMnQxUm51c3kyVGN2dHk2a1d3MVotd0owNVkwS0RZc2EzdGxYWm91Skc2RndkRXFuSVJLVFBhZ3hudW5uYVVUYkZDVzRha1RvYkhCN2JMUGRnaVhNZW1XUnZ5amtneE1JS2d5SFVNNDjSAXRBVV95cUxNT3o3TV95STlrR19OMEpaZ1RMMjlEWU90aFFCa2x0WjZkM0pJT1I5WjJXNXhEaEZ5eC05WjZld2N6UUlCTFE2QS05WGd6dUVURUQxWWsyaVB4NXNkRjVjZ2d2bGtLUDJheHdEVExuRmFRYlBQWA?oc=5",
-    "source": "이뉴스투데이",
+    "title": "신세계푸드, 500억 베팅 역풍…씨앤씨인터 지분가치 70% 증발",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWXloOHM0QjJvMXh1U2g4eEVDM25pWVVteEI5V0d1c2Y2Z28ydmEzY25pMnFGSkFZMTFiZExKNS1sbTh0eGZBNlU3eVNZNm91WTZKNHlFN1hHSFBQMmt3T25iSHYyYjBPdUE?oc=5",
+    "source": "IB토마토",
     "date": "2026-12-22T09:00:00+09:00",
     "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처, 공항 스카이허브라운지 7곳서 스페인 와인 선봬",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hMEVHeVAtVHl1bGtuZUxpTTZEem9FQm4tdW9NMnhfYkNzQ2wtSFBSem1fWnpuTkxEVFZ5amhPUm1XUUFuVWtJTlJ0OWNhZS1fMVBOeG1RZ3R2OXk1dHg3X21nSW9RZlhZY1JNNEhicw?oc=5",
-    "source": "뉴스퀘스트",
-    "date": "2026-12-22T08:54:49+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "\"출국 전 한 잔\" 풀무원푸드앤컬처, 공항 라운지에 스페인 와인 선봬",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZYW5KN2g2VmVhMk0tU0RPU0tDU0l1Y3Itc0I4VXRLZmkyYVZubW8tbTJCdnhrTXc1Q0ZTbVdjVE12VlZoOWdhQUNVdnRiU1A1M1paYVJ1U1RkTng4REY0QkRlUVVVWnFud2ttM3JWUURCS2Y1X2R1ddIBeEFVX3lxTE1ZYW5KN2g2VmVhMk0tU0RPU0tDU0l1Y3Itc0I4VXRLZmkyYVZubW8tbTJCdnhrTXc1Q0ZTbVdjVE12VlZoOWdhQUNVdnRiU1A1M1paYVJ1U1RkTng4REY0QkRlUVVVWnFud2ttM3JWUURCS2Y1X2R1dQ?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-22T08:37:59+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "공항 라운지서 '한 잔'…풀무원푸드앤컬처, 스페인 와인 4종 선보여",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORmI3amVyaEZxTHJzLXcwSGtpT0kyT29DSkVFX2M3RE94T1Z3MDZmYnZ5ZTl5U01aSXF6T0RJOFJ5NWpoSERDX25sbVBDUUtpUnFnbjJ5dUZPRVYycExPWQ?oc=5",
-    "source": "아시아경제",
-    "date": "2026-12-22T08:30:38+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
+     "고메드갤러리아"
     ],
     "groups": [
      "Big9"
@@ -1040,12 +917,12 @@
     ]
    },
    {
-    "title": "동원홈푸드 비비드키친, 당류 낮춘 '저당 맛술' 출시",
-    "link": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxOTVpzUzNYRzVVOHNmSUVxWm5BT045WXNGQkZXX1NuR21CQkxyd1huSWgtQjcwanYzN1VGaVFfb2RmR25HeTBKU3djazFsWVg3ZVcwOThaUGFCTEszekZjcER2dTVHTEczeWxuV3l3R3Roenc0NFVTRXNyVDlob1p2cHRYc2xqTjBLdW9IVGN4aG0zanhMeFVIOFc5QUZQRVhkVFo3MGFoVUkzM2N6STBLSUVMdXFSeHdyYzZFb2RUd1JVWjRITEljQkhLdklwVTRvbkUxdHdWeXpuQU9pUTBCX2FTZzFac201LThDV0xyZEdjamxDQzRKalRicXFYc2VCQ2UxM2FlUkxWYV9tTXktV3hwNVdNeXVXWWtoaXJDNGpFZlkyMExnUjhub0hDRkJPWklCRWVVNVF4dG9XVXE5RHM4dzB5ckprNzZXRVpuT04wT29jZ0tFdDI5SlJrbWZZUHAzSXRSbjFDN3RkS1hyNHQ5NWlFS05Qai1Mc2ZUYlF2SVpjeVdwOVVWRHpQek9TOHBnZjVkTlpHR2wwNXNiMnhxVXVPY241WFh2bkc1QllJdy1LUjYyNDlGUFNKUFVSc3c3S05EUDE4S0dUYjlsVEZFYllZdFZtdXNPek9LMUFrYjhMUjZwNWdkTnY0cEYyVGI4SjRRSVRzRzlrOHNrTnpoZFU3QXE2QnNhc1RvTnU5TDEzSWE2c0hMaEc5bDQwSVFWR3ZBZjFTcXVFZUlsZnI3d1pRQmN1QlF5WVpCREJFYVFwZkowTWZJek1EaWx3N1U3SDFEMmFBUm5OZGFhTHFKZkp1ZGZIZUFpQWRPUVRobFR6NWM0QWhLNXd6WjR2SkRiekY1cEQtcExhVTdGenFIb19YTUVVc1NPNlJhMVFkRHB0Z3Mxd0NwRDJQSnhnRkU5R1p2cmQ5dE1oY3picC1Ya1IxU0JPNXdMa3E4MXNRWTBKUWZTTDJrVjVpNm81TTZpUQ?oc=5",
-    "source": "전자신문",
-    "date": "2026-12-21T20:45:36+09:00",
+    "title": "아워홈 온더고 외식메뉴 5종세트, 290g, 10팩",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1GR1ZpS2wwYlMyNV9CUGUtT09aQVpGYUR3VjdYUU9XOE5wRFRhczBhWDFHUVU0bHR5NnJQM2t1WnQ?oc=5",
+    "source": "toss.im",
+    "date": "2026-12-21T20:59:01+09:00",
     "companies": [
-     "동원홈푸드"
+     "아워홈"
     ],
     "groups": [
      "Big9"
@@ -1058,6 +935,18 @@
     "date": "2026-12-21T20:33:07+09:00",
     "companies": [
      "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈 잡채말이 어묵, 1kg, 2팩",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5wMVFZbkRLUWUwSFAxQUx1RnlKVkljLW5QWDZ5c0VuUlR1dXNvQjJOSVRvZmNsckF4clBjSDlISE0?oc=5",
+    "source": "toss.im",
+    "date": "2026-12-21T17:15:47+09:00",
+    "companies": [
+     "아워홈"
     ],
     "groups": [
      "Big9"
@@ -1112,18 +1001,6 @@
     ]
    },
    {
-    "title": "아워홈, 글로벌 3관왕… ‘블루리본 프로젝트’ 계속된다",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eVgxc1Q5MldTWU8zM1pPYi12M2FSTWl2ZWlrUDhxS29RdFBLMzJ3ckFEbnFTV1RuYU12SlY5c25OSVpNUzdPX0hKRkRDLVFTdDJ4V3VkVElMcXRCRUpIalFoR05PeXFJOHQyT2N3?oc=5",
-    "source": "이코노미톡뉴스",
-    "date": "2026-12-21T14:43:23+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "신세계푸드, 크리스마스 케이크 소비 양극화..실속형·프리미엄 제품 수요 증가",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRHZrQkpvcEVZSkNaSjBsVkYyMl9tLVpIRUtXMXRMWDBjQXNDU1pzZm1jaHpFSV9GaVFTeFRyZ0pkM2VlM3BVejBkOFhOckhjTUE?oc=5",
     "source": "한국정경신문",
@@ -1148,18 +1025,6 @@
     ]
    },
    {
-    "title": "아워홈 247 아워핏 5종 세트, 225g, 3세트",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1VOXNoVmZNRW9HN3p5QmRFY3lPRjJ5MG96REpZVFZtUUM5S0YwM0pjQ25nS2NZWEJ1bGhBWFZXLXk?oc=5",
-    "source": "toss.im",
-    "date": "2026-12-21T11:57:20+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "상주시·CJ프레시웨이, 샤인머스캣 단체급식 메뉴 출시",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hWHd4ZG1WZkRkU19iamRodW5Rb2ZwaUQzNjBGNVZQM0RnUEJpZkJHR19kTlkwb19WeVNQRERQYnNZWm9nNThZRGh5cVZBU05WUjRRUDRUOVpwOUFSZWVIOTBzQlctdnRZRXJmdzhiRDJYQUYzSGFFR2lyRGFVdDQ?oc=5",
     "source": "경북문화신문",
@@ -1178,18 +1043,6 @@
     "date": "2026-12-21T10:59:11+09:00",
     "companies": [
      "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "급식·도시락의 재발견…아워홈, 글로벌 브랜드 어워드 3관왕",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2djE1MUJkM2tlOTFKdFpaOTJ3aUx3Rl9DZEo0YWRDYjV5STFWSDdFamdwUDlCQlFhNTJmbHRKTV9sY3EtNENjNnRaUUkyUQ?oc=5",
-    "source": "전자신문",
-    "date": "2026-12-21T09:40:40+09:00",
-    "companies": [
-     "아워홈"
     ],
     "groups": [
      "Big9"
@@ -1232,22 +1085,22 @@
     ]
    },
    {
-    "title": "[유통갤러리] 신세계푸드 크리스마스 케이크, 출시 3주 만에 누적 판매량 6만개 外",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xWmFfamZOUktqX3hQbHJZRE5XczNwVzh0T2hOMDkwYXI4TjFmZ2ozdC1Jbmw4T3BRejFHQ2Z5OHBWbkpIV3BMdW5lM0dTZVI5UURQZXlqRkE?oc=5",
-    "source": "뷰어스",
-    "date": "2026-12-21T08:48:42+09:00",
+    "title": "상주시, 샤인머스캣 유통 다변화···CJ프레시웨이와 상생 협력",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NangwT2tVQnN5YXdZY09ta3ZkRkljTThZR2JreVltNGtMaGlSVDJiLVlsWmNydzRyU3hzUlVSZHVCUE91VGc3cWJtOUpKQUp6RmxNX0QteGw0U1FfZWxwN1ozdnFnNEJKSGwyVy1OLW5PZw?oc=5",
+    "source": "프라임경제",
+    "date": "2026-12-21T09:03:45+09:00",
     "companies": [
-     "고메드갤러리아"
+     "CJ프레시웨이"
     ],
     "groups": [
      "Big9"
     ]
    },
    {
-    "title": "[유통 다이어리] 신세계푸드 임형섭, 케이크 '투트랙 전략' 통했다",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWRjRreUl1Z0Fxci1CMmRrQnJLSDNUMU1uQnl4bGM5WVBOX1h0VUNPeF9GakF0czVCZUVMU3M1RGpzSXFkVG9CRGdRWUtLMC11cDM0MEVrM1E1MF9MNFBGOW5uTnlJUHVKY2dBZE1MdUs?oc=5",
-    "source": "신아일보",
-    "date": "2026-12-21T08:40:10+09:00",
+    "title": "[유통갤러리] 신세계푸드 크리스마스 케이크, 출시 3주 만에 누적 판매량 6만개 外",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xWmFfamZOUktqX3hQbHJZRE5XczNwVzh0T2hOMDkwYXI4TjFmZ2ozdC1Jbmw4T3BRejFHQ2Z5OHBWbkpIV3BMdW5lM0dTZVI5UURQZXlqRkE?oc=5",
+    "source": "뷰어스",
+    "date": "2026-12-21T08:48:42+09:00",
     "companies": [
      "고메드갤러리아"
     ],
@@ -1412,18 +1265,6 @@
     ]
    },
    {
-    "title": "동원F&B·동원홈푸드, 컬리푸드페스타 참가…단백질 먹거리 체험 부스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzUHV1Nmg1ZHFKc0tONUlmaUhINVBkcDNQZHRpUzRoWFNiM0RKWXkxa1N5N2wwV1hYbVk3VnVuWFBfWEpfeHI5WHlMZWxOQVJBdnYzQ201MC1tMHpRTzh2S1FQZVhVaWpkRGt5V0Vn?oc=5",
-    "source": "국제뉴스",
-    "date": "2026-12-18T17:23:35+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "삼립·SPC GFS, '2026 공정거래 자율준수 등급평가' A등급",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSVNjbEZ4ZzBkcGVVejZKSlRqcmpuREgyY05VclpCSW4wU18xQ2tSMEI4S1h6TldaX2NSeEJXSWdRci1kRk5DOFdsVWpBUWlObUwzSEpZUTBzeksySUhlbnVkdUp0U2xjTHlNOVV5MNIBc0FVX3lxTE1manhVQmRVZjYxbzZpV09vdldvdVMyRk1tdUpRcVMwU0xqYlpYZV9fUUJMdDF3SS1qSDFWcXpvY2dxZHh4TjJGQ2FaTV81cm1INW1DRlpDYnE1dFB0WDdaLTBsSGV5SF93anh6bktjT1hmMGc?oc=5",
     "source": "뉴스웍스",
@@ -1433,18 +1274,6 @@
     ],
     "groups": [
      "FD Big3"
-    ]
-   },
-   {
-    "title": "[뉴스워커_현대그린푸드] 연말 홈파티 수요 잡는다…간편식 38종 최대 15% 할인",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RS3JuWGdlVmJJeU0yb1FEak9jbzhnMmdiVFBDSWh6dGp0dkhidmN2dzZjQXZuSUM4eXZYd0xCUWxBcjNQSnZMc1RJS2dqUF9JZkc1QjdrMWxCT2FJZTAyNF9lNXJMNnp0MHlMMjdBTTLSAXRBVV95cUxNeG9iUEFDNXltM2NkNUJwNXNDOGxoUXZaMDlYVXlzLWVrYmhEYktiY2dRbGx4WVJDRzZOVFZ2eUJyU3RFQ052QlR2ZlhLVUJSQVczRDhWOFZ0ckRrOTd3SkoxUWtNaXRBbEpmTmNETTRWYUsyeA?oc=5",
-    "source": "뉴스워커",
-    "date": "2026-12-18T15:30:32+09:00",
-    "companies": [
-     "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
     ]
    },
    {
@@ -1472,18 +1301,6 @@
     ]
    },
    {
-    "title": "현대그린푸드, 그리팅몰서 ‘홀리데이 앳 홈’ 기획전…간편식 38종 최대 15% 할인",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ERklkMjlsVzJhQ2pfR2xZZFJFeUc0RnBiWnlVT1ZFcy04YVQ2UGVSdWhEdW9ITzFrcEdSNElhcThWelMxQldWNmVBV2NpYmE1NVVCVGxkeUxYQWxOZEZHX203ZEVncjhT?oc=5",
-    "source": "공감신문",
-    "date": "2026-12-18T14:53:39+09:00",
-    "companies": [
-     "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "CJ프레시웨이, 상주 샤인머스캣 급식·간편식 3종 출시",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWXdPY1c0Qk9nclJmdWRXUC1zR0o1ejRTUml3NUlialZzSGhMSFg2LUJhTTR1TUp6WDNKcHNqYldlYl9BZmdLdjBoZ1hIRUhtYllFNjRCUnZ2c0JkOWhyS1JjV2IzMEo5Z0VLcA?oc=5",
     "source": "뉴스락",
@@ -1502,66 +1319,6 @@
     "date": "2026-12-18T11:14:49+09:00",
     "companies": [
      "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "로코노미 넓히는 CJ프레시웨이, 상주 샤인머스캣 메뉴 선봬",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YWW5Pb0NGNWZ5M3NqS3o3aXpmdlp0bEdSbzI5Ukl1dTA1Rlp5Zk85Z21SVjAtX281S3lGaVhkbWU4ZkNKYzl1c2JjcHdMVjhPcERfTnNHYzRoX0MtR1ZmZzZlRFVpcUtCUENmejVR?oc=5",
-    "source": "식품저널 foodnews",
-    "date": "2026-12-18T11:01:07+09:00",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "동원F&B·동원홈푸드, 컬리푸드페스타 참가…바다 단백질·프리미엄 미식 시장 공략",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qbDYyN2pqa0FHR3ZzeU9DWmFXTW1fYmFJWlhFNkVESWUtakUzQlEteFpFVGlERFVQVWFrN3hBcXpnajhvaDBldEFybzVKWjhIVnJnWl9JNTREYkdSYi1oc0llS3VIOWQtVU85cndzNEM?oc=5",
-    "source": "Korea IT Times",
-    "date": "2026-12-18T11:00:45+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "[유통 트렌드] 현대그린푸드, '홀리데이 앳 홈' 기획전 연다…\"연말 홈파티 수요 겨냥\"...外",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nY3pnbzBSUkk5M1V6QUZFWjNjQXdzcUNieUwwWHZrWTdpOXd1ZUFmNEhBbXBVX2xKaUNfZ2lIc3VDWEdTTWU3RWRYc3B4ZzBCYnVVbjRQcHBXUTZqYS16SFU3MHlSc1R4RE56OU1vaw?oc=5",
-    "source": "데일리e뉴스",
-    "date": "2026-12-18T10:30:00+09:00",
-    "companies": [
-     "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "CJ프레시웨이, 상주 샤인머스캣으로 급식·간편식 메뉴 차별화",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1TGhPOTVDX3ZoUWlCS1FmTGFheDNzMktzWXJfV3MtbmFkZmZJNnZReUcxdGZiYnZFNHZqXy1CaW83XzJrN29jcmFTNVd2dkJaeGVMUHdrQWZDekx6c0E5aFFzUWx6Ty0yOGc?oc=5",
-    "source": "뉴스포스트",
-    "date": "2026-12-18T10:20:00+09:00",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "﻿동원F&B·동원홈푸드, ‘컬리푸드페스타 2026’ 참가…단백질 먹거리 선보여",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55TTg5ZEV6ekxUVzlWUHJKRlVoaVVFRkNCbS1xeVp4Y0I5U21PNnUzNXFWRDFPQ19tdDc2YXhTLWhrOEhOY0VtTzhKUTFvelNxTzBfZFg5bUIzRkVaN3JEWnYzbVZNUHFlaWlURXhBYw?oc=5",
-    "source": "비즈니스리포트",
-    "date": "2026-12-18T09:46:08+09:00",
-    "companies": [
-     "동원홈푸드"
     ],
     "groups": [
      "Big9"
@@ -1724,18 +1481,6 @@
     ]
    },
    {
-    "title": "10전 11기 끝에… 동원홈푸드, 여주휴게소 뚫었다",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGNFAtQlRYYnd0Q2x1dU5UWWgyNGRydDVnbE9Kc1hBQUpMRlkzTmVyQm16Z0tMYlptX05SR0RRZTB3N3Vsdk1BajhzcmN6cWNfd2ZwRTY3VUJyYWdQUzgtSmR3SVI2N1RJREFpOE15YTFkbk1I?oc=5",
-    "source": "대한경제",
-    "date": "2026-12-17T06:00:47+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "본푸드서비스, 장례식장 식음시장 출사표…단체급식 넘어 사업 다각화",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9td1p2eW1rc3VXYXo4RGEyTzkxemtLUVBJcWl5RnR1QU9BdTBuVEdjeUpUNEVSemx5R19HaXBkNmhPeW5XN3RTQUhrN0pfek1SS01BNG44WW1xVjlUUTRCUE8tbDBpX2RUdlBqRFZZUWVHZ9IBckFVX3lxTE9td1p2eW1rc3VXYXo4RGEyTzkxemtLUVBJcWl5RnR1QU9BdTBuVEdjeUpUNEVSemx5R19HaXBkNmhPeW5XN3RTQUhrN0pfek1SS01BNG44WW1xVjlUUTRCUE8tbDBpX2RUdlBqRFZZUWVHZw?oc=5",
     "source": "메가경제",
@@ -1868,6 +1613,18 @@
     ]
    },
    {
+    "title": "[현대백화점그룹 소식] 현대식품관 2030 매출 21.8% 껑충…현대그린푸드 고령친화식품 31종 확대 外",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WS0t4a1BJZDNyTlFmVWhWLUREWHBqanRreWFYZ3p3ZHJkLXdTN3BSNVQwMkR6YlV2OUYxRjZNTTlHUTVMN3piX3ZlckZMZDctLVhJMld3SFY2NldrVlI4N0xTVUI0aVNL?oc=5",
+    "source": "데일리팝",
+    "date": "2026-12-15T17:48:00+09:00",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
     "title": "후니드, 제33회 기업혁신대상 '산업통상부장관상' 수상",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZjNYMjhrTG1SOVdhYlVuUGFFZjNqVndpUDY4bUFZSy0yTE5BOXpaMmxSM2liY3BUOVZYeWtnRDhfUW1FN2hDQ1ZHUjM2Y3FTNVdyMlJ0TEs4MzZBam5RYTRqYkFvMmFUU3c?oc=5",
     "source": "뉴스포스트",
@@ -1883,7 +1640,19 @@
     "title": "현대그린푸드, 정부 인증 고령친화우수식품 최다인증",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJZVZ1Y0puQTZHMlFxM2MxTWpWOGFwVncxQ1liLWtyUGZpdlVhRlQtR2doMlhHUFJhbXVHaFRpOWlJM0FCVkRtRHVRcndZQ1dwNWNScWgyaFczUdIBX0FVX3lxTE44QndvdGZfZzY1R3IzemNlT0p2a1NNajJYQzNxc2pGa0pUTW44cFZGMFRlZGhIdG1Ud0w1SmpVdEQ2bmpDdTJMbkx4S1BKVjJ0V3FKVnhoV3NnWWIwbDY0?oc=5",
     "source": "경향신문",
-    "date": "2026-12-14T15:14:00+09:00",
+    "date": "2026-12-14T17:00:00+09:00",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "현대그린푸드, '고령친화우수식품' 31종으로…3년 내 45종까지 확대",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80NWxaTDNIcnlBNmQ4dDdJeDBFWkVfclRRWHlrR2FTdnY4U1VPVmFVeFdialliRUVneUlacTJqRERLejZRVFVqdmR0REdIU0lISnRZ0gFYQVVfeXFMTXNNM0haTFcwMWZ1S3NWaDN0azBudTZqYnVEbllER2xYSEY5YW9VUkRDMVFLWVY2a3ZuU0FPbUdSNWNnNEQ4dkluQ0dnR1duQXUtRkZINnROWQ?oc=5",
+    "source": "SBS Biz",
+    "date": "2026-12-14T17:00:00+09:00",
     "companies": [
      "현대그린푸드"
     ],
@@ -1898,6 +1667,30 @@
     "date": "2026-12-14T12:18:00+09:00",
     "companies": [
      "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "현대그린푸드, 고령친화우수식품 31종 확보…업계 최다 인증 기록 경신",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BVUREUVFyeU1vT0VrX1F3cGNYSktDWHY1N2hFZXRXcUFXNmdUNWNHM21xTVlwRkNlVHFjV2hEdU1CQ3hpQnN5eVNmOTR5UXp4aWMwZWx1MHlmcnA0bmEzZ2QyQjV1OVNfSE45djdvMXczd9IBckFVX3lxTE1BVUREUVFyeU1vT0VrX1F3cGNYSktDWHY1N2hFZXRXcUFXNmdUNWNHM21xTVlwRkNlVHFjV2hEdU1CQ3hpQnN5eVNmOTR5UXp4aWMwZWx1MHlmcnA0bmEzZ2QyQjV1OVNfSE45djdvMXczdw?oc=5",
+    "source": "일요주간",
+    "date": "2026-12-14T11:41:33+09:00",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "사조푸디스트·한라면옥, 안산 복지관 이용 주민에 아침 식사 나눔",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56cnhtQjhDQjFCaGNQYXIwLXRibGZSQ2VqQnpaLXpMRjY3YnVERmxrLVJQYjk3Z0RBSXhMQ0FhNEY3MjcyeldBZml0d0p5SjhuMXFmOWs4Q19fblJVeEZvZXZOUVVTM29NRHYzSQ?oc=5",
+    "source": "뉴스탭",
+    "date": "2026-12-11T17:00:00+09:00",
+    "companies": [
+     "사조푸디스트"
     ],
     "groups": [
      "Big9"
@@ -1952,33 +1745,9 @@
     ]
    },
    {
-    "title": "사조푸디스트·한라면옥, 안산 복지관 이용 주민에 아침 식사 나눔",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56cnhtQjhDQjFCaGNQYXIwLXRibGZSQ2VqQnpaLXpMRjY3YnVERmxrLVJQYjk3Z0RBSXhMQ0FhNEY3MjcyeldBZml0d0p5SjhuMXFmOWs4Q19fblJVeEZvZXZOUVVTM29NRHYzSQ?oc=5",
-    "source": "뉴스탭",
-    "date": "2026-12-11T10:46:50+09:00",
-    "companies": [
-     "사조푸디스트"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "사조푸디스트 조식 나눔 행사",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwZEQ2aFBrVEpHTjlOanpBa0pEaEdtTHcycWxlM250cURFTFRVMWxZOXpHY0VfV0lBYUVwdnYtaFRxeUY2dTBQOHNnclV3MWY3ZW5SazNWTl9hdm_SAWBBVV95cUxQYWVXdVNfb0VKM2twOUN4Y1IwWDVaakxESERfczJWdG80eG1DZDRtaUpxRXhkT2pfSGlFdFp0MDMxcXMtRkNoNS1BQWt0VzMzUEdGM1p6X1QtM0lxT2h5Mng?oc=5",
     "source": "연합뉴스",
-    "date": "2026-12-10T17:00:00+09:00",
-    "companies": [
-     "사조푸디스트"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "사조푸디스트, '선한울림' 고객사로 확대…취약계층에 아침 한 끼",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0R09qb2FvUnk2dnliUWhSYXhoSzRNMWVfNnlEN2lMVlJ4ZjJzbnVhbVU0TkRnb3R0UW5URG9EYjdiZ192YkxObFUtNlROYUJ6RWdnMnM3MC0wRDN5LXViczZuNXRSaWMtb2o4MVpRUdIBc0FVX3lxTE5RWnlrVlRjcVFMS1VRX1pfMjJEV0FlQUdOc19scHJJOExVN2ZfdVdMZXhMUzI1bVJYOHh2OUJ3aDNNZXRVd1VJTGtvRXQ5UktpR2FoNGJoN09kQk9lQnA4SWJ0N0hCbXZDck5MZmtBb3lvQk0?oc=5",
-    "source": "뉴스웍스",
     "date": "2026-12-10T17:00:00+09:00",
     "companies": [
      "사조푸디스트"
@@ -2000,72 +1769,12 @@
     ]
    },
    {
-    "title": "동원홈푸드, 제주 농산물에 상생의 가치",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ULV80a2VqWGdHenpOSm9jaFZKWG5VZElGWUh3NUNTZ2JjS05tZ1gyald2M3U4STF4LUNFMEZXRTF5ZkpsZjF5U1p1Vkh1WEFRWC1NTTNXOXN2MlNRVTlBRFN6OWs4eTBvclRiOXA0bw?oc=5",
-    "source": "우먼스토리뉴스",
-    "date": "2026-12-08T17:00:00+09:00",
+    "title": "사조푸디스트, '선한울림' 고객사로 확대…취약계층에 아침 한 끼",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0R09qb2FvUnk2dnliUWhSYXhoSzRNMWVfNnlEN2lMVlJ4ZjJzbnVhbVU0TkRnb3R0UW5URG9EYjdiZ192YkxObFUtNlROYUJ6RWdnMnM3MC0wRDN5LXViczZuNXRSaWMtb2o4MVpRUdIBc0FVX3lxTE5RWnlrVlRjcVFMS1VRX1pfMjJEV0FlQUdOc19scHJJOExVN2ZfdVdMZXhMUzI1bVJYOHh2OUJ3aDNNZXRVd1VJTGtvRXQ5UktpR2FoNGJoN09kQk9lQnA4SWJ0N0hCbXZDck5MZmtBb3lvQk0?oc=5",
+    "source": "뉴스웍스",
+    "date": "2026-12-10T17:00:00+09:00",
     "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "후니드, '가족친화기업' 재인증 획득",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ob0ZKWkYyMjZnNGlxMm5ubHBrR09RSzhzV3l4WTVJaE5CTW1OZjh1VVNsUGNaQWx3bktMdjY2VVhZUjN6OUhHQnRRVHhEbUtXMFBNUE5YeDZXUWxvN2lINzlPeGVPZktkVlE?oc=5",
-    "source": "뉴스포스트",
-    "date": "2026-12-08T17:00:00+09:00",
-    "companies": [
-     "후니드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "농산물 구매·가공·판매 협력…제주도, 동원홈푸드와 농식품시장 확대 약속",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQ0dxMy1zaE1XWmRHRVRrNGVZTTduMnVjclZvQ0RqNUx0U0x3UFpHN1daQ1B0OWdDUWJJaHdobTdWbHRaN0dqcEdnUWo5Y2JZUlViR2Y1VFFyQQ?oc=5",
-    "source": "농민신문",
-    "date": "2026-12-08T10:55:00+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "제주도·동원홈푸드 MOU 체결…“제주 농식품 시장 확대”",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dUhoUlpsOFBtNVd3b2RjdGlUbWNBU2taSlM2cy1HLTZOY0xIMnFvZUJkeFhfWE0zdDhlMmZKbmZBLTUtc09hVGozbTJBUTJ5aVNNWkYwd3hYLWZDMGZGSmpPVkowSkxMMUd5Qw?oc=5",
-    "source": "한국농어민신문",
-    "date": "2026-12-07T17:00:00+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "[단독] 동원홈푸드, 240억 급식 입찰 1위... 매출 3조 시대 성큼",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Y1o3ZHM4RnJPNWM5ZEZldUNDOWxNRjktZ3VLd0dEQmx3bE5TeVAyeXZrT1RKN1hkNzVSamY0NjlKR2xNZG9FM3YyNTVOelRRRk1vTzRkUmdpSkZtZWRlZW9ZWUVJUTQ1SXp3SkgwNEY?oc=5",
-    "source": "시장경제신문",
-    "date": "2026-12-07T09:37:48+09:00",
-    "companies": [
-     "동원홈푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "[제주] 동원홈푸드와 맞손…연 1천 톤 제주 농산물 전국 급식·외식 판로 넓힌다",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Tm54VFZDTGljcGh0WkJjU0dhbmRZbXVSZ2ZKOERIMWk5ZTlBU252SmEwdTNoRXVTaVlDcmE4NWduSTZ4aFNzYlRENEcwd2p4aWczRVloWW44d1dhOFpfa3hOUnpVakJlQ1FIOHVCcm9aQQ?oc=5",
-    "source": "월간친환경",
-    "date": "2026-12-07T08:56:40+09:00",
-    "companies": [
-     "동원홈푸드"
+     "사조푸디스트"
     ],
     "groups": [
      "Big9"
