@@ -3499,7 +3499,7 @@
      ]
     },
     "2026-12": {
-     "n": 131,
+     "n": 140,
      "articles": [
       {
        "title": "아워홈, ‘테이크’ 4호점 동대문에 오픈… 7개월 만에 4개점 개점",
@@ -3526,10 +3526,22 @@
        "date": "2026-12-24T12:47:01+09:00"
       },
       {
+       "title": "아워홈, 테이크 동대문점 개점…7개월 만에 4곳",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XMnJSLVFOemd5QzVhQThhQlBNVlR4cFJEbVNJd2JoZEktNDhJSG9zV1FYb0Z5OHM5Y1RZdFBkRmp5NUdHX2JTSl9nWDByUFBIN05UajlBaU5vUUR6enduTWxBMzdrRzhVandvSg?oc=5",
+       "source": "뉴스락",
+       "date": "2026-12-24T12:04:14+09:00"
+      },
+      {
        "title": "아워홈, '테이크' 동대문에 문 열어…스튜디오 톰보이, 성수 플래그십 오픈 [유통 PICK]",
        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zc2UzOTl4bGJUUTFwRzkxcTlqejBUM3FxaFcxZmg5WERmbGVFdzJJN1dVQTVETG9sYWtHdUtJQWhDREtZbXRIY2IzWnFlX0VrMDJvQ1RMUUU4d3ZaOUtWVDRuX25rUkR5NWc?oc=5",
        "source": "뉴스포스트",
        "date": "2026-12-24T11:49:22+09:00"
+      },
+      {
+       "title": "아워홈, 뷔페 '테이크' 영토 확장…7개월 만에 동대문 4호점",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRUFRXzIwbG5HeF9LT29QQmcySkh4NzVQOE91SUpzODZnNzhUX2tyN0R0cVVBa21NNVdGNFFBMVFNZGJCaWpWZ01fbE5vNllRbXFzY2lLUlJOcm1BUTR0UUN4VGxGVmM1azZGSXY5ZDgxWW1h?oc=5",
+       "source": "파이낸셜포스트",
+       "date": "2026-12-24T11:46:24+09:00"
       },
       {
        "title": "아워홈 '테이크', 7개월 만에 4호점…동대문까지 뷔페 영토 확장",
@@ -3616,6 +3628,12 @@
        "date": "2026-12-24T08:50:09+09:00"
       },
       {
+       "title": "아워홈, 동대문에 '테이크' 4호점 오픈",
+       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yN3pFc3Z0a3h6Ml9rX2tad3VNTjFTVTFweGYyT0YtNVFlcFJzTFltUjdwdHdEbFE5SWxNa1pTc00yNUxkak5sb2RhRnlxcFViRzdaRmxST0hrRktUcC1saw?oc=5",
+       "source": "아시아경제",
+       "date": "2026-12-24T08:38:54+09:00"
+      },
+      {
        "title": "아워홈 '테이크', 7개월 만에 4호점…동대문 상륙",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Z1ppT0VjRXNybDkyb0JzOExlQXJadGUwTFdxWVlieFJMYXo2WGs3eVlES1BxMm0zd2FnanFwTS1PZ1l4MHkwZmdXZTVPb0xvOGdDM2RVWHRjaXRTckRRR1JXZ0FDbGc1ZlVpdjM5MVM?oc=5",
        "source": "신아일보",
@@ -3628,6 +3646,12 @@
        "date": "2026-12-23T10:47:49+09:00"
       },
       {
+       "title": "해태제과·이디야커피·아워홈, 저당 간식부터 전통 디저트·겨울 간편식까지 신제품 출시",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OUmZqcGpxUWxSSTlsNjNlZWY3ZmprN3B2TWZPSmE2U1BodE1MSTc4eDlCLVRWUkp4LVJ1UzlhOXN5SzVWWFBNd1l3N0h0MTdGOGNja2FPQTdLZnlFY3c?oc=5",
+       "source": "뉴스투데이",
+       "date": "2026-12-23T10:23:00+09:00"
+      },
+      {
        "title": "아워홈, 전자레인지로 간편 조리 '당면쏙어묵탕' 2종 출시",
        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pc2h3WWI3M3JYT01KQndvbk5iSVY2MDBVT1hfbThJenhiUW50OVZndzZxcVpjdlBocTNTNU45bWxHV2x0dElueFdnUFdpZw?oc=5",
        "source": "전자신문",
@@ -3638,6 +3662,12 @@
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SDRYRW5ZLTVXZVVmTTR6bXo0SjI1MzgtZDVFNk11eU13WVd6R2U5OXhRblllQmxzdjVOVno0NGpnWko4YjNlcHFJeVkybjdjZWlTTDd4bXVZWkNIWWY1OGxRMHA?oc=5",
        "source": "디지털데일리",
        "date": "2026-12-22T16:40:09+09:00"
+      },
+      {
+       "title": "한화리조트 거제 벨버디어, 아워홈 리조트 뷔페 다이브(DIVE) 론칭",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSDRhYXpPcG5JLXBBQ3dSYXUyTGNVaWh1WThqUllXUk9hZ2lfV3BSTEFXRDZHalFWVlFmMXFva0U0dER3ZWZyNlVCalZub0FoVFhYNWhMank4RDNBVkdPNF9GaGR5c2pLelBiQVRfZWZ5UE1UT1E?oc=5",
+       "source": "호텔앤레스토랑",
+       "date": "2026-12-22T15:27:26+09:00"
       },
       {
        "title": "한화 M&S 라이프 시너지…거제 벨버디어에 아워홈 리조트 뷔페 ‘다이브’ 첫선",
@@ -3700,6 +3730,12 @@
        "date": "2026-12-21T17:15:47+09:00"
       },
       {
+       "title": "아워홈, 급식·간편식 브랜드 전략 통했다···글로벌 3관왕",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQ1BVa1lmS0JBZFExVmNZMXJmYzBTWHF4NWw3eHZGM3EweW8wUERReGRTbVJUM2JXMkR5dXVDV05Uclk0WktBbHo4ZkY2dS02X0RsVlExbjZuVzhjdUNCWVRQSTcyUlNK0gFrQVVfeXFMT0NTdHVabTFJQ01aMEd3U1hTSVFMVGVGdGtOaldJLVViMHdPUUIxWFlSV0FzSFNJNG5jMndEYVlqV2R2cFlQYjBxZGUxcnBha0huSVhVcWY4YXMwMEhuVkFGVHY1a3JJWFpUU2M?oc=5",
+       "source": "현대경제신문",
+       "date": "2026-12-21T16:16:44+09:00"
+      },
+      {
        "title": "아워홈, 급식·간편식 브랜드 전략으로 글로벌 어워드 3관왕",
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TcUpvV0pYU1paWHZrODFGSXdZZUtOWTZQZWlTVnFaN2UwV0lITXlKRW9LWVQwbTFzWllKdTlEQjBLeEtwQVNZLTZ1Z3h5UW5qMUpUSHVUMnZvSHgtdDk1Y3pZeERsa2NtSVN0WGln?oc=5",
        "source": "알파경제",
@@ -3718,6 +3754,12 @@
        "date": "2026-12-21T14:43:23+09:00"
       },
       {
+       "title": "[카드] 아워홈, 급식·간편식으로 국제 브랜드 어워드 3관왕",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53LUdWVDJFb09GWm12ZXY5ejM0d0J6VFN5eWhmT1dmNTV2Zmxhb094NnNNZHpDOHE0cUFiWXBwQ3dVMmhWZE0wc1FWYzM1cHdpVk9iUmJaaWZDVFhVaGU1QkJ3UkNoYnMydDVRcEdoMG5FZw?oc=5",
+       "source": "프라임경제",
+       "date": "2026-12-21T14:02:40+09:00"
+      },
+      {
        "title": "아워홈 247 아워핏 5종 세트, 225g, 3세트",
        "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1VOXNoVmZNRW9HN3p5QmRFY3lPRjJ5MG96REpZVFZtUUM5S0YwM0pjQ25nS2NZWEJ1bGhBWFZXLXk?oc=5",
        "source": "toss.im",
@@ -3734,6 +3776,12 @@
        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVUEtLMV9BcHA2X01STXhnNkoxajBQTUplTkZlNXhrRlJBNWhkbk11a1VTTFpCUkpLWDRCVlZFQndnbF9TQjBrLWhSMTRfdTd4TnhPck9CeDJBYXp3Vkh1YnYtWmFKWlR2ZU5GODVCek1rb0h4WV9lQXBMTUxIcFk?oc=5",
        "source": "스타뉴스",
        "date": "2026-12-21T10:52:21+09:00"
+      },
+      {
+       "title": "아워홈, 급식 블루리본·도시락 온더고 경쟁력↑…해외 어워드 석권",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tRWtOZnhLOGVyMFFBVUMyNzJqa1RueTJqdzVSeE1vVGQtaFNnWjUxT1NYZThiQUg3THZma3o1aDVGQ3JLUTNkU0NIR1RiSnFuQU1xLXZOMlJsbk5BN0IzYjlEY05MYnJWcTYzYURrYjJoNkNZ?oc=5",
+       "source": "파이낸셜포스트",
+       "date": "2026-12-21T10:26:49+09:00"
       },
       {
        "title": "급식·도시락의 재발견…아워홈, 글로벌 브랜드 어워드 3관왕",
@@ -3896,6 +3944,12 @@
        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXcDhNbm42QVpiVloxUW9sdFRuZDA4MlR1X0ZvcW03T0EtdDZEd3YzdGFWNktYNXN0UHlIS0hZaFNlNzE1b2ZyUWNWa0FLVUxCRkJ5bUstY3VTRkF1UWx6YnVGQzlUYjNS0gFrQVVfeXFMTURzNER6eklIdE9URHNPdEdKVDkzYmwyREJvZ0Q0UGZVNGNfdWVjcTlOWEJCREEtWGk0TTRyTDVXNlVPcUQwS0laa19YQS11NGV6TUc2eTN5d01zSTVkNVd6TkFDRW1wTm82UE0?oc=5",
        "source": "현대경제신문",
        "date": "2026-12-07T17:53:16+09:00"
+      },
+      {
+       "title": "아워홈 ‘벤슨’, 30호점 개점…내년 100호점 노린다",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQUZ6SnU2QnE0bnNVclhXdG1SaDdRV01nZmY4dzh6c3dhRGEybi1XdTVBQTNvR1VyTjRxX3o2bE5zeUVLcjJNVUZ6YzV0eGh5dFB2bHpYV3hVT081bHBiNlRKZFY?oc=5",
+       "source": "디지털데일리",
+       "date": "2026-12-07T17:00:00+09:00"
       },
       {
        "title": "김동선표 ‘벤슨’, 시청에 30호점…아워홈 업고 내년 100곳 간다",
@@ -4298,7 +4352,7 @@
      "n": 260
     },
     "2026-11": {
-     "n": 410,
+     "n": 411,
      "articles": [
       {
        "title": "CJ프레시웨이, 배요환 셰프와 단체급식 한식 메뉴 3종 개발",
@@ -4364,6 +4418,12 @@
        "title": "[유통24시] CJ프레시웨이, 외식업 고객사 투어 진행 外",
        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVFBwc1EzSHJ6VkFDcU0tUVV1Q2pvR19YYjRzZlUtbDJkT2pRUEZndDNSNXJJckMySDdyT0NKVm44QXNBREp3Sm1sSlFnNGg2NG5CRjNB?oc=5",
        "source": "DealSite경제TV",
+       "date": "2026-11-26T17:00:00+09:00"
+      },
+      {
+       "title": "복지시설 식자재 납품하려 기부금 뿌린 CJ프레시웨이에 공정위 제재 절차 착수",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcW1qZzkwUHpKaUo4N0p0WTA5SUpoUU55X1dFc3o4aFc5ZGo5ZkZfNS03NUQ4bVlXT3UxVGg5dlhXeDhYUVVMbGpYWkpGSDBaS19HTWRlVTFpNUx4QlNqU28tUE1FclVEOWhjdnl3bjVxZUo0RkxsakYtSUUzRFlpVWxFM21iRmU5RGpkVnln?oc=5",
+       "source": "조선일보",
        "date": "2026-11-26T17:00:00+09:00"
       },
       {
@@ -6763,7 +6823,7 @@
      ]
     },
     "2026-12": {
-     "n": 166,
+     "n": 171,
      "articles": [
       {
        "title": "CJ프레시웨이 '식봄' 12월 외식업장 거래액 11% 증가, 치즈·손질 식자재 많이 팔려",
@@ -6806,6 +6866,12 @@
        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hWHd4ZG1WZkRkU19iamRodW5Rb2ZwaUQzNjBGNVZQM0RnUEJpZkJHR19kTlkwb19WeVNQRERQYnNZWm9nNThZRGh5cVZBU05WUjRRUDRUOVpwOUFSZWVIOTBzQlctdnRZRXJmdzhiRDJYQUYzSGFFR2lyRGFVdDQ?oc=5",
        "source": "경북문화신문",
        "date": "2026-12-21T11:00:32+09:00"
+      },
+      {
+       "title": "CJ프레시웨이 프리미엄 바나나, 3.5kg 내외, 2~4봉, 1박스",
+       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQV3YtY2ZlTERPQno4UU1DY2N6MGcydXdJQ3d5UXNTelFHbkxtWXJIMG1OaUNJa2wyM2otNFJQWmk?oc=5",
+       "source": "toss.im",
+       "date": "2026-12-21T10:22:33+09:00"
       },
       {
        "title": "상주시, 샤인머스캣 유통 다변화···CJ프레시웨이와 상생 협력",
@@ -6934,6 +7000,12 @@
        "date": "2026-12-18T08:39:56+09:00"
       },
       {
+       "title": "CJ프레시웨이, 상주 샤인머스캣 활용 시즌 메뉴 선봬…지역 농산물 누적 1970t 매입",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxSnYxVGRQS2VJN1QwZGczUGhnRFA3eHp0QjhtdnhQcWJDa2k1OEVXdWh6c1djMzhQRURBWXVaTVBrcHpQWkdjWjJWckprNlVEQ2swWG15QmZtTmlwZkUzd2RPX1Vwc3N6UHpfeGxUcjNqWFXSAXdBVV95cUxQN0ZERko2MG1OY3Y3UjNpbWlMYXZJdDdjUVAwZVRUb0J5bkM0bnYtaWFoeVhQSWFYSjI2MERzQTI2MkRvbUxqZ3hHWFoyNTA5ZGlOSy16MFhFdnY3TEZLZDlEQ3pJajFOS1JRSVU2Umw2R0R5dzNiOA?oc=5",
+       "source": "핀포인트뉴스",
+       "date": "2026-12-18T08:33:16+09:00"
+      },
+      {
        "title": "CJ프레시웨이, 상주 샤인머스캣 활용 시즌 메뉴 선봬",
        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BeGNDa0g2OGF2d2Q1eDNodE5FOWhJMGlnODBKS19DQmVCbE4yUFJJQS1MZExCamxKeDRqV2FVQndjQ1ZyckFULUFpbFN4MnkxTVFwUVVuNFk5cmtMdWNwS2dzZUdDTFk0YzgyVjlrU1puUjhHMjNmdU9OOVk?oc=5",
        "source": "비욘드포스트",
@@ -7015,6 +7087,12 @@
        "title": "CJ프레시웨이, 디저트용 과일 매출 37%↑..성장 견인 주역은 '망고'",
        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBMVdjRFczSWc2TU45X0wwQm1EelRldVVzdzNCM3VVTjV3b1hqdlFJOTZYcEFGdjFMTzhSVmRnMmkzdw?oc=5",
        "source": "브레이크뉴스",
+       "date": "2026-12-10T17:00:00+09:00"
+      },
+      {
+       "title": "CJ프레시웨이, 디저트용 과일 매출 37% 증가…망고 64% 성장",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUXzVkTGJmMlFTWlZGRTJwOXZ2SkszOWFYcWdUQ3EtbTJuc2JzalQwQWJ3YjVnT1d3XzhzeXJUZXNNQlp3T0FCaWVSXzV0X3ZHMUF1QmNZRjFGMlpRbjFWNVJHTE9zVUI4M2E1S3BUX2FFN05zSTQ5SENKLW4yQQ?oc=5",
+       "source": "m.thepowernews.co.kr",
        "date": "2026-12-10T17:00:00+09:00"
       },
       {
@@ -7336,6 +7414,12 @@
        "date": "2026-12-03T06:27:22+09:00"
       },
       {
+       "title": "CJ제일제당, 대한민국광고대상 수상… CJ프레시웨이는 사회공헌 인정기업에 선정",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52OFNvQ2FpRjR6NVR2R1VWVGdYV3BITEg3Q3dxMmdtU2NBZXFORXFPUUd3OHJzdU9YWHpGM0hUOUJyTUFfdFVmSUpSNVVSV2Y3ejBueFl2aGM1NjVjU1gyS0pDUm8zcllueldMZFprVkQ?oc=5",
+       "source": "비즈트리뷴",
+       "date": "2026-12-02T22:55:00+09:00"
+      },
+      {
        "title": "바운스, CJ프레시웨이와 업무협약",
        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UGIxbVNxV1MxaFRrNHBqZFpoOEhvbmVNVUp0WWlHLWpCelRBQ1BkRVNRNC1MNlhiNGFXbnNTYjRFWlplWmZxS21Nc1RpU2NTMG5GR1BjZ0htUnpwN2fSAWNBVV95cUxPc3FiOHRHMGUzcHdTVzNnRFh1NTZubnMwaVA0bHFwb2g0TmZKajk2VXFvc2tRMnk3Z2tHa2J5MnVlemN6NGg4X3c3TjNlRmNzVllqVWtQZnpyQi11c2Q4UG5uaTQ?oc=5",
        "source": "스포츠경향",
@@ -7436,6 +7520,12 @@
        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82al9UYUlqaDRBakNmaEl0QjJ1WThRV3dvTmVlaFRjV1J2MnN1R1dHbnF2QXpMWnhJZ2F0bmVjb1h2Z0J0Tl9OY3JVdkpNOE8tMXBoSmRkSlBOTE5QMVhrQzFKTmVTNUtYckxOOGdB?oc=5",
        "source": "식품저널 foodnews",
        "date": "2026-12-02T10:22:17+09:00"
+      },
+      {
+       "title": "바운스·CJ프레시웨이 업무협약…2027년 전국 센터로 메뉴 확대",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NYklfdVk2ejRHSU5NVExFRThjS1BidEpTUTV0Nnl3cDFrbFhqN2RJeVBmSXBRQ2JFZElZdFN4SGR0clV3QUVUWXRGMWdsUGJULUlkQ29xU3hsejFrRzdGeWVaN0VIVjV5anB4YWxiMHRkZw?oc=5",
+       "source": "숙박매거진",
+       "date": "2026-12-02T10:00:30+09:00"
       },
       {
        "title": "CJ프레시웨이, 3년간 복지시설 23곳 급식환경 개선...지역사회공헌 인정",
@@ -17036,7 +17126,7 @@
      ]
     },
     "2026-12": {
-     "n": 290,
+     "n": 291,
      "articles": [
       {
        "title": "롯데웰푸드 의성마늘햄 20주년...지역 상생 넘어 2030세대 공략",
@@ -17097,6 +17187,12 @@
        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zWDdWZ09LcU9HcldQdWMxV2dJYlZKTExTRXZxb0hkeUp0MFFXZVVNWElkSGE4OEEwNkllRzE0d1IybHdGbnc4X2ptVFpVdGcxRjRwMHlB?oc=5",
        "source": "헤럴드경제",
        "date": "2026-12-24T11:37:28+09:00"
+      },
+      {
+       "title": "롯데웰푸드, 한부모가정에 분유·영유아식 8500캔 기부…매일유업은?",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROXpfRUFHeXBYcl91MDBNaEJqNy02dkRDdG5oM2xUTGhIMXVodkVVWXVlcGJWQklaSXhRQ3JReTR3cUQ5UkFFS1BCamlrdUg3S1NmSjg0VmVkLWZ1Qm0tZzBIemtnM2M5Wm9FVExJY9IBc0FVX3lxTFBxVHJ1TkFCbTBRMHJXS05ZSVBXNmZiQVZzc0ZhckpzS0JCQWR0WVVnNm1ZMlp5SjNINGNlTU9EWXRXSXFUalZ0N1ZIUWlnSDBkajJTTmpISzRYNTg2bDZNalNRLUVfV1ZkeUhnV0tDQ01raEk?oc=5",
+       "source": "초이스경제",
+       "date": "2026-12-24T10:24:48+09:00"
       },
       {
        "title": "[오늘의식탁]롯데웰푸드ㆍCJ프레시웨이ㆍ아워홈ㆍ스타벅스ㆍ하림ㆍ남양유업ㆍ더본코리아",
@@ -19623,5 +19719,5 @@
    "months": {}
   }
  },
- "updated": "2026-12-25T11:11:33.338309+09:00"
+ "updated": "2026-12-25T21:01:12.061248+09:00"
 }
