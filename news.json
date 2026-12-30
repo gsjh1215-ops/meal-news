@@ -1,12 +1,45 @@
 {
- "updated": "2026-12-30T11:27:47.732369+09:00",
+ "updated": "2026-12-30T21:40:33.920899+09:00",
  "topics": {
   "업계 동향": [
    {
-    "title": "본푸드서비스, 사내 레시피 공모전 수상 메뉴 급식 특식으로 선봬",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NcWhFOVlkaUotRHZSdzdmVU96a2pVTlVpY1ZDdldFM1BzNEN1WGxqalFuLTZZSzkwQU1pMWRQXzFyX2g2ZU1YdFl3aGVBSzYybnV4MERIQWRFaGU1U1kyZTBTWkdid3NLemhJWkdDMGZJaHZnNXB1a1JR?oc=5",
-    "source": "로이슈",
-    "date": "2026-12-30T11:24:54+09:00",
+    "title": "‘아듀 2026’… 2027년, 급식의 르네상스를 꿈꾼다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zTGdOdTIwaDdtMzlVRGFmZVRBdUc2NEoyNi14XzJ4aHkzVHFKX3lsZFlxNEhGSTR5cHYzbDl2Z2NXajVjWC1FSHNkeTVnYi1FalZRY1ZuZENKYk9hSTN1SnhEaGNCZWtnRlE?oc=5",
+    "source": "대한급식신문",
+    "date": "2026-12-30T18:51:00+09:00",
+    "query": "단체급식"
+   },
+   {
+    "title": "[현대백화점그룹 40조 승부처③] 현대그린푸드 '알짜' 체력으로 의료용품 유통사 품는다, 정교선 범현대가 의존도 낮추기 숙제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jNVNzWXE2cWhqVnRGUmF2bDZGOWVCeHRSYzRqS25Ba0RwRlBLMzhuUHlIUW1GSGtsWGxFaEU2Z0pwVS1Sd285VFBlakpLQmE1SkFPcm1xcVNFYUQyTnNpWThvbFozaUJ3Y1NyZnAzbGxIdms?oc=5",
+    "source": "비즈니스포스트",
+    "date": "2026-12-30T16:02:34+09:00",
+    "query": "단체급식",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "현대그린푸드, 단체급식 호황에…분할 3년 만에 '무차입' 전환",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XTGZqUXNpOXdReUN1Qzc1TnhQMzVRYXRDWVBfMHVGQTlLdy1fMm1iUUhDYUxzM1BPT2lzOWJVWmxQNzJ3eHJsYnQwMXIzUnUw?oc=5",
+    "source": "톱데일리",
+    "date": "2026-12-30T15:58:00+09:00",
+    "query": "단체급식",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "본푸드서비스, 단체급식 사업장서 ‘본슐랭 DAY’ 진행",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Z294bnpBeGZmakhiVXZ4bHRrUlYtaFlOdk55Qm9CQ3dNZkFFSEtkZTFxRWQ3VWZidk5JV2RwY3dERHRIaTVjaV9GTU5RS3hUODk0Y2pOLXZCZHY2SDgta1k1OW5fVHM?oc=5",
+    "source": "바끄로뉴스",
+    "date": "2026-12-30T15:29:15+09:00",
     "query": "단체급식",
     "companies": [
      "본푸드"
@@ -14,6 +47,13 @@
     "groups": [
      "중견·중소"
     ]
+   },
+   {
+    "title": "동원그룹, AI를 업무 파트너로...물류·영업·급식 현장 적용 확대",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uT2J6RDMtellHTmRwaGlPUTNaX2xMOWljZVBmVHhNMXZfeWZ6TnVrZ1AzSEtjZDNNT3JSTXEwVExvZzBHaXg5ZEhvX1JJNmJCY0FSRkx5blQ3MFpxZGRIMHdVMUNGTGtfbXNCZnV0cw?oc=5",
+    "source": "이코노미사이언스",
+    "date": "2026-12-30T11:54:52+09:00",
+    "query": "단체급식"
    },
    {
     "title": "아워홈, 농식품 수출진흥 유공 장관 표창…국·탕류 수출량 109% 증가",
@@ -34,6 +74,19 @@
     "source": "데일리바이트",
     "date": "2026-12-30T10:44:26+09:00",
     "query": "단체급식"
+   },
+   {
+    "title": "'점심값 1만2천원'이 키운 구내식당...외형은 프레시웨이, 이익은 웰스토리",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1paXVsWlVIMmEtTi0yWVFLc0EtQVZkcG1ad2lBR3NDZDJBa2JGYUtzb3NkUU0zSU54V0FvM2JRTHVodWc5VW1vVDNoTjUxSWlyekNRX2xsTzQyZ1BE?oc=5",
+    "source": "뉴스핌",
+    "date": "2026-12-30T10:44:00+09:00",
+    "query": "단체급식",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
    },
    {
     "title": "아워홈, 농식품 수출진흥 농식품부 장관 표창…국·탕류 수출 109%↑",
@@ -82,13 +135,6 @@
     "query": "단체급식"
    },
    {
-    "title": "광명복지재단, 지역아동센터·노인 급식단체에 성금과 식자재 전달",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ak1PZHA5Z1lyTzA2aFBDQ2hMRmFCUzhYbGJyYTRnWnl2aTBuSnFMRHI3Tk1XbnhyM3RXRC1ZQXcwYnF3Q29DUTgtN0VOYWNsYkdSUFJlU24tS0VjWGNOMzdUVjRLVXJLSlVxWG1zUQ?oc=5",
-    "source": "미디어생활",
-    "date": "2026-12-30T02:53:09+09:00",
-    "query": "단체급식"
-   },
-   {
     "title": "사조푸디스트, 결식아동 돕는 소상공인 40곳 지원…'선한울림' 2년째",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wbm1FckxtaUdDZjlNVVBhNFhRR0pYeXFNaW5aVmJSM2w1aUNSWTBRQUQzMTBESEpiNGVRZjQ5Q3JManhlYUFpY3FUV09ZcHVLeVR1RndMblhZXzAyZTgyRXRfa20xOVFpb1FVOVJxb9IBc0FVX3lxTE1BVEZISlNyY3dSMC1XSlB4dzY2WDdWY2lvTFJfR3pVWk84SWtqOW1lcUdiT1RpZDJZOGR6OHN5ZDJDMlJzMW9mOTQzT0cyQ1BrZ0poT2NlbU9MdWFONE9ieHdjUlpkSlp5R2txN1h2OHdIYXM?oc=5",
     "source": "뉴스웍스",
@@ -116,6 +162,19 @@
     "query": "단체급식"
    },
    {
+    "title": "​정부보다 15년 빨랐다…아워홈, 자체 DB로 급식 영양정보 선도",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycFc3YkxHT0RTaDRqeUlNYUcxcTFlSW81ZkdrLTlHaVNlaFV3QTYwYnZMV0dIOGk2LV96NlZtSDFyNC1Zd2N6RnNWNFJ5cU9iSUtrWFhhNXc1N1dPdkphMDB6d3dza0JDenh3NWc3VHI?oc=5",
+    "source": "위키리크스한국",
+    "date": "2026-12-29T18:06:00+09:00",
+    "query": "위탁급식",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
     "title": "대구 남구, 노인·장애인 급식지원 등록시설 확대 추진",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jTHdYTmY1YklJTHEyTThrU2dzZnUzRmxra2hkNDBDNkxJNTB1YjdocDdPcHJIV0tUQlUyQWxVSkJxN1VHS2s0N3h6MU1OVEtLd3U0QV9PQ3FYSWJabmJ5T01ITzdXZ0pC?oc=5",
     "source": "양파티브이뉴스",
@@ -135,6 +194,19 @@
     "source": "위키트리",
     "date": "2026-12-29T16:07:00+09:00",
     "query": "단체급식"
+   },
+   {
+    "title": "CJ프레시웨이, 지역 농산물 누적 매입 2000톤 육박…메뉴 개발 역량 앞세워 급식사업 차별화",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4c0RYWHFOaWFEYmNqbUNtU0ktRGVHRktoaUV3bjZMZzBvS2QxNWxkeG1HR2tLRnd1Qy1uMW4zRFpWQ01Ha0hLaXA3X1FheGk0aEVDQ0paQWRyZENoVWN6RFpMNEdZVmktM2RSNXln?oc=5",
+    "source": "업코리아",
+    "date": "2026-12-29T16:06:45+09:00",
+    "query": "단체급식",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
+    ]
    },
    {
     "title": "대구 남구, 경북대 산학협력단과 급식관리지원센터 위탁 운영 협약",
@@ -178,18 +250,18 @@
     ]
    },
    {
+    "title": "경북대 산학협력단, 대구 남구 어린이·사회복지급식관리지원센터 3년간 운영",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qc0FHTXh1T2o2VjJzZGVITEVBUGFrSnRveWdSTS1WZ0lJUnJ1b2h6U09BbWh4N1JQbUNIMUl2WDBNWDg1cmdGTTVEYVprTFFs?oc=5",
+    "source": "뉴스미터",
+    "date": "2026-12-29T12:26:35+09:00",
+    "query": "위탁급식"
+   },
+   {
     "title": "급식 영양표시, 도구 다음은 참여와 신뢰다",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Wld5UVgzRG9mWXNkWjdLMlN5SkxZYnVvcldLVndodnNoUkdZbWcwcmF0a0RlMnpSbDBSWHZabWV4cFJnU2pqUUowSTJNUDZhdnlvTzJLa3h0eXZXTXFORkRJSEpFTERWUmUycld3MDE1dw?oc=5",
     "source": "고령자주택신문",
     "date": "2026-12-29T00:04:03+09:00",
     "query": "위탁급식"
-   },
-   {
-    "title": "생애주기·건강 상태별 맞춤 식단 나왔다",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KV2UybDd3VFo2Sk5wSTVYTXV0ejMxNlp2M3ZIU2JSWUVHVnZqQkxOZ1J3VEp3SzMzQVI3TVBEblRTMnBBUzBFSGEwd0R0NV9HQzVxSGJvMk40ZE9qVmFZX2VNQUQ4ZjR4MXc?oc=5",
-    "source": "대한급식신문",
-    "date": "2026-12-28T21:55:39+09:00",
-    "query": "단체급식"
    },
    {
     "title": "급식 자율영양표시 문턱 낮춘다",
@@ -211,69 +283,23 @@
     "source": "경기신문",
     "date": "2026-12-28T17:36:37+09:00",
     "query": "위탁급식"
-   },
-   {
-    "title": "주방 없는 급식 키우는 CJ프레시웨이···대형 사업장 의존도 낮춘다",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13T01DUUtZWFdKaTIzbUR6Mnc0WHlYMUdic1RGNWxkZ0lZUFJXZkdibk9qM2NtSDh5aFRGNDBCQTNiaVo1LTM0d2NfcTJRMm52WmhjQWNMV3BKcm52cjNSUnhFd2pNWVNwZkE?oc=5",
-    "source": "뉴스웨이",
-    "date": "2026-12-28T16:19:47+09:00",
-    "query": "위탁급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "아워홈, 280억 논산훈련소 급식 수주…2조 '軍 급식' 대전 격화",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MMWxUMmI2ZElDRDlvVFNDWmUwT0tzSVZtazVuXzd1Y0hhdXpZeVRZcGVfRElCQlgzd2ZrVmlfdnJLMmM1akdJWVQxMDg2WmZueUt4eFJydUdZekFNZ2FWTG8ycVhfTmZMbHk0a01FV3HSAXRBVV95cUxPMFYyRER0eGp0bF93cERGbFdDT3c4RTRscUk4b25id0pqVzhucG5HS1VBakt4NFg4bmZUSzhXZVU0Ync4SVI0LU1BTDZfdHgxLWo0eC1naWVBU3BMS3ZzQzczdGhOc01DVEZBSXJHblFhZUNVZA?oc=5",
-    "source": "IT조선",
-    "date": "2026-12-28T15:12:29+09:00",
-    "query": "위탁급식",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "CJ프레시웨이, 상주 샤인머스캣 활용 시즌 메뉴 선보여...‘2026 지역사회공헌 인정제’서 2년연속 인정기업 선정",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WY0haR0FCOW9DNDRBa0k3VkhUbGFtR2NKalJzUVVPNHBGcVRLVnFyRm1DTUtwUGxCVDJLNmZ6bi1fVzEtWmd4djBHdTJmTTlpSFJGamUwQzhiYTJReUw2eEx0anczUG8?oc=5",
-    "source": "여성소비자신문",
-    "date": "2026-12-28T13:53:40+09:00",
-    "query": "단체급식",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "급식 자율영양표시 쉬워진다... 식약처, 가이드라인·산출도구 배포",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqZHIwdlFjZmp4UHJ1d1JwWDhXcGFHX0U3VjA2WE04Q0dsdHlXTkJnY1lvYkFGS0N2ejFFbFpkWWNGblNzZEdpZTJVNUJOUGVIOEFkWEFYV0otbkY5UVE3VUQ1WkdScFpv?oc=5",
-    "source": "헬스이슈앤뉴스",
-    "date": "2026-12-28T10:02:43+09:00",
-    "query": "위탁급식"
-   },
-   {
-    "title": "식약처, 급식 영양성분 자동 계산하는 엑셀 도구 배포",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RcjN5RHVZcDgtS3dHWC1sMm1ObnpXZjJ0MHNBb3JEdEkxTU9sUzY4VmtIY2VUU2hHa0k1eUlobHRfQmZCSUZ2cjhVdnlSWVhaUkZzR0tvWmZRZ2I2Qlg4b3owNzFIRVJoVGtBUl9R?oc=5",
-    "source": "간호사신문",
-    "date": "2026-12-28T09:49:19+09:00",
-    "query": "위탁급식"
-   },
-   {
-    "title": "\"급식 영양정보 한눈에\"···식약처, 자율표시 확대 추진",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGMEZkRGdXeHgtMXFzcHJaV3ZKM2VhWXRBTTgxdzFMWFNOWDlmd0FuTURMaVZzNVVyYnV3cFU4S3ZsdWJKanJBeDI2VkdvMUJQakZ6VlFpV3BMSlQ4aU42eGUwYmFPT3pOamc?oc=5",
-    "source": "서울파이낸스",
-    "date": "2026-12-28T09:11:28+09:00",
-    "query": "위탁급식"
    }
   ],
   "트렌드·급식문화": [
+   {
+    "title": "매일유업, 구내식당서 식이섬유 섭취 연구…LDL 콜레스테롤 평균 20% 감소",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQmpheU5oYURrdEdpV1dxRFRRbGtDd2VNdmJteWtOUmFsS1MwRDVkN0RUa1YxX1BDbTBqampnZ2ltZDBzT0E3NnUyaFFWdw?oc=5",
+    "source": "전자신문",
+    "date": "2026-12-30T14:00:02+09:00",
+    "query": "구내식당 신메뉴"
+   },
+   {
+    "title": "매일유업, 구내식당에 ‘썬화이버 밥’ 도입…임직원 건강지표 변화 공개",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pamVlNkRjRlJRd21ZSU5NZDRyWWlRclBod0hJTUlUX24yVU9ZdWFnVWNfcTBiM3FncEplSGlNaW1JWW9hZTdVRlBNY0VaZ0hrV3F4eGFUYzhjUW9YRVNQNHJ4WdIBbEFVX3lxTE9IUVBNU3VLXzFkWGdXYkNfX05IbHVOS0RMaDd2UTBBVkVlRE1XU1l4UXVfb1Q4ZU02SzcyeEMwemZMM1ozLW9pRld5V3dhazdmcVlOZHRYSkVyeS1jZjBpWlZkRF9CUjdkSFZ3SQ?oc=5",
+    "source": "소셜밸류",
+    "date": "2026-12-30T11:34:04+09:00",
+    "query": "구내식당 신메뉴"
+   },
    {
     "title": "외식물가 상승에 구내식당 운영 단체급식 업계 성장",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzd0VXdhejJEbzVLVDBlTU9NZG41UFJ3TUl3cGVFNEFEWVBXbGNYZ1RBN2RuOFVWTlBUNzRFY2lfZWs5ZTVHYnBKQU41bWJMaGJGZENRNEpRM1VmVXRqTmxaemhrTFJscGxjLUE1ZFdoNml4U2NfSUZXVnkyeFNYLTZsN3dhMzJxYUVIdy1HMUdxcFdBanc?oc=5",
@@ -292,6 +318,19 @@
     ],
     "groups": [
      "중견·중소"
+    ]
+   },
+   {
+    "title": "CJ프레시웨이, 지역 농산물 누적 매입 2000톤 육박…메뉴 개발 역량 앞세워 급식사업 차별화",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4c0RYWHFOaWFEYmNqbUNtU0ktRGVHRktoaUV3bjZMZzBvS2QxNWxkeG1HR2tLRnd1Qy1uMW4zRFpWQ01Ha0hLaXA3X1FheGk0aEVDQ0paQWRyZENoVWN6RFpMNEdZVmktM2RSNXln?oc=5",
+    "source": "업코리아",
+    "date": "2026-12-29T16:06:45+09:00",
+    "query": "구내식당 메뉴",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
     ]
    },
    {
@@ -327,13 +366,6 @@
     "source": "대한급식신문",
     "date": "2026-12-27T21:51:00+09:00",
     "query": "급식 트렌드"
-   },
-   {
-    "title": "[진로 탐색과 전공 선택⑧] 1인당 급식 112.0명 대 63.4명, 조리과학과 진로는 AI 수업과 전형 구조까지 봐야",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Rm5YSl9kUDV6NDA3SEROU1NUNWlkblhSd285aXhaNWNZdmJnSUUzbFBVb3M1V2lWMDctUlE4eFBNQnRMWEZKX2Z4VTRhd09jNHpWa2pNbEdrZUNISDJnNVNSV3pjdw?oc=5",
-    "source": "교육을 비추다",
-    "date": "2026-12-26T10:30:00+09:00",
-    "query": "구내식당 메뉴"
    },
    {
     "title": "대한급식신문, 메쎄E&D, 2027 설 명절 트렌드를 한눈에… ‘설맞이 명절선물전’ 코엑스서 성황리 폐막",
@@ -406,6 +438,53 @@
   ],
   "식자재·원가": [
    {
+    "title": "‘아듀 2026’… 2027년, 급식의 르네상스를 꿈꾼다",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zTGdOdTIwaDdtMzlVRGFmZVRBdUc2NEoyNi14XzJ4aHkzVHFKX3lsZFlxNEhGSTR5cHYzbDl2Z2NXajVjWC1FSHNkeTVnYi1FalZRY1ZuZENKYk9hSTN1SnhEaGNCZWtnRlE?oc=5",
+    "source": "대한급식신문",
+    "date": "2026-12-30T18:51:00+09:00",
+    "query": "급식 식재료 물가"
+   },
+   {
+    "title": "박지원·민주당, 평균의 함정 넘을 영양 정책 공론화 K-바이오헬스 포럼서 급식·농생명 연계 모색",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xMDQzU3ZLVzZmRW56X0VsRVBYa2Nud2lrLUVpVkdWTTFmcjdoNmo4UmFhS2dsNjBMcWY5RmhtOXRMN1BpX3RtbTdxNDFyQ3pJVzR2cTNDaWJJUnZ1LUh0VWtJSmJlQmFTZk1GcG5HQQ?oc=5",
+    "source": "오토투데이",
+    "date": "2026-12-30T18:31:44+09:00",
+    "query": "급식 단가"
+   },
+   {
+    "title": "신세계푸드, 프리미엄 식재료 활용한 ‘베키아에누보’ 냉동 샌드위치 2종 출시",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5EaVI1RUNhWDFOSkFyQV9EdTRVSmJIOUhHanZiWjZZdjRHQ291dU1xYzdFOWZUdjBkdUsxdlFoREMxYWs?oc=5",
+    "source": "주간현대",
+    "date": "2026-12-30T16:38:00+09:00",
+    "query": "식자재 가격",
+    "companies": [
+     "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "현대그린푸드, 단체급식 호황에…분할 3년 만에 '무차입' 전환",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XTGZqUXNpOXdReUN1Qzc1TnhQMzVRYXRDWVBfMHVGQTlLdy1fMm1iUUhDYUxzM1BPT2lzOWJVWmxQNzJ3eHJsYnQwMXIzUnUw?oc=5",
+    "source": "톱데일리",
+    "date": "2026-12-30T15:58:00+09:00",
+    "query": "급식 단가",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "서울 어린이집 든든급식, 3년만에 25개 전 자치구로 확산",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aMkFzZXYwOWJsbTE0dk8tVzdiYzFTUjM1ekhrQ0Fza1ptckZhWndjSkNXOWlmdTNvWkpReE4wRzRMdEx0VWJQOGlremJYS1BmLWNqMGdQM25PdjR4SktNc1JTZ19xV3paMjFEQzRZS2pPRXc?oc=5",
+    "source": "동방일보",
+    "date": "2026-12-30T12:59:26+09:00",
+    "query": "식자재 가격"
+   },
+   {
     "title": "전남·광주 통합, 급식도 달라진다",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DN3pYYWVOX2JNYnM4VjRibmNPbUdvNU05LTZJX0RiejV0VGxpWW9nUWJNS3k3MzZjd3p5LVh6QTRRb2JFZVRSNjVoWU15QmdiaHVMdFBZVWoyNjlTa0EyejVSdmZ1clpTZWc?oc=5",
     "source": "대한급식신문",
@@ -440,13 +519,6 @@
     ]
    },
    {
-    "title": "서울 어린이집 든든급식, 3년 만에 25개 전 자치구로 확산",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eEJMUVJieC1uaW9kci1BMjdUVUhrdV9YUUZJc3NCbE82TUVJWVJfdmxnc2hsdjctOExGM3dUUVhhMU1MREIzb2hKYkNkcW41QkxnMjczMHVhQkxYN1B3btIBeEFVX3lxTFBfUjRpeGNJa0RfcmQ3LTdJU3EwR0trMnRFWEpFWDA2Q2RiM0FkcTZUVDV3ZnlnNWtRS1lJMGptSjgxNGNtREh1cVlfMUhYUW4wVDF1dEExR2F4TEZMODhfcUlpX1BBYjJVcGtmeGNyWTNyZXRmRjlpbw?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-29T09:07:53+09:00",
-    "query": "급식 단가"
-   },
-   {
     "title": "[데스크시각] CJ프레시웨이의 과징금은 누가 낼까",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RM29VSkdkQVMtb0RSX1d1WmszZDE3ai1rV3JkTWZZa1gyTGVCZnhUc29UZG9QOGxYLW9FeTVqclp2VW40WFV2Ty1MZFIzMG5VanluWWItMVpqSGFqZmR0ZEhPU2I4b0Ro0gFsQVVfeXFMTmdjNmMxNG9RZU94UHBQZFhLdWdyV1RmeUhQbDJvZ2lFX0Jyb21YZFU4dFhXUVJsTlJWRjREYjc1M05od3B2Y0VELUJuMHhPbjNXM3FzZjNTQTZmQWxLVmp2dUdiaDdNdUo0WUNw?oc=5",
     "source": "블로터",
@@ -474,6 +546,13 @@
     "query": "급식 식재료 물가"
    },
    {
+    "title": "아동급식카드 신청방법, 편의점 사용처 잔액 조회하기",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5YVlraXdIVmYtbXpnU2x4Yml6eXpDZlJTZjlxV2EyeXFtSExtQ2RSTHhmdTAwbDBEMVlmakluVU4yT2x4emhpLS1rOE1RWXg2elN3?oc=5",
+    "source": "브런치",
+    "date": "2026-12-24T06:00:09+09:00",
+    "query": "급식 단가"
+   },
+   {
     "title": "[한 끼의 품질 높이고 현장 안전 더하고…대전 학교급식 개선] [충청신문-대전시교육청 공동캠페인⑩] ‘학교급식, 보다 안전하고 건강하게’",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTVpNR3U2ZXQtaTlGcmtmQVRIR1RHUjBSUmVyaVFGenBVRkR5ZURfbUtDbElsYlJQZUlsT1AyaVRfMFY0Q1lQV1J0eWdlRkJKMlBsdXNNcHJDX1BiUUJjQ3JhWlkzbHNpZnfSAW5BVV95cUxONlRuWWJJc18yODJkNV95bnZweUJoU2NlOUFnVmNQUTJrTVRyQm5RREl0dXBqeGhBaFlXRUp1cERfR2d5b3NpaF9VUU01NW14dFBEV2hGUElzS21uSjh1MExheEFsdGZLSHdWTnBGQQ?oc=5",
     "source": "충청신문",
@@ -485,6 +564,13 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ya1lOSnMtZEdmZlJiQ0k0OXJXblVMZ21OdXlMZ1g1c2VSOG1nSG9mQTlkZkZNN1NnOUJ6OFpYVm52UG1NZWxpNXZwLTI1aDl4cEd0UXNZLWxzWE9OTlR0MzJrT1AxM3RKdUE?oc=5",
     "source": "대한급식신문",
     "date": "2026-12-23T18:40:00+09:00",
+    "query": "식자재 가격"
+   },
+   {
+    "title": "너도나도 좋아하는데…1년 사이 가격 20% 넘게 오른 '국민 식재료'",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyeWRFUXg1ak54SS1tOUpjWWxuWW1uamE3WjktZVpDQWE4Sjd5SEdHcDdIZHpoaW5pend3emZxd09ZeU5POU9Ia0ZPU3d5d29qZVBGM0V3?oc=5",
+    "source": "위키트리",
+    "date": "2026-12-22T17:00:00+09:00",
     "query": "식자재 가격"
    },
    {
@@ -502,25 +588,11 @@
     "query": "급식 단가"
    },
    {
-    "title": "너도나도 좋아하는데…1년 사이 가격 20% 넘게 오른 '국민 식재료'",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyeWRFUXg1ak54SS1tOUpjWWxuWW1uamE3WjktZVpDQWE4Sjd5SEdHcDdIZHpoaW5pend3emZxd09ZeU5POU9Ia0ZPU3d5d29qZVBGM0V3?oc=5",
-    "source": "위키트리",
-    "date": "2026-12-22T08:30:00+09:00",
-    "query": "식자재 가격"
-   },
-   {
     "title": "겨울방학 앞둔 아동급식…현장 맞춤형 지원 필요",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZUU3T2F6bjFMekRGdWQ3VFdZTVppUWZhUjdTNzUtWFNoTDE0RjE0TE51YWEwejRWM1daeHhmLWFiMzd6anNyendLYjF2anpVdGNGckJ4MGFLRUtSYmZvQmtwUTd4enlEd2c?oc=5",
     "source": "금강일보",
     "date": "2026-12-21T18:39:29+09:00",
     "query": "급식 식재료 물가"
-   },
-   {
-    "title": "래식, 대전산 친환경농산물 공공급식 판로 모색",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KbF95UVI3RXROWVBpOGppS1pBcUZ1NWNSTlljZUdOQTltbzVvX0ZiaHN1dTRCSEtzQWZneDY0bTB5UGtvWVlNSDV1N2w3QjMwLXl4TzhmQjN2QWhqME9fSG44ZzlYUEFLRGMwOW8wRVZDZw?oc=5",
-    "source": "프라임경제",
-    "date": "2026-12-21T17:50:32+09:00",
-    "query": "급식 단가"
    },
    {
     "title": "진주시, 2027년 아동급식 단가 1만 300원으로 인상",
@@ -531,7 +603,7 @@
    },
    {
     "title": "겨울방학 평택 결식우려 아동 2775명…급식 지원합니다",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5objdGVGlYUHFqR3k1cWw2RXY1VVRXT2hkQWVqeHpZcndrNnlWWU0tVWFUcDFTSlJFdHN1U3J0Q2ZnMEFZRFpHODZFN0tSRDFPblBpNEFNUjJ0RXFzSHp1M00zRVJQQjNqTzFIVW1ReVF1QlNQeXBQRNIBeEFVX3lxTE5objdGVGlYUHFqR3k1cWw2RXY1VVRXT2hkQWVqeHpZcndrNnlWWU0tVWFUcDFTSlJFdHN1U3J0Q2ZnMEFZRFpHODZFN0tSRDFPblBpNEFNUjJ0RXFzSHp1M00zRVJQQjNqTzFIVW1ReVF1QlNQeXBQRA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13cFlSNmRSSTRnV2FkeU9mRHF0Nk5TTm95dm02U0pNa3FIckJ2M1FDWXhaRGtfYkw2Y1pTVWVDc2ZpT2tfV3IyV3lwNzdSNW0tWmdsR3lCMkQ0OEF2THk3d9IBeEFVX3lxTE5objdGVGlYUHFqR3k1cWw2RXY1VVRXT2hkQWVqeHpZcndrNnlWWU0tVWFUcDFTSlJFdHN1U3J0Q2ZnMEFZRFpHODZFN0tSRDFPblBpNEFNUjJ0RXFzSHp1M00zRVJQQjNqTzFIVW1ReVF1QlNQeXBQRA?oc=5",
     "source": "뉴시스",
     "date": "2026-12-21T08:46:18+09:00",
     "query": "급식 단가"
@@ -577,27 +649,6 @@
     "source": "경인매일",
     "date": "2026-12-18T10:17:54+09:00",
     "query": "급식 식재료 물가"
-   },
-   {
-    "title": "대전 고교 3학년 내년부터 석식비 지원···무상급식 단가도 인상",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMkVUZHA2MTZRRFdyVHFMYTRENkJSdGJHUGZMdmJiOGt0aDBEOUtobU5XLUNQRXF1OFVpVlF3b3MzM1NWc2MwdllrRzIxZ0ZvQVJCMlN6dUJ4Z9IBX0FVX3lxTE12Q3hCN25wSFNRQzRmUUFCWVJ5aVktN3BNMUdZUXJrWmlvT3otaHd3anNyS0FOLU0ybU5tSE9TVFFRalk2UW1JZlY2UzNHa1doTWFNdGNCcnFGYVZZekVr?oc=5",
-    "source": "경향신문",
-    "date": "2026-12-16T17:00:00+09:00",
-    "query": "급식 단가"
-   },
-   {
-    "title": "청도군, 내년 아동급식 단가 1식 10,300원으로 올린다",
-    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQRFBDc0hENWRKblJ0WkN0WVlwb05NTEo2dHJwMFZ1M3BaMi1CdWJ0YXp3M0t2MlhXd0d0UW1aSUczTmJjVG1OMEtZTllhX2I5b04tNVVLbkh3bUJyTVUxeW9MclpGTXBxS0tzUk85d25OcTRyd0ZHYS1VQ3dmTk4wRFdNUUhCTHZSS1VPd3luTUo0N203UmFMRG9keVJLMkNHVmZiRnJ0dnpCMW9HNG16UkF3UXNEMS0zd3hfQkZmVUdkdXZxZFFQaDB6a0p4SUNsWEFOTUlhbVh2WFQ2YTg2dWcyNXZaSzVJU2dtcGxBNktCUmJsV0N1YXRzTnhLR193RlZLSWJsalhIbjhiUWNqRGtDTmJzYUtZMUVLN1JmU3lQaHg5alRBZUNiRlpEcDZucmFV?oc=5",
-    "source": "경북뉴스",
-    "date": "2026-12-16T17:00:00+09:00",
-    "query": "급식 단가"
-   },
-   {
-    "title": "청도군 하반기 아동급식위원회 및 드림스타트운영위원회 개최",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lWTNjVW5PdG1ndWJ3c2hmWUVZRlh2N3VrQXFXOU9iZlBYdG9uSTBGUTNmRDRxUVVyTDhpdmdXY2QxeUNnbWVqc0xXek5JdEJPbllmbw?oc=5",
-    "source": "타임뉴스",
-    "date": "2026-12-16T17:00:00+09:00",
-    "query": "급식 단가"
    }
   ],
   "입찰·제도": [
@@ -634,26 +685,223 @@
     "source": "OBC 뉴스",
     "date": "2026-12-19T23:38:35+09:00",
     "query": "급식 위탁 계약"
-   },
-   {
-    "title": "잉글랜드 학교급식, 점심뿐 아니라 아침·자판기 메뉴도 공개 권고",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBndnZ1R3VDOHIyNEQyZkEyZ2JHWkpSWTh5dTBNcXhEdjlBRnBYeFZSUV9oMHI1N1I2QVIwb19PRFhYX3R4YXE1bXRLbkgtYzRXdzRCNkRkR1ZSajFnNk5XWGg0T1Qydw?oc=5",
-    "source": "비건뉴스",
-    "date": "2026-12-18T17:00:00+09:00",
-    "query": "급식 위탁 계약"
    }
   ],
   "기업별 뉴스": [
    {
-    "title": "본푸드서비스, 사내 레시피 공모전 수상 메뉴 급식 특식으로 선봬",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NcWhFOVlkaUotRHZSdzdmVU96a2pVTlVpY1ZDdldFM1BzNEN1WGxqalFuLTZZSzkwQU1pMWRQXzFyX2g2ZU1YdFl3aGVBSzYybnV4MERIQWRFaGU1U1kyZTBTWkdid3NLemhJWkdDMGZJaHZnNXB1a1JR?oc=5",
-    "source": "로이슈",
-    "date": "2026-12-30T11:24:54+09:00",
+    "title": "신세계푸드, ‘베키아에누보’ 냉동 샌드위치 2종 출시",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PZmRhWkFFb3NGV3VxR0NtVDRyUXNnX3UtRktsWDVEU0h4TEpJUlpPdC11MXNEMmF0UlE2aDhjMk16OXlTNDVfOEVwVi1JMk9RaG90Q2lDOEE5ejFZbjRvTHJuaks2eFJyN0ZVNjRWYzZWZWJx?oc=5",
+    "source": "글로벌뉴스통신GNA",
+    "date": "2026-12-30T19:22:16+09:00",
     "companies": [
-     "본푸드"
+     "고메드갤러리아"
     ],
     "groups": [
-     "중견·중소"
+     "Big9"
+    ]
+   },
+   {
+    "title": "[유통 브리프] 삼성웰스토리, 세븐일레븐, 이마트24, 퍼시스그룹",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kdXgyVU5CUlVIS2RTekNwTUJEamVHZGVaMlYxNlh4SHZuZHFrWS11bFpTcGZ0MjdlTmdST3lLZDM0QmlkVVJHNGJQeGpEMTBvX296dy1EN1pPbmhxMk5xSVhfSW45c2p0WEVJbQ?oc=5",
+    "source": "ER 이코노믹리뷰",
+    "date": "2026-12-30T17:54:05+09:00",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 이상 늘어",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OczFKT1RjNDVEOWU5YlR6bDh1LW9mV19sd3RGMVVjWVpybUhoMWQyWXJ6M3NtaThncE5JM0ZoWmRvOHJfMmh2Wk01MlZ2N3M3WnhDLUh4UExhZw?oc=5",
+    "source": "아주경제",
+    "date": "2026-12-30T17:14:03+09:00",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "삼성웰스토리, 고객사 홍보·마케팅 지원",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpalV2TEd0Nmt3azI2NGVvZ0pSN2RlXzBkeF8yTUpncElUZnBWbTNFQlg0RXQ1RndSODgwLVo5azBKbFdZYUpQQWlFS0NRNEt4SUpJTGk5YnNtRG5TVnFUejJPUGtFcHA3X0VwVm50MHE2TGFN?oc=5",
+    "source": "부산일보",
+    "date": "2026-12-30T17:13:57+09:00",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "신세계푸드, 프리미엄 식재료 활용한 ‘베키아에누보’ 냉동 샌드위치 2종 출시",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfTHZJaE1LQWJNLVVsSnNMTEd6b0Z5ZnBFWDhYYXBrRmNBRlJGWmJIRmlQem5SWU01NVY4VUltQndxeF95M1pNNFdB?oc=5",
+    "source": "주간현대",
+    "date": "2026-12-30T16:38:00+09:00",
+    "companies": [
+     "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[현대백화점그룹 40조 승부처③] 현대그린푸드 '알짜' 체력으로 의료용품 유통사 품는다, 정교선 범현대가 의존도 낮추기 숙제",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jNVNzWXE2cWhqVnRGUmF2bDZGOWVCeHRSYzRqS25Ba0RwRlBLMzhuUHlIUW1GSGtsWGxFaEU2Z0pwVS1Sd285VFBlakpLQmE1SkFPcm1xcVNFYUQyTnNpWThvbFozaUJ3Y1NyZnAzbGxIdms?oc=5",
+    "source": "비즈니스포스트",
+    "date": "2026-12-30T16:02:34+09:00",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "현대그린푸드, 단체급식 호황에…분할 3년 만에 '무차입' 전환",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XTGZqUXNpOXdReUN1Qzc1TnhQMzVRYXRDWVBfMHVGQTlLdy1fMm1iUUhDYUxzM1BPT2lzOWJVWmxQNzJ3eHJsYnQwMXIzUnUw?oc=5",
+    "source": "톱데일리",
+    "date": "2026-12-30T15:58:00+09:00",
+    "companies": [
+     "현대그린푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, 농림축산식품부 장관 표창'",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNFdZQWdQbWJ0TUUzTkJzZU9rcEM2bTRKRnFRYVVKV1JTMkNnSkJxY1AzeUxuRW0waDdwZm01amVyRm5Da1pCM1k3Sm9fWHNpdFJXejU5dnZmaGxDVTBsWm44X096cnZqNndCOUo0eDIwZkpudkUwVVJQSjMxWWs?oc=5",
+    "source": "스타뉴스",
+    "date": "2026-12-30T15:55:34+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "신세계푸드 “냉동 샌드위치 매출 성장···‘베키아에누보’ 신제품 2종 출시”",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iV3Z0OF9HSF9CWWUzMTFNdDl3Mkl6RjJiUHY1T0lHOWxuUDIwOGpkTlVOc2FkMWJiLWloLWJ5V2x5MEIwUkhxakFJcmFtUEE0Sk81eTB4WVZGRzZnUEdvWlh6WDJEWlg40gFsQVVfeXFMTmdPRHJMYm4teUZoQVBWOEFuNXczYlF5eFJIVWkteHNYLWotYVR3U3pTSzBraGJ6djkxM0JIUWVPSE1jaTZVdlR5Z1FvV0RSN0lRWDY2MXJNZUFvSGRTa2NDT1dxWktjNEZ1eXRG?oc=5",
+    "source": "직썰",
+    "date": "2026-12-30T15:54:52+09:00",
+    "companies": [
+     "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "삼성웰스토리, 식자재 거래액 평균 10% 이상 증가…‘고객사 홍보·마케팅’ 제공 결실",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJS0E5aF96XzVsemE2WGlEc2dYazc4V1c0V3NBbDNVVDhQV0Z6dzZzcmM5SU8yMzVrM0s3U294MmZBWVdGZVZ5YWRob3FLdDlpa1hKQkZJeFpkMkRCMGtOY1hwLUVxQmdp?oc=5",
+    "source": "시사캐스트",
+    "date": "2026-12-30T15:32:05+09:00",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "신세계푸드, '베키아에누보' 냉동 샌드위치 신제품 2종 선봬…피타브레드·화이트 치아바타 활용",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ME5mZm80eTJZVlYzYjBORlBhd1FXR0lydTVPQWxXQzFnb0hCYWJ1ck52NFprMjVkY0RtQnZTc3BIbXRYWnM3UnRod2w0YmRDMXhlbmRSQnlxM0hVcXEyeFhWN2xCSVg4NmxhY1ZaWVg1bFk?oc=5",
+    "source": "핀포인트뉴스",
+    "date": "2026-12-30T14:57:43+09:00",
+    "companies": [
+     "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, “K푸드 세계화 공로 인정받았다” 수출 진흥 유공 ‘농림축산식품부 장관 표창’",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55TGlRazlIZTNEX2piX3k5SnNHOUtaTHNIZXRmOFpyREQwNkN1c0JLTEVzSEpnRDQ0R2NPNDZ0a1EwMEJRRy1OR0tLZjMzWUd0UHRHYU5rLWtfT3JfelE1ZC1GWHdrN2hOZUlwTzBB?oc=5",
+    "source": "업코리아",
+    "date": "2026-12-30T14:05:01+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, 농식품 수출진흥 유공 장관 표창…K푸드 수출 다변화 성과",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6dEVmb3BQNmlrZFhHTVdnVE5HQXgwbnluOGNUMWpPNy1uUWR2elNOdm9oNHliMVo1c1BGWjByNzRzWTRwWTZ4WVFPYnVxWWR6ZS1qNk1xN1hoVWgzb2I1LWdweFZFRkhxeTFpc1hB?oc=5",
+    "source": "알파경제",
+    "date": "2026-12-30T12:13:00+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, K푸드 해외시장 개척 공로로 장관 표창",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aLUY5alVaMG0wQjNEMldybU9GOThwX2hQZHZFYlcwY1dCY2QzMnU3YzUyM3pzRWNsVFN6Q3k4YW5oYmh2eDBtRHVZTUF1OVVDcnBHR0xiRHdDVFo2dkhFemV0OHRaajNYVHRn?oc=5",
+    "source": "CNB뉴스",
+    "date": "2026-12-30T11:50:02+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, 국·탕류 수출량 109% 증가…농식품부 장관 표창",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xLWVjNlc2YVo3MENXbmREaGplSWdhN214bW1UNlRBbW1wdUxhLTJwTFBmU0RTcTBHNnR3RzdjWjcteDctZGZnelNTQkFKM19YRGfSAVNBVV95cUxNVXJzNWVzU00wMEJVT2RmRnBfdnhOQUJvUFBpZkNfRnF4N3l1enNmRE1XSk9ycmRvMTNkWVVEQTBCVzY5VVExOTZJaTB0b3BwVG9KZw?oc=5",
+    "source": "서울경제",
+    "date": "2026-12-30T11:43:12+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "신세계푸드, 베키아에누보 냉동샌드위치 2종 출시…빵·속재료 차별화",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93NjN1U2hsUko4Q0YxSG1PZzluMDJDc1NSVTFwTnlFT0dGV2x2S1QycXJlWC14VGk4UzVQVjJsWV9xR3c0TW4yN0tEOTVYd2ZwOFZTY015b2l0OTVCU29IQnkwM054QXlMRjBFRU94X3VIWDFrTkRXZkk4QjY?oc=5",
+    "source": "한국금융신문",
+    "date": "2026-12-30T11:42:33+09:00",
+    "companies": [
+     "고메드갤러리아"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, 농식품 수출진흥 유공 장관 표창",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JM2pjLXZfUzFRS09BVEVObFk4NjF4alptMncwSzMzQXMzZ2VUX3lPYnJBeHdqV2pPN1hqWVhBUkM2MklBY3dRMWxhZktOMkVwLUJkWnJB?oc=5",
+    "source": "헤럴드경제",
+    "date": "2026-12-30T11:40:38+09:00",
+    "companies": [
+     "아워홈"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "삼성웰스토리, 식자재 고객사 마케팅 지원 확대…거래액 평균 10% 증가",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xUFhyZUZ0YnVqOGZ3YzZWUXBDTDJfamg0Z1JKWU9abWNpNUpxYWVQVnBYbmtUbDVtZTFMcW1tX29DVzc5bHdreUViTnVOdERHdGxoM0lHQlo3bUltdFp3YTliUW9QaldEVk52Mkg3dFh4c0p6TFNvZUF3?oc=5",
+    "source": "로이슈",
+    "date": "2026-12-30T11:26:42+09:00",
+    "companies": [
+     "웰스토리"
+    ],
+    "groups": [
+     "Big9"
     ]
    },
    {
@@ -675,6 +923,18 @@
     "date": "2026-12-30T10:41:51+09:00",
     "companies": [
      "웰스토리"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "아워홈, K푸드 수출 공로 장관 표창…해외 판로 확대 성과",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ORnVtTWN5Nm14TnZBVkVTdVozcXlPdmFtYUprSUhXbVh3MHVqZE1idVhSRXdNdjR4YkgtUm93Y2pUWGkwXzFyeTNGVnZPTnprYkhNYWstdXNybDlUV2NxOERDUkRNR1ZiTWxLVzFma3A?oc=5",
+    "source": "1코노미뉴스",
+    "date": "2026-12-30T10:21:18+09:00",
+    "companies": [
+     "아워홈"
     ],
     "groups": [
      "Big9"
@@ -729,24 +989,24 @@
     ]
    },
    {
-    "title": "식자재 공급 넘어 마케팅까지.. 삼성웰스토리, 고객사 거래액 10%↑",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUHRndlN0WG1rd2l6OEtOclQwSC1sWC1hRS1lWllWM0VsLVgySXJuMVRZTnpGNDZrN3ZwalR4elZfU3p5Ymx5RnpRby1QT21VUTdNeXVFV0FSQQ?oc=5",
-    "source": "파이낸셜뉴스",
-    "date": "2026-12-30T09:35:25+09:00",
+    "title": "아워홈, 국·탕류 수출 109% 늘렸다… K푸드 수출 품목 다변화",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHTHRHV0d3eGM3RkMzN08xb3BPUHlkNnUybnZiN0x4VHhmZVRKOFhoY19sVDFRYk53Nk82dmVMQ3VlbnpQTmpxTVVreDJvTTRJRGQtNmxNV0ZQRkx4TWFVRE1IUXBsamZ6ejI0aDNZQXc?oc=5",
+    "source": "Korea IT Times",
+    "date": "2026-12-30T10:03:51+09:00",
     "companies": [
-     "웰스토리"
+     "아워홈"
     ],
     "groups": [
      "Big9"
     ]
    },
    {
-    "title": "아워홈, K푸드 수출 경쟁력 입증…농식품부 장관 표창",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qa19zbGZRZ0xtMmNpX09xc09nUllOeGtSV3h1eHB3Z3JjdG9laFAwcEQ4MXRacnhEdUh3VncxaklSd0xDWTRmbEpWTU9rb2VzLXRXdWVfcVhQRGpDU2FMQ1ZuaU9LejZGa1NTRGlyNGF5WDFZ?oc=5",
-    "source": "파이낸셜포스트",
-    "date": "2026-12-30T09:20:13+09:00",
+    "title": "식자재 공급 넘어 마케팅까지.. 삼성웰스토리, 고객사 거래액 10%↑",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUHRndlN0WG1rd2l6OEtOclQwSC1sWC1hRS1lWllWM0VsLVgySXJuMVRZTnpGNDZrN3ZwalR4elZfU3p5Ymx5RnpRby1QT21VUTdNeXVFV0FSQQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "date": "2026-12-30T09:35:25+09:00",
     "companies": [
-     "아워홈"
+     "웰스토리"
     ],
     "groups": [
      "Big9"
@@ -765,42 +1025,6 @@
     ]
    },
    {
-    "title": "삼성웰스토리, 식자재 고객사 30여곳 마케팅 지원…거래액 평균 10%↑",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtRDk4OXppU1RSc3M4QjY2ODNjSFU2TnFtQjdGMEF5ZzZCRXB3c3FjYUFzY2Z4NFl0eW4zcUVhQnhfN1RHUVBtbGpjUWlDUXdVYks4YWlUUmZXbU01MXljWVY2YjlPUy1IY3gzN3ZqWQ?oc=5",
-    "source": "뉴스퀘스트",
-    "date": "2026-12-30T09:15:21+09:00",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "아워홈, K푸드 수출 공로 '농식품부 장관 표창'",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LRlNBYVA5MEhqWTRSV3NEV2VlWThEb3MwWmRPV0xvNXg2ZXVvOV9JTnhxLUlLdl81QXBQVDM5R0wzc1lMVEYybFdhQ1dKYS1NdXQ2aE9PX2l0MVFIY0NKSWI2MTZ6NlUtVFl4c254b3M?oc=5",
-    "source": "신아일보",
-    "date": "2026-12-30T09:15:16+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "아워홈, 농식품 수출진흥 유공 장관 표창…K푸드 수출 다변화 성과",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZDdRUENBbDhpaTVmWVA5QlZCNGlna3E3bkpfbWdVRnhKWjNBdWEwdDdUNkVDbUtFcjZ6MEpfV1QycmlDR2hseFREa2oySFdfTGRHZktFQ0daNTl5NHFVREpuMlc?oc=5",
-    "source": "매일일보",
-    "date": "2026-12-30T09:06:43+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "신세계푸드, 피타브레드·브리치즈 활용 냉동 샌드위치 2종 선보여",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNTi11WVBfM1VqQVh5d2luNTdfb0Q1U3p0UmRLR25GTlVsQmZFS2VHWDl3cG10S0VDS0pwT29JLUpHNFN4YUI4cjRYMlQzeVhtQ3J4MHVTMHVHbGRTakxicWdyUTM1eVJpQ2swNjROdVNyTUgtY1JaeHJR?oc=5",
     "source": "로이슈",
@@ -813,75 +1037,15 @@
     ]
    },
    {
-    "title": "삼성웰스토리, 식자재 고객사 홍보∙마케팅 지원…거래액 평균 10% 늘어",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kV2lSV2tJalU2X2xOd0NqMHk5WUdyU3RGSEpjUFRuUDlYWXd5ZWVNZm9vX1lNeGt3SGpvazdLX1JjT2gxOVNrcTVhVFBSaUh5blRFN1RuYWY0OTVoZXN2VdIBeEFVX3lxTE11VU9TSE9OTFBoY0ExSVVkR29mRlU2OUw3VUZhYlVMQVBleHFxd1o4OV9kZ1dEdzV0N1lzZHQ0ME1NWmtqLTNfNVJBZkhMZXZsSGtUdlNGcm4zQ1h1RDNkRTAwUW9vdUdqUkJHOHlnRVE5REtwbUMtdg?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-30T09:03:57+09:00",
+    "title": "[오늘의신상]\"빵부터 속재료까지 차별화\"… 신세계푸드, '냉동 샌드위치' 라인업 확대",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjRTOG0xVzFGa2g5SzVIazJqY1dzd2o1UkpJV2hQNFVpN3FVYXJKQTJ5NFFudnVXVGJwa1FvaGZTRTlVaEdnV1hIZmtKc2tpWmRzY1g5ZXF0ZTdvVzlhdUZTS3ZzajRvSDVJbE1HZ3UzekV5cE8zQmhfRk41MkUzNzB3?oc=5",
+    "source": "아시아경제",
+    "date": "2026-12-30T08:45:15+09:00",
     "companies": [
-     "웰스토리"
+     "고메드갤러리아"
     ],
     "groups": [
      "Big9"
-    ]
-   },
-   {
-    "title": "식자재 납품하더니 ‘맛집’까지 띄운다…삼성웰스토리의 영업 전략",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkFHQ2p4a1lNLVNzRl9CMldxbW4tOUMwN01ndGJsTFcyNmo3bGdzY0hIaUpkQ0lWcXhUcGdXX204QmtHTEpUV3YtOFRjQWI1QkxlWWI0ZnRkSGRWRldvcEtGZGtwTnE4bnQzTjEwVVVZNDZtajlpbXBRYk0zTEdlQQ?oc=5",
-    "source": "이데일리",
-    "date": "2026-12-30T08:58:27+09:00",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "아워홈, 농식품 수출진흥 유공 장관 표창…K푸드 수출 성과 인정",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUHJ5ZGhXZVRpY1pJN1ZlUFZwTlZ6VEkyMmtCUUxzVWp0bWE1Wld1WWh1R1lSQVowLUJpLWlGTTg5OHhqQ0dCTlQwS0JqbmY3aW9xRzkzb1FFbTFvYmxN?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-30T08:47:19+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "구내식당 특식에 직원 레시피 담았다…본푸드서비스 ‘본슐랭 DAY’ 진행",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HQlo1Nkxlb1UxTXRnNXMza3hFbjhVQXRYTi1MVXBzbG10enh3RmpkWktwQTBLaFd3cmRybFU2YTJHamh6THpHdVVnNkFRdHZxeUNkdFhWMXlDM1Uwdzc1bEVOZDhFRE0zRVRIeg?oc=5",
-    "source": "뉴스탭",
-    "date": "2026-12-30T08:46:01+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "아워홈, 농식품 수출진흥 유공 농식품부장관 표창",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zc3I4X3d3ckRBVnRINjIxZjgtN25PdkJJN3gyWExtb0hPQjN3bEd1WjZfR21GMm5NMG84Sl9hNFZjUEJjNGQ0MzJOdDdqM0d6TzJxWTctSm5EZG5jM3pMYUFuTER6Q1Nsa1NXZGVxeHVWdUHSAXdBVV95cUxNWFRaZ1FnSnlpRDNoNlZkVjZNb3JCWDRBcXZITVJjdFJydHdibFFxdG1QU2JDdWNWbGVuVTNQSThWOFhSZUszVmtONjVrcjZrSkxsY3dJQ0NMUk1McXJwOXRwOUpRSFpST1JrMDN4ZFl3dTRGX01BNA?oc=5",
-    "source": "스트레이트뉴스",
-    "date": "2026-12-30T08:42:39+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "본푸드서비스, 직원 레시피가 급식 메뉴로…특식 제공일 식수 33% 증가",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MM2NMaGRsZ1ZFQnQzdVBzeEludmJYYVFMNGVCbWh1MG5KdUs0QUJGcmZVNnlOOElBS0tJaEVkRWdLNjB6dllGU1FXeWFiNlA0N3ljSW9hS3BDMHZCakd5cUpDdGlwYTJwZGllWGJDb0NtUQ?oc=5",
-    "source": "http://www.reporternside.com/",
-    "date": "2026-12-30T08:40:05+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
     ]
    },
    {
@@ -909,72 +1073,12 @@
     ]
    },
    {
-    "title": "아워홈, 농식품 수출진흥 유공 농식품부 장관 표창 수상…국·탕류 수출량 109%↑",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRkp0NndSdTBhekRuYnRFNEl1bWlaMVhRTzRWVnhQak0wb2lNWmtHOVdSWVBRdXYxaTN2MXJrU1N6V0hCM0pkdjVfaDBjd216eEY3VURUckw3SnFWWTZyaTJYS0RGVW1pcHlFS0F4NkxIMUE?oc=5",
-    "source": "핀포인트뉴스",
-    "date": "2026-12-30T08:36:00+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 평균 10%↑",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQLWdHYXlkbEc4dUdHeXdPdV9tQ0xpV0FNdFBsRDJPYmxEbG5HcG5ReS1jT0Eyd2JQNGFsUjNRV0xsYU9HRF9ZckplY1hRby1nYjIwZXFJLUZOSmRaS0Jz?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-30T08:33:55+09:00",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "신세계푸드, 냉동 샌드위치 라인업 확대…상반기 매출 45% 증가",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BVmlVams3X2pTQ3RCRkN3Ul9vai1lVG45WTFDZ0F2akhkS1ZGSkRhcHRvc3laUm0xOFA4d2tXUWlpcl96ZlUtSE5CTTJDOXlIU2MxMlZLaTFucEVNeldZ?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-30T08:32:27+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "[오늘의신상]\"빵부터 속재료까지 차별화\"… 신세계푸드, '냉동 샌드위치' 라인업 확대",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81amtDazlrdE9PNHlTeVgwd1hLWUItemZCNmdCdmdJRkZxeGlUWHlDYm53cEZrVXZVMnlwZF9mV2JvVHNUWEYxSkN5MFRSeDQxTlgtUnRhbkZLVXVnVkl2dw?oc=5",
-    "source": "아시아경제",
-    "date": "2026-12-30T08:19:05+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "“소상공인~취약계층 모두에 온기를”…사조푸디스트, 사회공헌 프로젝트 ‘선한울림’ 성료",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SNG1xSlV3d0JlVW1PU2NvZDhWUU41T1hlS204V2lTQ3pyRV9HWC1LLU1aTnBrWDFQSFUyQTl0N2UwWWw5Y2dnR3hmOGJ2LU8y?oc=5",
     "source": "문화일보",
     "date": "2026-12-30T07:27:14+09:00",
     "companies": [
      "사조푸디스트"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "김동선의 아워홈, 육가공·K푸드로 사업 영토 넓힌다",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jSVZUWVVwY1YyOEFtVnZLT09MY0hibEdHNXFDX2FDeHI5cm9NaGxIekxRNGpqeWJ4d1J3d0xjbEZ6enlOdkh6ZXpINEhSNlJEUWdaRlcycVk3OFNfWllQMm1PNTRsVE9Z?oc=5",
-    "source": "www.ebn.co.kr",
-    "date": "2026-12-30T06:00:00+09:00",
-    "companies": [
-     "아워홈"
     ],
     "groups": [
      "Big9"
@@ -1101,6 +1205,18 @@
     ]
    },
    {
+    "title": "CJ프레시웨이, 지역 농산물 누적 매입 2000톤 육박…메뉴 개발 역량 앞세워 급식사업 차별화",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4c0RYWHFOaWFEYmNqbUNtU0ktRGVHRktoaUV3bjZMZzBvS2QxNWxkeG1HR2tLRnd1Qy1uMW4zRFpWQ01Ha0hLaXA3X1FheGk0aEVDQ0paQWRyZENoVWN6RFpMNEdZVmktM2RSNXln?oc=5",
+    "source": "업코리아",
+    "date": "2026-12-29T16:06:45+09:00",
+    "companies": [
+     "CJ프레시웨이"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
     "title": "롯데웰푸드, 취약계층·어린이 재활치료에 4억원 규모 연말 나눔",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rb3NDbUtqY0lCMnNEUGQ2US13NUdaS0dmbXZzNG9MSUJNdldES3VldDJkb2NuZVRaem1fNGtVQ19hRnBRQnNYZzdFODhfVWt4OTdBaFNXbUNpV3RJbzVKWHZUOVJhOXhmRjFQYW9n?oc=5",
     "source": "S저널",
@@ -1114,7 +1230,7 @@
    },
    {
     "title": "바운스, CJ프레시웨이와 식음료 협력 확대… 겨울 신메뉴 2종",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nVFVvZU9SWXd6Nkx1Um1TbEx5Yk1hTVNGTWtJeTFxQXBrenRERFVTMG5qUEduTTBYdkFxVmdZVEhRam16NWcwd0dWbDJTQW00WkhiQjFiNmJoUG5aWkpaeG85VDhDUS00UTViN9IBb0FVX3lxTE4wRS04T0VRVFg0OVdNellXN2FtMzlJQi1INzdTMmgxNExReEx0RmVtenJuQm9oUG5mekQ4dmZmbDBnU1JwaDJuMUw2N1lQOFRKNE5pcFVkN19tTmZYNzN1Z1RuV0xoZm9ULXJ6Y1YyMA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aYkpaRWszTUhsbVFPR0pjTy03clJpWkg3WlhWck54SUhFNEdwTE4yNEszWUdTR0h0MVNCVFZRVFhnTXhRd3d4cGdsWmRfNFRhVm83WVVnRkIzUnI0enJZTW1CTXZGMkJES2Vr0gFvQVVfeXFMTjBFLThPRVFUWDQ5V016WVc3YW0zOUlCLUg3N1MyaDE0TFF4THRGZW16cm5Cb2hQbmZ6RDh2ZmZsMGdTUnBoMm4xTDY3WVA4VEo0TmlwVWQ3X21OZlg3M3VnVG5XTGhmb1QtcnpjVjIw?oc=5",
     "source": "한스경제",
     "date": "2026-12-29T15:06:25+09:00",
     "companies": [
@@ -1293,30 +1409,6 @@
     ]
    },
    {
-    "title": "삼성웰스토리, 외식 프랜차이즈 메뉴 온라인 상품화 지원…플롭 냉동피자 컬리 입점",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11TVF5MVlOREM5UlIxaURoZUlOajBodU1ZUHh3cU0tQVcwU1RtdW5YalR0MjFpajRUcFpnQ2NhRlZGRmR4VGxkZTFYTmhEbE0teWo4NDM3Z25YMGkwcTJhY1NodEZHdTlmQTVra1M2Y3k?oc=5",
-    "source": "신아일보",
-    "date": "2026-12-29T08:10:00+09:00",
-    "companies": [
-     "웰스토리"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "[이슈&논란] 한화 김동선의 8695억 아워홈 인수, 달라지지 않은 안전…9개 공장서 노동·안전 위반 92건",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FZjFpYTlTNU9KRWUwOFZlVE9XSnVNN1ZnTUtqN3pPejl3VzgwNGsyQ3Zwd0VWNmg5WVVTMTBDbTVHazEzcWVvUm0zT1hWcjZGTEUxWVhZbFNOY0VBS0VkaA?oc=5",
-    "source": "뉴스스페이스",
-    "date": "2026-12-29T07:42:27+09:00",
-    "companies": [
-     "아워홈"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "[데스크시각] CJ프레시웨이의 과징금은 누가 낼까",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RM29VSkdkQVMtb0RSX1d1WmszZDE3ai1rV3JkTWZZa1gyTGVCZnhUc29UZG9QOGxYLW9FeTVqclp2VW40WFV2Ty1MZFIzMG5VanluWWItMVpqSGFqZmR0ZEhPU2I4b0Ro0gFsQVVfeXFMTmdjNmMxNG9RZU94UHBQZFhLdWdyV1RmeUhQbDJvZ2lFX0Jyb21YZFU4dFhXUVJsTlJWRjREYjc1M05od3B2Y0VELUJuMHhPbjNXM3FzZjNTQTZmQWxLVmp2dUdiaDdNdUo0WUNw?oc=5",
     "source": "블로터",
@@ -1333,30 +1425,6 @@
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xQUNMTTdpcHFhU0NZWnNuandHTVRUZ3JMRkNHMUUyWHpOZF9BOGlWSXVvR1JncnZjVFhzYVcyZ0d4cVhEMVFzbzJNclFfVHBCYVHSAVNBVV95cUxPeXUwUHE4QzJrMnFLOGhTcUVuM05SYjM4YVBWUzhIdnFmNUdadVYtNHR5Q19NWmEzQmJWU2YyU0I3dEI1MWdLTUJ2NWFGWnIxOXVuOA?oc=5",
     "source": "서울경제",
     "date": "2026-12-29T06:35:05+09:00",
-    "companies": [
-     "CJ프레시웨이"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "정지선 현대백화점 회장 가족 3명, 현대그린푸드 9만주 장내 매도했다는 데...왜?",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RnMyd2lUNDVXRzYzaFhUM3VHRm5adktCQkN2THRVRENNVEtDTkNqbUZtMnQ0ejR0RkdkcWZEZEt3Z1FkNHF4elpOQ1c0M0JWeDl2ZUZscTdmWkJuMDRKb19USURvVTczU3ZF?oc=5",
-    "source": "서울타임즈뉴스",
-    "date": "2026-12-28T17:51:26+09:00",
-    "companies": [
-     "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "이건일 CJ프레시웨이 대표, 상생물류로 소상공인 어깨 가볍게",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QYkVjX0x2bWVCZ1ZxQWdwVWJ2Q242MmFWTmJ2QThRWFpRcWg2Q2JGbDZJYkJaYjZnSWhjaVdUWmIxb21lcEx2UVZlUWVIVDFtYW13cnhxZkpwaHU5b3NjT2ZSYkgzTVhzU1dCWGJfMmctbHPSAXdBVV95cUxNTEdzTEtlUy1zU1d2YmZ3X1Q3QVVQZUpPdFVQQVFrLWliQmhpUXdJSWxOcER0azhXdy1uRy1IUXVWanJtWEZmOVgzNE40cFhjNmlXWE1zZkpSbWRhVXp6UFRHM2xNM3doNWhXdHVkMzktS0FKbUhVcw?oc=5",
-    "source": "인사이트코리아",
-    "date": "2026-12-28T17:30:01+09:00",
     "companies": [
      "CJ프레시웨이"
     ],
@@ -1413,18 +1481,6 @@
     ]
    },
    {
-    "title": "케이크 사러 빵집 대신 마트로…신세계푸드 베이커리 ‘약진’",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yMFZrcVdrVUV3NU9aQWxvZ3pBWDZXLUczWVVLWlJvN2ozekxjVHlUU19DeDB3YjYzcGFxSDRVVS02SXFBWFQ2bEF2dE0zYUl1NU5HSTRIWjlpdWlOc1RCLUJDc9IBbEFVX3lxTE9Td0VoQVFRYzQ0Vjg3YkJjaUt5aDQtWmhlU1ZrcURSakhMb2lBVkZsZW92OXBfOXFXZ2I2WGZGWHRFbTZxblNHcEh1NEkxSzJIVjNFR3hXOXZTd0FxZEZGaC05RUJya21EVXhkdQ?oc=5",
-    "source": "소셜밸류",
-    "date": "2026-12-28T14:55:16+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "정지선 현대백화점그룹 회장 가족, 현대그린푸드 주식 9만 주 매도",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbXlaM1AwRHU1UzNnRnJRdWsybDZSWUNOS1NYRHNyY2Y0c1lQd1lyWWNqc19sTzlXWkVlLTU4aWN1VGdJbENlOU16S0R1ejlMeEpQbFk3NkcxcXZqbzNqTEtoXzMzaVR0UUt0N0JQajNIZUE?oc=5",
     "source": "코리아이글뉴스",
@@ -1449,18 +1505,6 @@
     ]
    },
    {
-    "title": "신세계푸드 호텔컬렉션 소고기미역국, 450g, 10개",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBveFZsSzI1TnAzd21oZy1ZY1ZZOUZWNC1ndGRYOTRVY3VZenVjTjJRYmZuQmF4a2tkZnRJSTJUWHQ?oc=5",
-    "source": "toss.im",
-    "date": "2026-12-26T08:58:57+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "삼립, 자회사 에스피씨지에프에스에 288억원 채무보증 결정",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfVVlReGYzMnlEN1NEWE1WQTVhRXFzVWRsLTdEdDdFSGE2YlFPenpiY0FqS24tcnktbzVFT2Q5M2JCOGJTdTQ5b0VteTlkc3BYRzBsQmUtTjJnOTZrMlpHVzFNei1VcVY0dnhhRlNFYzNqdjE2SlR4U05Gbw?oc=5",
     "source": "디지털투데이",
@@ -1473,34 +1517,22 @@
     ]
    },
    {
-    "title": "[행동주의 표적 소비재]④ 교환가 3%만 할증…갈린 신세계푸드 주주 몫",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TWGp1WHVMYjdMRGx4QUQxRUVkN09nX3I0LVgxclpqLW1vLWdzZGZudzJ5QUplMW9tdHExbmNpczRoOVhLTmc?oc=5",
-    "source": "Daum",
-    "date": "2026-12-24T16:20:05+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
-    "title": "신세계푸드, 노브랜드 버거 앱 통해 '크리스마스 쿠폰팩' 이벤트",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHTGtIRUZrejNoUnlNNTh4V2ZJOXN3YTFxWnp3Umd5UE9OOExERVYyQ1VSVGY2LXBNdFJKSkxDLUlmRjE2UG1PZlZseUcwQlBMa3Y0RmlVcC1mdnNwWWZB?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-23T08:35:30+09:00",
-    "companies": [
-     "고메드갤러리아"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "풀무원푸드앤컬처, 공항 라운지에 스페인 와인 4종 도입",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPbmd1dUszWVhyMVFoSElKc1AxQ2FJYnhyMjdJWGpQa2pNYWV5cjd6elg3RzhkaElYNEtjOUxWblZJT3BadEswR1lnSnNkY1R0NEtXWkhlQUMwdWNuN1ZUWDdMNTU5bkRKRnlZbmd6Q0tLVTjSAXdBVV95cUxQZTByVVZIWjJvMmZScDdCVkF6SU1RUWo5NkVLdnd5ZWxDMDlGVmxYZGpRZU1oU21ueEN5cjlFM3lTMGE4NHNxZDJ2TEpIQl9vY1FuckR5aENFNWRRVm5xZThfYVJKVlNrUGNueFFXTDRxaV9FVVNpTQ?oc=5",
     "source": "인사이트코리아",
     "date": "2026-12-22T17:23:32+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "풀무원푸드앤컬처, 공항 라운지서 스페인 와인 4종 선봬",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc2FQeE14cy1GQm5GVzNCVVo5b2lIZzFVZEZMLXdiZG1vREUyOS1QLVJHb2ZmU0tXcGNxYWJEaVVkUVJNZ3ZMM2FJNGxIdVJncHpWeDVYRF91TXNJZWZJ?oc=5",
+    "source": "뉴스1",
+    "date": "2026-12-22T17:00:00+09:00",
     "companies": [
      "풀무원푸드앤컬처"
     ],
@@ -1569,18 +1601,6 @@
     ]
    },
    {
-    "title": "풀무원푸드앤컬처, 공항 라운지서 스페인 와인 4종 선봬",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc2FQeE14cy1GQm5GVzNCVVo5b2lIZzFVZEZMLXdiZG1vREUyOS1QLVJHb2ZmU0tXcGNxYWJEaVVkUVJNZ3ZMM2FJNGxIdVJncHpWeDVYRF91TXNJZWZJ?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-22T09:05:50+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "\"출국 전 한 잔\" 풀무원푸드앤컬처, 공항 라운지에 스페인 와인 선봬",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SWUpXTnliVGhnbGJ4ZjdtTmtIVTE3NDEwUTZKOXdxVUhTTG4ybHlBMjF2ZFowR3ZoejROeVlpQVRMOHhodkhlS3hYdWloQ25tQ05sejg5ODE3TjB2Zjk2RNIBeEFVX3lxTE1ZYW5KN2g2VmVhMk0tU0RPU0tDU0l1Y3Itc0I4VXRLZmkyYVZubW8tbTJCdnhrTXc1Q0ZTbVdjVE12VlZoOWdhQUNVdnRiU1A1M1paYVJ1U1RkTng4REY0QkRlUVVVWnFud2ttM3JWUURCS2Y1X2R1dQ?oc=5",
     "source": "뉴시스",
@@ -1617,24 +1637,24 @@
     ]
    },
    {
-    "title": "현대그린푸드, 600억 투자 스마트 푸드센터 건립∙∙∙종합식품기업으로 재도약",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82SXIxUTRUV3V1czRUaHBGVXdlY3FsWXF5RHVkVlFYc0o1eUlKNnNpUEJwRVVpRHBMNTFzT3B4dUpvazY3dkFwaVJHQ054N2Y0amhpcVJSdm03Q0ZJSkxySEJLSDJRdGw4eHN30gFvQVVfeXFMTk8zcWwtZkpQb3lLOWZtczBSN3dsZDQyNndQRmlRcWhLM3hjMzA3Q21PX3JMSzBaQ0hDTkszWllVMHQ3TXpqQnRvT2Q3UFJtTWl0cDNIZEdmQzRweGw2TUxNNDVEUGpWMjVsT0J0NEF3?oc=5",
-    "source": "데일리인베스트",
-    "date": "2026-12-21T17:00:00+09:00",
-    "companies": [
-     "현대그린푸드"
-    ],
-    "groups": [
-     "Big9"
-    ]
-   },
-   {
     "title": "﻿동원F&B·동원홈푸드, ‘컬리푸드페스타 2026’ 참가…단백질 먹거리 선보여",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fNUMwOWhlN2VkNjE3QjNUOXpaNzBwWmt5TmcxX0VuNjUtYlJrSEhmY2xtalg3Tkp1WWd6ZmYzTVpqdFc3cFFBT3gyMWhad1FIWVdNOE5FU3B5SEtSUlRocUctU2tBc09ZbjBpNGNVUGc?oc=5",
     "source": "비즈니스리포트",
     "date": "2026-12-18T17:00:00+09:00",
     "companies": [
      "동원홈푸드"
+    ],
+    "groups": [
+     "Big9"
+    ]
+   },
+   {
+    "title": "[12/15 오늘의 새상품] 풀무원 ‘폴리페놀 풍부 국산 소만콩 나또’, 하림 ‘2026 연말 선물세트’, 정식품 ‘베지밀 꼭꼭 씹히는 애플망고두유 2027 시즌그리팅’, 면사랑 ‘냉동간편식 파스타’ 2종, 풀무원푸드앤컬처 플랜튜드 ‘겨울 신메뉴’ 5종, 이디야커피 ‘홀리데이 시즌 음료’",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOFFmVmZwZDNuZURJTGotU1U0WVBlbVVZd18xMlJocUZHRTJJakotSVhNM1VmTTlWc0dPdlBGLTNkOVRkVnlaeWpuZ09sNUQwaWo1MlRwYVRwZk96ZEN3eWZkOFdIc1RkSy10eVZMOA?oc=5",
+    "source": "식품음료신문",
+    "date": "2026-12-18T17:00:00+09:00",
+    "companies": [
+     "풀무원푸드앤컬처"
     ],
     "groups": [
      "Big9"
@@ -1686,66 +1706,6 @@
     ],
     "groups": [
      "FD Big3"
-    ]
-   },
-   {
-    "title": "본푸드서비스, 장례식장 식음 시장 진출…부산에 '온담' 1호점",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FamFEc3l2dWRIVkhVa2JVeDFFQ20xQk5QZVU3NlhWWVE5dkJwZkxmV21pdzhYaGxsbFRuSXAyTWVtcVR2RjVIai1ZUndqalluVE05dERSWEtIQUtMSjlRWmhRQ0NmNjdHalpDeHNQWVpGejZH?oc=5",
-    "source": "연합뉴스 한민족센터",
-    "date": "2026-12-16T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "본푸드서비스, 부산 공공 암병원에 온담 1호점 개점",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53WVJIdE00TklwRFVkSV9fbksyNTEzRWlPdkV4N2RrbUV4S1g3Q2tHVDhFWXBrcUsyYmIzeW85c08yM2RweWxqSGNwOXplYUZIZG90a2lHN0QyMmxv?oc=5",
-    "source": "뉴스핌",
-    "date": "2026-12-16T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "급식 넘어 장례식장까지…본푸드 '온담' 부산서 첫선",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRGZySGJmRU1Uc0lUYzdWbEJKRzFYS2dPY1VIa3dhREl1QTZJSHNEZ1BkZXBOY1QwV1UtbnJiSnBTbVRiek8xYklTUlRhejVTZWI0UXUtOVJ2dw?oc=5",
-    "source": "한국경제",
-    "date": "2026-12-16T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "본푸드서비스, 장례식장 식음시장 진출…신규 ‘온담’ 론칭",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEtGNjd3ZHl4SXdVaHIzTTk0QWxmYW9sNzFwY2liVl9zaG5vSi1hTi01SzN2WXJBXzZLaG9YV3ZYSlZrbVhuUzdSZlJ3TzlwMkx0Yk8xXzdvT0hmTUw4TVdXa2RBY09mVldRMVcyYy1JS0lTV0g0WWcwaHdqS0M0Ug?oc=5",
-    "source": "이데일리",
-    "date": "2026-12-16T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "본푸드서비스, 장례식장 식음 브랜드 '온담' 론칭…부산 공공 암병원에 1호점 개점",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeEtoNkpZTEZLb0ttemJ6YTRIaGt3aTFRYVR4YnB5RGdZb0tHMGpZRTRlWWZWRTdZeTUyNmtvQkY0ajItNy1xbTRNMmdKSmFid0FWZjA2SWlQc1pTS0RVaWhIZjhuVTZYSTdN?oc=5",
-    "source": "내외경제TV",
-    "date": "2026-12-16T08:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
     ]
    },
    {
@@ -1830,30 +1790,6 @@
     ],
     "groups": [
      "FD Big3"
-    ]
-   },
-   {
-    "title": "구내식당서 유명 맛집 메뉴 즐긴다…본우리집밥, 중앙해장·중앙감속기와 협업",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsRGhKMGFtd1psOENPam5KT1kxYkpvVzduUDBZUkZyOThiWS1nM0N3TUc0dTNXSDNucGtvRkZFMDFhN19sdGplcmhFb1o0aGh0WmZRY0NmTTNoRzlOMmJqZXV0X0JIQzBXSGdja0FUQWtvbUQw0gFyQVVfeXFMTkdORkUtMF9Jd0VXb0VtS0x3d3d3cEk0ZkVoOEh4TDM3VE1iZmRwZ2lXZG5GbXd4ODZsUG9yU09zQ0g5U01QSDB5NF9OM28zLXF3aVVMeTRUaU9VSDZDbXZIOUh5dXJKajlSM01qX3JReW5B?oc=5",
-    "source": "메가경제",
-    "date": "2026-12-07T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
-    ]
-   },
-   {
-    "title": "본우리집밥, 중앙해장·중앙감속기와 협업… 구내식당서 유명 맛집 미식 경험 선보여",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42LUJ5YzVycnJqRUc0SkFpNXdfdHhXX3RGcm5ubjZDWWhST3N4bmZvSFpVRXhqclpLMVI0WVduTkhUSDNmaGxqcG5UQzdzUGtwODE0?oc=5",
-    "source": "유스연합",
-    "date": "2026-12-07T17:00:00+09:00",
-    "companies": [
-     "본푸드"
-    ],
-    "groups": [
-     "중견·중소"
     ]
    },
    {
@@ -1962,18 +1898,6 @@
     ],
     "groups": [
      "FD Big3"
-    ]
-   },
-   {
-    "title": "풀무원푸드앤컬처, 김장김치 300㎏ 기부…11월 네 차례 봉사활동",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rSTU1WE9WbHNXU3NYNVpvUDFMRk03UG5KZ2N1cmV5a2loeV8tOUIwczFUWGlLUmVtNUIxNExuUjhXeFlubkxJZFNUYWZOaExVT3BGUUNLLWF6b0U2TUstLVZiR1FLaVZ2MklqY3ln?oc=5",
-    "source": "한국영농신문",
-    "date": "2026-11-30T17:00:00+09:00",
-    "companies": [
-     "풀무원푸드앤컬처"
-    ],
-    "groups": [
-     "Big9"
     ]
    }
   ]
